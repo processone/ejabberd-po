@@ -4,8 +4,8 @@ msgstr ""
 "Project-Id-Version: 2.1.0-alpha\n"
 "Report-Msgid-Bugs-To: badlop@process-one.net\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2025-08-29 14:01+0000\n"
-"Last-Translator: Yurt Page <yurtpage+weblate@gmail.com>\n"
+"PO-Revision-Date: 2026-10-07 01:51+0000\n"
+"Last-Translator: vladiruzz <vladiruzz@gmail.com>\n"
 "Language-Team: Russian <https://hosted.weblate.org/projects/ejabberd/"
 "ejabberd-po/ru/>\n"
 "Language: ru\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
-"X-Generator: Weblate 5.13.1-dev\n"
+"X-Generator: Weblate 2026.10.1.dev0\n"
 "X-Language: Russian (русский)\n"
 "X-Additional-Translator: Sergei Golovan\n"
 "X-Poedit-Basepath: ../../src\n"
@@ -98,6 +98,11 @@ msgid ""
 "defined here. This is similar to the toplevel _`append_host_config`_ option, "
 "but in this case it's applied to this module options."
 msgstr ""
+"Добавляет несколько конкретных параметров к определённому хосту для "
+"загрузки, ранее заданному в параметре 'hosts' модуля mod_http_upload. В "
+"настоящее время здесь можно задать только параметры 'name' и 'vcard'. Это "
+"аналогично параметру верхнего уровня _`append_host_config`_, но в данном "
+"случае он применяется к параметрам данного модуля."
 
 #: src/ejabberd_web_admin.erl:483
 msgid "Administration"
@@ -256,9 +261,8 @@ msgstr "Аргументы"
 
 #: src/mod_muc_room.erl:4563 src/mod_muc_room.erl:4701
 #: src/mod_muc_room.erl:5134
-#, fuzzy
 msgid "Assign a hat to a user"
-msgstr "Добавить пользователю шляпу"
+msgstr "Назначить роль пользователю"
 
 #: src/mod_mix_pam.erl:362
 msgid "Attribute 'channel' is required for this request"
@@ -290,7 +294,7 @@ msgstr "Автоматическое создание узлов недосту�
 
 #: src/mod_invites_http.erl:81
 msgid "BAD REQUEST"
-msgstr ""
+msgstr "НЕПРАВИЛЬНЫЙ ЗАПРОС"
 
 #: src/mod_configure.erl:118 src/mod_configure.erl:658
 msgid "Backup"
@@ -455,7 +459,7 @@ msgstr "Контактные адреса (обычно владелец или 
 
 #: src/mod_configure.erl:1577
 msgid "Contacts"
-msgstr ""
+msgstr "Контакты"
 
 #: src/mod_vcard_sql.erl:234 src/mod_vcard_sql.erl:248
 #: src/mod_vcard_ldap.erl:339 src/mod_vcard_ldap.erl:352
@@ -466,12 +470,12 @@ msgstr "Страна"
 #: src/mod_invites.erl:657 src/mod_invites.erl:861
 #: priv/mod_invites/client.html:2 priv/mod_invites/invite.html:2
 msgid "Create Account"
-msgstr ""
+msgstr "Создать аккаунт"
 
 #: src/mod_muc_room.erl:4560 src/mod_muc_room.erl:4689
 #: src/mod_muc_room.erl:5099
 msgid "Create a Hat"
-msgstr ""
+msgstr "Создать роль"
 
 #: _build/translations/lib/xmpp/src/muc_roominfo.erl:1142
 msgid "Current Discussion Topic"
@@ -537,13 +541,12 @@ msgstr "Доставлять вместе с уведомлениями o пуб
 #: src/mod_muc_room.erl:4561 src/mod_muc_room.erl:4693
 #: src/mod_muc_room.erl:5120
 msgid "Destroy a Hat"
-msgstr ""
+msgstr "Уничтожить роль"
 
 #: src/mod_configure.erl:140 src/mod_configure.erl:559
 #: src/mod_configure.erl:1093
-#, fuzzy
 msgid "Disable User"
-msgstr "Удалить пользователя"
+msgstr "Отключить пользователя"
 
 #: src/mod_configure.erl:882
 msgid "Disc only copy"
@@ -733,19 +736,16 @@ msgid "Full Name"
 msgstr "Полное имя"
 
 #: src/mod_configure.erl:174 src/mod_configure.erl:589
-#, fuzzy
 msgid "Get List of Active Users"
-msgstr "Получить список подключённых пользователей"
+msgstr "Получить список активных пользователей"
 
 #: src/mod_configure.erl:169 src/mod_configure.erl:585
-#, fuzzy
 msgid "Get List of Disabled Users"
-msgstr "Получить список зарегистрированных пользователей"
+msgstr "Получить список отключенных пользователей"
 
 #: src/mod_configure.erl:176 src/mod_configure.erl:591
-#, fuzzy
 msgid "Get List of Idle Users"
-msgstr "Получить список подключённых пользователей"
+msgstr "Получить список неактивных пользователей"
 
 #: src/mod_configure.erl:172 src/mod_configure.erl:587
 msgid "Get List of Online Users"
@@ -756,19 +756,16 @@ msgid "Get List of Registered Users"
 msgstr "Получить список зарегистрированных пользователей"
 
 #: src/mod_configure.erl:162 src/mod_configure.erl:579
-#, fuzzy
 msgid "Get Number of Active Users"
-msgstr "Получить количество подключённых пользователей"
+msgstr "Получить количество активных пользователей"
 
 #: src/mod_configure.erl:157 src/mod_configure.erl:575
-#, fuzzy
 msgid "Get Number of Disabled Users"
-msgstr "Получить количество зарегистрированных пользователей"
+msgstr "Получить количество отключенных пользователей"
 
 #: src/mod_configure.erl:164 src/mod_configure.erl:581
-#, fuzzy
 msgid "Get Number of Idle Users"
-msgstr "Получить количество подключённых пользователей"
+msgstr "Получить количество неактивных пользователей"
 
 #: src/mod_configure.erl:160 src/mod_configure.erl:577
 msgid "Get Number of Online Users"
@@ -789,9 +786,8 @@ msgstr "Получить время последнего подключения 
 
 #: src/mod_configure.erl:148 src/mod_configure.erl:567
 #: src/mod_configure.erl:1136
-#, fuzzy
 msgid "Get User Roster"
-msgstr "Получить пароль пользователя"
+msgstr "Запросить список контактов пользователя"
 
 #: src/mod_configure.erl:152 src/mod_configure.erl:571
 #: src/mod_configure.erl:1155
@@ -813,7 +809,7 @@ msgstr "Передача файлов по HTTP"
 
 #: _build/translations/lib/xmpp/src/muc_roominfo.erl:1242
 msgid "Hash computed from the list of hats available in a room"
-msgstr ""
+msgstr "Хэш, вычисляемый на основе списка ролей, доступных в комнате"
 
 #: _build/translations/lib/xmpp/src/muc_roominfo.erl:1225
 msgid "Hash of the vCard-temp avatar of this room"
@@ -826,15 +822,13 @@ msgstr "URI шляпы"
 
 #: src/mod_muc_room.erl:5093 src/mod_muc_room.erl:5111
 #: src/mod_muc_room.erl:5192
-#, fuzzy
 msgid "Hat hue"
-msgstr "Название шляпы"
+msgstr "Цвет заголовка группы"
 
 #: src/mod_muc_room.erl:5091 src/mod_muc_room.erl:5107
 #: src/mod_muc_room.erl:5190
-#, fuzzy
 msgid "Hat title"
-msgstr "Название шляпы"
+msgstr "Название группы"
 
 #: src/mod_muc_room.erl:5248
 msgid "Hats limit exceeded"
@@ -847,7 +841,7 @@ msgstr "Неизвестное имя сервера"
 
 #: src/mod_invites.erl:1337
 msgid "Hostname invalid"
-msgstr ""
+msgstr "Недопустимое имя хоста"
 
 #: src/mod_configure.erl:1636
 msgid "IP addresses"
@@ -964,15 +958,13 @@ msgid "Invitations are not allowed in this conference"
 msgstr "Рассылка приглашений отключена в этой конференции"
 
 #: src/mod_invites.erl:653 src/mod_invites.erl:863
-#, fuzzy
 msgid "Invite User"
-msgstr "Подключённые пользователи"
+msgstr "Пригласить пользователя"
 
 #: src/mod_invites.erl:356 src/mod_invites.erl:363 src/mod_invites.erl:381
 #: src/mod_invites.erl:387
-#, fuzzy
 msgid "Invites"
-msgstr "Подключённые пользователи"
+msgstr "Приглашения"
 
 #: src/mod_muc_room.erl:441 src/mod_muc_room.erl:604 src/mod_muc_room.erl:1487
 msgid ""
@@ -1063,9 +1055,8 @@ msgstr ""
 
 #: src/mod_muc_room.erl:4562 src/mod_muc_room.erl:4697
 #: src/mod_muc_room.erl:5086
-#, fuzzy
 msgid "List of Hats"
-msgstr "Прослушиваемые порты"
+msgstr "Список групп"
 
 #: src/mod_muc_room.erl:4565 src/mod_muc_room.erl:4709
 #: src/mod_muc_room.erl:5183
@@ -1156,9 +1147,8 @@ msgid "Maximum file size"
 msgstr "Максимальный размер файла"
 
 #: src/mod_invites_http.erl:693 src/mod_invites.erl:1339
-#, fuzzy
 msgid "Maximum number of invites reached"
-msgstr "Максимальное число сохраняемых публикаций"
+msgstr "Достигнуто максимальное количество приглашений"
 
 #: _build/translations/lib/xmpp/src/pubsub_meta_data.erl:877
 msgid "Maximum number of items to persist"
@@ -1169,9 +1159,8 @@ msgid "May"
 msgstr "мая"
 
 #: _build/translations/lib/xmpp/src/muc_roominfo.erl:966
-#, fuzzy
 msgid "Members are allowed to invite others"
-msgstr "Участникам разрешается приглашать других"
+msgstr "Участники могут приглашать других"
 
 #: src/mod_muc_room.erl:2374
 msgid "Membership is required to enter this room"
@@ -1262,7 +1251,7 @@ msgstr "Множественные элементы <item/> запрещены �
 
 #: src/mod_invites_http.erl:79
 msgid "NOT FOUND"
-msgstr ""
+msgstr "НЕ НАЙДЕНО"
 
 #: src/mod_vcard_sql.erl:229 src/mod_vcard_sql.erl:243
 #: src/mod_vcard_mnesia.erl:101 src/mod_vcard_mnesia.erl:115
@@ -1521,23 +1510,20 @@ msgid "Number of Offline Messages"
 msgstr "Количество недоставленных сообщений"
 
 #: src/mod_configure.erl:1201
-#, fuzzy
 msgid "Number of active users"
-msgstr "Количество подключённых пользователей"
+msgstr "Количество активных пользователей"
 
 #: _build/translations/lib/xmpp/src/captcha_form.erl:777
 msgid "Number of answers required"
 msgstr "Количество требуемых ответов"
 
 #: src/mod_configure.erl:1179
-#, fuzzy
 msgid "Number of disabled users"
-msgstr "Количество зарегистрированных пользователей"
+msgstr "Количество отключенных пользователей"
 
 #: src/mod_configure.erl:1212
-#, fuzzy
 msgid "Number of idle users"
-msgstr "Количество подключённых пользователей"
+msgstr "Количество ожидающих пользователей"
 
 #: _build/translations/lib/xmpp/src/muc_roominfo.erl:1127
 msgid "Number of occupants"
@@ -1725,9 +1711,8 @@ msgid "Password Verification:"
 msgstr "Проверка пароля:"
 
 #: src/mod_invites_http.erl:220
-#, fuzzy
 msgid "Password invalid"
-msgstr "Пароль ~b"
+msgstr "Неверный пароль"
 
 #: src/mod_register_web.erl:266 src/mod_register_web.erl:513
 msgid "Password:"
@@ -1860,9 +1845,8 @@ msgstr "ОЗУ"
 
 #: src/mod_configure.erl:142 src/mod_configure.erl:561
 #: src/mod_configure.erl:1102
-#, fuzzy
 msgid "Re-Enable User"
-msgstr "Включить шляпы"
+msgstr "Повторно включить пользователя"
 
 #: src/mod_announce.erl:564
 msgid "Really delete message of the day?"
@@ -1903,7 +1887,7 @@ msgstr "не хранится локально"
 
 #: src/mod_configure.erl:1760
 msgid "Remove User"
-msgstr "Удалить пользователя"
+msgstr "Убрать пользователя"
 
 #: src/mod_muc_room.erl:4564 src/mod_muc_room.erl:4705
 #: src/mod_muc_room.erl:5152
@@ -2034,9 +2018,8 @@ msgid "Search from the date"
 msgstr "Поиск с даты"
 
 #: _build/translations/lib/xmpp/src/mam_query.erl:391
-#, fuzzy
 msgid "Search the text (obsolete)"
-msgstr "Поиск по тексту"
+msgstr "Поиск по тексту (устарело)"
 
 #: _build/translations/lib/xmpp/src/mam_query.erl:376
 msgid "Search until the date"
@@ -2339,19 +2322,16 @@ msgid "The list of JIDs that may associate leaf nodes with a collection"
 msgstr "Список JID, которые могут связывать листовые узлы с коллекцией"
 
 #: src/mod_configure.erl:1254
-#, fuzzy
 msgid "The list of all active users"
-msgstr "Список всех подключённых пользователей"
+msgstr "Список всех активных пользователей"
 
 #: src/mod_configure.erl:1231
-#, fuzzy
 msgid "The list of all disabled users"
-msgstr "Список всех подключённых пользователей"
+msgstr "Список всех отключенных пользователей"
 
 #: src/mod_configure.erl:1266
-#, fuzzy
 msgid "The list of all idle users"
-msgstr "Список всех пользователей"
+msgstr "Список всех неактивных пользователей"
 
 #: src/mod_configure.erl:1242
 msgid "The list of all online users"
@@ -2441,7 +2421,7 @@ msgstr "Запрос не должен содержать элементов <it
 #: src/mod_muc_room.erl:5124 src/mod_muc_room.erl:5142
 #: src/mod_muc_room.erl:5160
 msgid "The role"
-msgstr ""
+msgstr "Роль"
 
 #: _build/translations/lib/xmpp/src/muc_roominfo.erl:1158
 msgid "The room subject can be modified by participants"
@@ -2475,6 +2455,7 @@ msgstr "Идентификатор подписки, связанный с за�
 #: src/mod_invites_register.erl:214
 msgid "The token provided is either invalid or expired."
 msgstr ""
+"Предоставленный токен либо недействителен, либо срок его действия истек."
 
 #: src/mod_register_web.erl:139
 msgid "There was an error changing the password: "
@@ -2491,8 +2472,7 @@ msgstr "Ошибка при удалении учётной записи: "
 #: src/mod_register_web.erl:257
 msgid "This is case insensitive: macbeth is the same that MacBeth and Macbeth."
 msgstr ""
-"Регистр не имеет значения: \"маша\" и \"МАША\" будет считаться одним и тем "
-"же именем."
+"Здесь не учитывается регистр: «маша», «МаШа» и «Маша» — это одно и то же."
 
 #: src/mod_register_web.erl:241
 msgid ""
@@ -2621,7 +2601,7 @@ msgstr "Удалить"
 
 #: src/mod_register_web.erl:518
 msgid "Unregister"
-msgstr "Удалить"
+msgstr "Отменить регистрацию"
 
 #: src/mod_register_web.erl:208 src/mod_register_web.erl:490
 #: src/mod_register_web.erl:498
@@ -2669,7 +2649,7 @@ msgstr "Пользователь"
 
 #: src/ejabberd_oauth.erl:542
 msgid "User (jid)"
-msgstr "Пользователь (XMPP адрес)"
+msgstr "Пользователь (jid)"
 
 #: _build/translations/lib/xmpp/src/mam_query.erl:348
 #: _build/translations/lib/xmpp/src/muc_request.erl:391
@@ -2685,9 +2665,8 @@ msgid "User already exists"
 msgstr "Пользователь уже существует"
 
 #: src/mod_invites_http.erl:213
-#, fuzzy
 msgid "User is not allowed to create invites"
-msgstr "Вам не разрешается создавать узлы"
+msgstr "Пользователю запрещено создавать приглашения"
 
 #: src/mod_vcard.erl:407
 msgid "User not allowed to perform an IQ set on another user's vCard."
@@ -2710,24 +2689,20 @@ msgid "User ~ts"
 msgstr "Пользователь ~ts"
 
 #: src/mod_invites_http.erl:697
-#, fuzzy
 msgid "Username contains invalid characters"
-msgstr "Пароль содержит недопустимые символы"
+msgstr "Имя пользователя содержит недопустимые символы"
 
 #: src/mod_invites_http.erl:695
-#, fuzzy
 msgid "Username exists already"
-msgstr "Пользователь удалён"
+msgstr "Такое имя пользователя уже существует"
 
 #: src/mod_invites.erl:1333
-#, fuzzy
 msgid "Username invalid"
-msgstr "Имя пользователя:"
+msgstr "Неверное имя пользователя"
 
 #: src/mod_invites_http.erl:699 src/mod_invites.erl:1341
-#, fuzzy
 msgid "Username is reserved"
-msgstr "Пользователь удалён"
+msgstr "Имя пользователя уже занято"
 
 #: src/mod_register_web.erl:251 src/mod_register_web.erl:395
 #: src/mod_register_web.erl:506
@@ -3087,58 +3062,58 @@ msgstr "Oчередь офлайновых сообщений ~ts"
 
 #: priv/mod_invites/client.html:3
 msgid "Join {{ site_name }} with {{ app_name }}"
-msgstr ""
+msgstr "Подключите {{ site_name }} через {{ app_name }}"
 
 #: priv/mod_invites/invite_invalid.html:9
 msgid "Sad person holding empty box"
-msgstr ""
+msgstr "Печальный человек, держащий пустую коробку"
 
 #: priv/mod_invites/apps.json:84
 msgid "Siskin IM Logo"
-msgstr ""
+msgstr "Логотип Siskin IM"
 
 #: priv/mod_invites/apps.json:140
 msgid "Download Gajim"
-msgstr ""
+msgstr "Скачать Gajim"
 
 #: priv/mod_invites/client.html:68 priv/mod_invites/client.html:66
 #: priv/mod_invites/index.html:41 priv/mod_invites/index.html:39
 #: priv/mod_invites/register.html:68 priv/mod_invites/register.html:66
 msgid "Previous"
-msgstr ""
+msgstr "Предыдущий"
 
 #: priv/mod_invites/invite_invalid.html:7
 msgid "Sorry, it looks like this invite code has expired!"
-msgstr ""
+msgstr "Извините, похоже, срок действия этого кода приглашения истек!"
 
 #: priv/mod_invites/apps.json:7
 msgid "Google Play Store Logo"
-msgstr ""
+msgstr "Логотип Google Play Store"
 
 #: priv/mod_invites/client.html:53
 msgid ""
 "After successfully installing {{ app_name }}, come back to this page and "
 "<strong>continue with Step 2</strong>."
 msgstr ""
+"После успешной установки {{ app_name }} вернитесь на эту страницу и <strong>"
+"перейдите к шагу 2</strong>."
 
 #: priv/mod_invites/index.html:49 priv/mod_invites/register.html:28
 #: priv/mod_invites/reset_token.html:19
-#, fuzzy
 msgid "Username"
-msgstr "Имя пользователя:"
+msgstr "Имя пользователя"
 
 #: priv/mod_invites/client.html:36 priv/mod_invites/register_success.html:32
 msgid "Download and install {{ app_name }} below:"
-msgstr ""
+msgstr "Скачайте и установите {{ app_name }} ниже:"
 
 #: priv/mod_invites/apps.json:154
 msgid "A fully-featured desktop chat client for Windows and Linux."
-msgstr ""
+msgstr "Полнофункциональный настольный чат-клиент для Windows и Linux."
 
 #: priv/mod_invites/register_success.html:3
-#, fuzzy
 msgid "Registration Success"
-msgstr "Регистрация в mod_irc для "
+msgstr "Регистрация прошла успешно"
 
 #: priv/mod_invites/roster.html:8
 msgid ""
@@ -3146,103 +3121,114 @@ msgid ""
 "the XMPP network. If you already have an XMPP client installed just press "
 "the button below!"
 msgstr ""
+"Это приглашение от <strong>{{ inviter }}</strong> подключиться и пообщаться "
+"в сети XMPP. Если у вас уже установлен клиент XMPP, просто нажмите кнопку "
+"ниже!"
 
 #: priv/mod_invites/register.html:18
 msgid "Open the app"
-msgstr ""
+msgstr "Откройте приложение"
 
 #: priv/mod_invites/index.html:99
 msgid ""
 "If checked once an account is created using this invite, it will "
 "automatically be added to your contact list."
 msgstr ""
+"Если этот флажок установлен, то после создания учетной записи с "
+"использованием этого приглашения она автоматически будет добавлена в ваш "
+"список контактов."
 
 #: priv/mod_invites/register_success.html:8
 msgid "You have created an account on <strong>{{ site_name }}</strong>."
-msgstr ""
+msgstr "Вы создали учётную запись на сайте <strong>{{ site_name }}</strong>."
 
 #: priv/mod_invites/register.html:4 priv/mod_invites/register.html:3
-#, fuzzy
 msgid "Registration Error"
-msgstr "Регистрация в mod_irc для "
+msgstr "Ошибка Регистрации"
 
 #: priv/mod_invites/invite_invalid.html:2
-#, fuzzy
 msgid "Invite Expired"
-msgstr "Подключённые пользователи"
+msgstr "Срок Действия Приглашения Истек"
 
 #: priv/mod_invites/apps.json:167
 msgid "Renga Logo"
-msgstr ""
+msgstr "Логотип Renga"
 
 #: priv/mod_invites/client.html:7
 msgid ""
 "You have been invited to chat with <strong>{{ inviter }}</strong> on "
 "{{ site_name }}, part of the XMPP secure and decentralized messaging network."
 msgstr ""
+"Вы получили приглашение на чат с <strong>{{ inviter }}</strong> на сайте {{ "
+"site_name }}, входящем в безопасную и децентрализованную сеть обмена "
+"сообщениями XMPP."
 
 #: priv/mod_invites/index.html:77
-#, fuzzy
 msgid "Invite Options"
-msgstr "Параметры"
+msgstr "Параметры приглашения"
 
 #: priv/mod_invites/reset_success.html:3
 msgid "Password Change Success"
-msgstr ""
+msgstr "Пароль успешно изменен"
 
 #: priv/mod_invites/register_error.html:4
-#, fuzzy
 msgid "Registration error"
-msgstr "Регистрация в mod_irc для "
+msgstr "Ошибка регистрации"
 
 #: priv/mod_invites/register_success.html:51
 msgid "Step 2: Connect {{ app_name }} to your new account"
-msgstr ""
+msgstr "Шаг 2: Подключите {{ app_name }} к своей новой учетной записи"
 
 #: priv/mod_invites/invite.html:7
 msgid ""
 "You have been invited to chat on <strong>{{ site_name }}</strong>, part of "
 "the XMPP secure and decentralized messaging network."
 msgstr ""
+"Вы получили приглашение присоединиться к чату на <strong>{{ site_name }}</"
+"strong>, который является частью безопасной и децентрализованной сети обмена "
+"сообщениями XMPP."
 
 #: priv/mod_invites/register_success.html:56
 #: priv/mod_invites/reset_success.html:13
 msgid "As a final reminder, your account details are shown below:"
-msgstr ""
+msgstr "В заключение напоминаем, что реквизиты вашего счета приведены ниже:"
 
 #: priv/mod_invites/client.html:14
 msgid ""
 "You can start chatting right away with {{ app_name }}. Let's get started!"
-msgstr ""
+msgstr "Вы можете сразу же начать общаться с {{ app_name }}. Давайте начнём!"
 
 #: priv/mod_invites/client.html:57
 msgid ""
 "Installed ok? Great! <strong>Click or tap the button below</strong> to "
 "accept your invite and continue with your account setup:"
 msgstr ""
+"Установка прошла успешно? Отлично! <strong>Нажмите или коснитесь кнопки "
+"ниже</strong>, чтобы принять приглашение и продолжить настройку учетной "
+"записи:"
 
 #: priv/mod_invites/invite.html:9
-#, fuzzy
 msgid "Get started"
-msgstr "Перезапустить"
+msgstr "Начать работу"
 
 #: priv/mod_invites/register_success.html:6
 #: priv/mod_invites/reset_success.html:6
-#, fuzzy
 msgid "Congratulations!"
-msgstr "Конфигурация"
+msgstr "Поздравляем!"
 
 #: priv/mod_invites/index.html:18 priv/mod_invites/index.html:17
 msgid "Copy to clipboard"
-msgstr ""
+msgstr "Скопировать в буфер обмена"
 
 #: priv/mod_invites/base.html:10
 msgid "Scan with mobile device"
-msgstr ""
+msgstr "Отсканируйте с помощью мобильного устройства"
 
 #: priv/mod_invites/register_success.html:28
 msgid "You can now set up {{ app_name }} and connect it to your new account."
 msgstr ""
+"Теперь вы можете настроить {{ app_name }} и подключить его к своей новой "
+"учетной записи."
 
 #: priv/mod_invites/register.html:11
 msgid ""
@@ -3250,64 +3236,74 @@ msgid ""
 "strong> and other people on <strong>{{ site_name }}</strong> and other "
 "services on the XMPP network."
 msgstr ""
+"Создание учётной записи позволит вам общаться с <strong>{{ inviter }}</"
+"strong> и другими пользователями на <strong>{{ site_name }}</strong>, а "
+"также на других сервисах в сети XMPP."
 
 #: priv/mod_invites/register_success.html:73
 #: priv/mod_invites/reset_success.html:30
 msgid "Hide"
-msgstr ""
+msgstr "Скрыть"
 
 #: priv/mod_invites/client.html:63
 msgid ""
 "After clicking the button you will be taken to {{ app_name }} to finish "
 "setting up your new {{ site_name }} account."
 msgstr ""
+"После нажатия на кнопку вы будете перенаправлены на сайт {{ app_name }}, "
+"чтобы завершить настройку вашей новой учетной записи на {{ site_name }}."
 
 #: priv/mod_invites/roster.html:10
 msgid "Add {{ inviter }} to your contact list"
-msgstr ""
+msgstr "Добавьте {{ inviter }} в свой список контактов"
 
 #: priv/mod_invites/invite.html:10
 msgid "To get started, you need to install an app for your platform:"
-msgstr ""
+msgstr "Для начала вам нужно установить приложение для вашей платформы:"
 
 #: priv/mod_invites/apps.json:91
 msgid ""
 "A lightweight and powerful XMPP client for iPhone and iPad. It provides an "
 "easy way to talk and share moments with your friends."
 msgstr ""
+"Легкий и функциональный XMPP-клиент для iPhone и iPad. Он позволяет легко "
+"общаться с друзьями и делиться с ними яркими моментами."
 
 #: priv/mod_invites/register_success.html:30
 msgid "Step 1: Download and install {{ app_name }}"
-msgstr ""
+msgstr "Шаг 1: Загрузите и установите {{ app_name }}"
 
 #: priv/mod_invites/apps.json:111
 msgid ""
 "Launch Beagle IM, and select \\'Yes\\' to add a new account. Click the \\'+"
 "\\' button under the empty account list and then enter your credentials."
 msgstr ""
+"Запустите Beagle IM и выберите \\'Да\\', чтобы добавить новую учетную "
+"запись. Нажмите кнопку \\'+\\' под пустым списком учетных записей, а затем "
+"введите свои учетные данные."
 
 #: priv/mod_invites/reset_error.html:4
-#, fuzzy
 msgid "Password reset error"
-msgstr "Ошибка разбора"
+msgstr "Ошибка при сбросе пароля"
 
 #: priv/mod_invites/base.html:26
 msgid ""
 "Use a <em>QR code</em> scanner on your mobile device to scan the code below:"
 msgstr ""
+"Воспользуйтесь сканером QR-кодов <em>QR code</em> на своём мобильном "
+"устройстве, чтобы отсканировать приведённый ниже код:"
 
 #: priv/mod_invites/base_min.html:17
 msgid "Invite to {{ site_name }}"
-msgstr ""
+msgstr "Приглашение на {{ site_name }}"
 
 #: priv/mod_invites/invite.html:14
 msgid "Other software"
-msgstr ""
+msgstr "Прочее программное обеспечение"
 
 #: priv/mod_invites/register.html:24
-#, fuzzy
 msgid "Create an account"
-msgstr "Удалить учётную запись XMPP"
+msgstr "Создать учетную запись"
 
 #: priv/mod_invites/invite.html:15
 msgid ""
@@ -3316,15 +3312,20 @@ msgid ""
 "href=\"{{ registration_url }}\" tabindex='{{ tabidx }}'>register an account "
 "manually</a>."
 msgstr ""
+"Вы можете подключиться к {{ site_name }} с помощью любого программного "
+"обеспечения, совместимого с XMPP. Если вашего предпочтительного программного "
+"обеспечения нет в списке выше, вы всё равно можете <a href=\"{{ "
+"registration_url }}\" tabindex='{{ tabidx }}'>зарегистрировать учётную "
+"запись вручную</a>."
 
 #: priv/mod_invites/apps.json:77 priv/mod_invites/apps.json:56
 #: priv/mod_invites/apps.json:35
 msgid "Apple Store Logo"
-msgstr ""
+msgstr "Логотип Apple Store"
 
 #: priv/mod_invites/roster.html:3
 msgid "Add Contact"
-msgstr ""
+msgstr "Добавить контакт"
 
 #: priv/mod_invites/reset_token.html:9
 msgid ""
@@ -3332,58 +3333,64 @@ msgid ""
 "change your password, maybe because you forgot your old one, you've come to "
 "the right place!"
 msgstr ""
+"Привет, <strong class=\"text-alert\">{{ username }}</strong>, если ты хочешь "
+"сменить пароль, например, потому что забыл старый, то ты попал по адресу!"
 
 #: priv/mod_invites/apps.json:127
 msgid "Dino Logo"
-msgstr ""
+msgstr "Логотип «Дино»"
 
 #: priv/mod_invites/register_success.html:60
 #: priv/mod_invites/reset_success.html:17
 msgid "Chat address (JID)"
-msgstr ""
+msgstr "Адрес чата (JID)"
 
 #: priv/mod_invites/index.html:16
 msgid "Copied!"
-msgstr ""
+msgstr "Скопировано!"
 
 #: priv/mod_invites/apps.json:104
 msgid "Beagle IM Logo"
-msgstr ""
+msgstr "Логотип Beagle IM"
 
 #: priv/mod_invites/base.html:31
 msgid "Close"
-msgstr ""
+msgstr "Закрыть"
 
 #: priv/mod_invites/apps.json:28
 msgid ""
 "Conversations is a Jabber/XMPP client for Android 6.0+ smartphones that has "
 "been optimized to provide a unique mobile experience."
 msgstr ""
+"«Conversations» — это клиент Jabber/XMPP для смартфонов под управлением "
+"Android 6.0 и выше, оптимизированный для обеспечения уникального мобильного "
+"опыта."
 
 #: priv/mod_invites/register.html:16
-#, fuzzy
 msgid "{{ app_name }} already installed?"
-msgstr "Управление потоком уже активировано"
+msgstr "{{ app_name }} уже установлено?"
 
 #: priv/mod_invites/register_success.html:17
 msgid ""
 "<strong>No suitable software installed right now?</strong> You can also log "
 "in to your account through our online web chat!"
 msgstr ""
+"<strong>У вас пока не установлено подходящее программное обеспечение?</"
+"strong> Вы также можете войти в свою учетную запись через наш онлайн-чат!"
 
 #: priv/mod_invites/reset_token.html:31
-#, fuzzy
 msgid "New Password"
-msgstr "Новый пароль:"
+msgstr "Новый пароль"
 
 #: priv/mod_invites/register.html:19
 msgid "This button works only if you have the app installed already!"
 msgstr ""
+"Эта кнопка работает только в том случае, если у вас уже установлено "
+"приложение!"
 
 #: priv/mod_invites/register.html:3
-#, fuzzy
 msgid "Registration Form"
-msgstr "Регистрация в mod_irc для "
+msgstr "Регистрационная форма"
 
 #: priv/mod_invites/index.html:46
 msgid ""
@@ -3392,74 +3399,86 @@ msgid ""
 "have the <strong>necessary rights</strong> to do so, otherwise this command "
 "will fail."
 msgstr ""
+"С помощью этой формы вы можете создать приглашение, которое можно отправить "
+"другому пользователю, чтобы он смог зарегистрировать новую учетную запись в "
+"этом сервисе. Обратите внимание: для этого у вас должны быть <strong>"
+"необходимые права</strong>, иначе выполнение этой команды завершится сбоем."
 
 #: priv/mod_invites/apps.json:133
 msgid ""
 "A modern open-source chat client for the desktop. It focuses on providing a "
 "clean and reliable Jabber/XMPP experience while having your privacy in mind."
 msgstr ""
+"Современный клиент для чата с открытым исходным кодом для настольных "
+"компьютеров. Он ориентирован на обеспечение удобного и надежного "
+"взаимодействия по протоколу Jabber/XMPP с учетом требований "
+"конфиденциальности."
 
 #: priv/mod_invites/reset_token.html:10
 msgid "If this is not you, please disregard!"
-msgstr ""
+msgstr "Если это не о вас, пожалуйста, не обращайте внимания!"
 
 #: priv/mod_invites/register.html:4
-#, fuzzy
 msgid "Register on {{ site_name }}"
-msgstr "Зарегистрированные псевдонимы"
+msgstr "Зарегистрируйтесь на {{ site_name }}"
 
 #: priv/mod_invites/apps.json:49
 msgid ""
 "A modern open-source chat client for iPhone and iPad. It is easy to use and "
 "has a clean user interface."
 msgstr ""
+"Современный чат-клиент с открытым исходным кодом для iPhone и iPad. Он прост "
+"в использовании и отличается лаконичным интерфейсом."
 
 #: priv/mod_invites/apps.json:70
 msgid ""
 "A modern open-source chat client for Mac. It is easy to use and has a clean "
 "user interface."
 msgstr ""
+"Современный чат-клиент с открытым исходным кодом для Mac. Он прост в "
+"использовании и имеет лаконичный интерфейс."
 
 #: priv/mod_invites/register_success.html:53
 msgid "Launch {{ app_name }} and sign in using your account credentials."
 msgstr ""
+"Запустите {{ app_name }} и войдите в систему, используя данные своей учетной "
+"записи."
 
 #: priv/mod_invites/client.html:9
 msgid ""
 "You have been invited to chat on {{ site_name }}, part of the XMPP secure "
 "and decentralized messaging network."
 msgstr ""
+"Вы получили приглашение присоединиться к чату на сайте {{ site_name }}, "
+"входящем в безопасную и децентрализованную сеть обмена сообщениями XMPP."
 
 #: priv/mod_invites/apps.json:13
 msgid "F-Droid Store Logo"
-msgstr ""
+msgstr "Логотип магазина F-Droid"
 
 #: priv/mod_invites/index.html:14
 msgid "Your Invite-Link:"
-msgstr ""
+msgstr "Ваша ссылка для приглашения:"
 
 #: priv/mod_invites/reset_token.html:15 priv/mod_invites/reset_token.html:3
-#, fuzzy
 msgid "Reset Password"
-msgstr "Новый пароль:"
+msgstr "Сбросить пароль"
 
 #: priv/mod_invites/reset_token.html:4
-#, fuzzy
 msgid "Reset Password on {{ site_name }}"
-msgstr "Зарегистрированные псевдонимы"
+msgstr "Сброс пароля на {{ site_name }}"
 
 #: priv/mod_invites/index.html:4
-#, fuzzy
 msgid "Welcome to {{ site_name }}"
-msgstr "Зарегистрированные псевдонимы"
+msgstr "Добро пожаловать на {{ site_name }}"
 
 #: priv/mod_invites/base.html:8
 msgid "Send this invite to your device"
-msgstr ""
+msgstr "Отправить это приглашение на ваше устройство"
 
 #: priv/mod_invites/client.html:55
 msgid "Step 2: Activate your account"
-msgstr ""
+msgstr "Шаг 2: Активируйте свою учетную запись"
 
 #: priv/mod_invites/register.html:9
 msgid ""
@@ -3467,71 +3486,77 @@ msgid ""
 "messaging network. To begin chatting using <strong>{{ app_name }}</strong> "
 "you need to first register an account."
 msgstr ""
+"<strong>{{ site_name }}</strong> является частью XMPP — безопасной и "
+"децентрализованной сети обмена сообщениями. Чтобы начать общаться с помощью "
+"<strong>{{ app_name }}</strong>, вам необходимо сначала зарегистрировать "
+"аккаунт."
 
 #: priv/mod_invites/index.html:71
 msgid "Please provide a password!"
-msgstr ""
+msgstr "Пожалуйста, введите пароль!"
 
 #: priv/mod_invites/roster.html:4
 msgid "{{ inviter }} has invited you to connect!"
-msgstr ""
+msgstr "{{ inviter }} пригласил вас добавить его в друзья!"
 
 #: priv/mod_invites/index.html:3
-#, fuzzy
 msgid "Startpage"
-msgstr "Запустить"
+msgstr "Главная страница"
 
 #: priv/mod_invites/apps.json:120
 msgid "Download Dino for Linux"
-msgstr ""
+msgstr "Скачать Dino для Linux"
 
 #: priv/mod_invites/index.html:80
 msgid "Suggested Name"
-msgstr ""
+msgstr "Предлагаемое имя"
 
 #: priv/mod_invites/client.html:60
 msgid "Accept invite using {{ app_name }}"
-msgstr ""
+msgstr "Принять приглашение с помощью {{ app_name }}"
 
 #: priv/mod_invites/apps.json:113
 msgid ""
 "Beagle IM by Tigase, Inc. is a lightweight and powerful XMPP client for "
 "macOS."
 msgstr ""
+"Beagle IM от Tigase, Inc. — это компактный и мощный XMPP-клиент для macOS."
 
 #: priv/mod_invites/register_success.html:73
 #: priv/mod_invites/reset_success.html:30
 msgid "Show"
-msgstr ""
+msgstr "Показать"
 
 #: priv/mod_invites/index.html:90
 msgid ""
 "You can suggest a username for the account to be created with this invite."
 msgstr ""
+"Вы можете предложить имя пользователя для учетной записи, которая будет "
+"создана по этому приглашению."
 
 #: priv/mod_invites/register.html:54 priv/mod_invites/reset_token.html:39
 msgid "Enter a secure password that you do not use anywhere else."
-msgstr ""
+msgstr "Введите надежный пароль, который вы нигде больше не используете."
 
 #: priv/mod_invites/register_error.html:6
-#, fuzzy
 msgid "Sorry, there was a problem registering your account."
-msgstr "Ошибка при создании учётной записи: "
+msgstr "Извините, при регистрации вашей учетной записи возникла проблема."
 
 #: priv/mod_invites/base.html:7
 msgid ""
 "<strong>Tip:</strong> You can open this invite on your mobile device by "
 "scanning a barcode with your camera."
 msgstr ""
+"<strong>Совет:</strong> Вы можете открыть это приглашение на мобильном "
+"устройстве, отсканировав штрих-код с помощью камеры."
 
 #: priv/mod_invites/apps.json:161
 msgid "Download Renga for Haiku"
-msgstr ""
+msgstr "Скачать Renga для Haiku"
 
 #: priv/mod_invites/base_min.html:6
-#, fuzzy
 msgid "Invite"
-msgstr "Подключённые пользователи"
+msgstr "Пригласить"
 
 #: priv/mod_invites/invite.html:5
 msgid ""
@@ -3539,14 +3564,17 @@ msgid ""
 "<strong>{{ site_name }}</strong>, part of the XMPP secure and decentralized "
 "messaging network."
 msgstr ""
+"Вас пригласили в чат с <strong>{{ inviter }}</strong> на сайте <strong>{{ "
+"site_name }}</strong>, входящем в безопасную и децентрализованную сеть "
+"обмена сообщениями XMPP."
 
 #: priv/mod_invites/apps.json:63 priv/mod_invites/apps.json:42
 msgid "Monal Logo"
-msgstr ""
+msgstr "Логотип Monal"
 
 #: priv/mod_invites/invite_invalid.html:5
 msgid "Invite expired"
-msgstr ""
+msgstr "Срок действия приглашения истек"
 
 #: priv/mod_invites/index.html:105 priv/mod_invites/register.html:61
 #: priv/mod_invites/reset_token.html:45
@@ -3554,65 +3582,67 @@ msgid "Submit"
 msgstr "Отправить"
 
 #: priv/mod_invites/apps.html:16
-#, fuzzy
 msgid "Select"
-msgstr "Выбрать всё"
+msgstr "Выбрать"
 
 #: priv/mod_invites/register.html:42
 msgid ""
 "Choose a username, this will become the first part of your new chat address."
 msgstr ""
+"Выберите имя пользователя — оно станет первой частью вашего нового адреса в "
+"чате."
 
 #: priv/mod_invites/index.html:62
 msgid "Enter the username you use to log into this service."
 msgstr ""
+"Введите имя пользователя, которое вы используете для входа в этот сервис."
 
 #: priv/mod_invites/base.html:20
 msgid "Scan invite code"
-msgstr ""
+msgstr "Отсканируйте код приглашения"
 
 #: priv/mod_invites/reset_success.html:8
-#, fuzzy
 msgid "You have changed your password on <strong>{{ site_name }}</strong>."
-msgstr "Позже вы сможете изменить пароль через XMPP-клиент."
+msgstr "Вы изменили свой пароль на сайте <strong>{{ site_name }}</strong>."
 
 #: priv/mod_invites/index.html:4 priv/mod_invites/index.html:3
 #: priv/mod_invites/reset_token.html:4 priv/mod_invites/reset_token.html:3
-#, fuzzy
 msgid "Form Error"
-msgstr "Ошибка"
+msgstr "Ошибка в форме"
 
 #: priv/mod_invites/reset_error.html:6
-#, fuzzy
 msgid "Sorry, there was a problem changing your account password."
-msgstr "Ошибка при создании учётной записи: "
+msgstr "Извините, при смене пароля вашей учетной записи возникла проблема."
 
 #: priv/mod_invites/apps.json:173
 msgid "XMPP client for Haiku"
-msgstr ""
+msgstr "XMPP-клиент для Haiku"
 
 #: priv/mod_invites/index.html:97
 msgid "Add to contact list"
-msgstr ""
+msgstr "Добавить в список контактов"
 
 #: priv/mod_invites/client.html:64 priv/mod_invites/index.html:37
 #: priv/mod_invites/register.html:64
 msgid "Page navigation"
-msgstr ""
+msgstr "Навигация по страницам"
 
 #: priv/mod_invites/index.html:73
 msgid "Enter the corresponding password."
-msgstr ""
+msgstr "Введите соответствующий пароль."
 
 #: priv/mod_invites/register.html:9
 msgid ""
 "<strong>{{ site_name }}</strong> is part of XMPP, a secure and decentralized "
 "messaging network. To begin chatting you need to first register an account."
 msgstr ""
+"<strong>{{ site_name }}</strong> является частью XMPP — безопасной и "
+"децентрализованной сети обмена сообщениями. Чтобы начать общаться, вам "
+"необходимо сначала зарегистрировать аккаунт."
 
 #: priv/mod_invites/register_success.html:20
 msgid "Log in via web"
-msgstr ""
+msgstr "Войти через веб-сайт"
 
 #: priv/mod_invites/register_success.html:82
 #: priv/mod_invites/reset_success.html:39
@@ -3620,54 +3650,62 @@ msgid ""
 "Your password is stored encrypted on the server and will not be accessible "
 "after you close this page. Keep it safe and never share it with anyone."
 msgstr ""
+"Ваш пароль хранится в зашифрованном виде на сервере и станет недоступен "
+"после того, как вы закроете эту страницу. Храните его в надежном месте и "
+"никому его не сообщайте."
 
 #: priv/mod_invites/register_success.html:10
 msgid ""
 "To start chatting, you need to enter your new account credentials into your "
 "chosen XMPP software."
 msgstr ""
+"Чтобы начать общаться, вам необходимо ввести учетные данные вашей новой "
+"учетной записи в выбранной вами программе XMPP."
 
 #: priv/mod_invites/index.html:30
 msgid ""
 "You can transfer this invite to a mobile device by scanning the QR code "
 "below with its camera."
 msgstr ""
+"Вы можете перенести это приглашение на мобильное устройство, отсканировав "
+"приведенный ниже QR-код с помощью камеры устройства."
 
 #: priv/mod_invites/index.html:16
-#, fuzzy
 msgid "Failed to copy data"
-msgstr "Ошибка разбора ChanServ"
+msgstr "Не удалось скопировать данные"
 
 #: priv/mod_invites/apps.json:146
 msgid "Gajim Logo"
-msgstr ""
+msgstr "Логотип Gajim"
 
 #: priv/mod_invites/register.html:52 priv/mod_invites/reset_token.html:37
 msgid "Please provide a password! Minimum length: {{ password_min_length }}"
 msgstr ""
+"Пожалуйста, введите пароль! Минимальная длина: {{ password_min_length }}"
 
 #: priv/mod_invites/apps.json:20
-#, fuzzy
 msgid "Conversations Logo"
-msgstr "Транзакции запротоколированные:"
+msgstr "Логотип «Conversations»"
 
 #: priv/mod_invites/client.html:34
 msgid "Step 1: Install {{ app_name }}"
-msgstr ""
+msgstr "Шаг 1: Установите {{ app_name }}"
 
 #: priv/mod_invites/apps.json:124
 msgid ""
 "Click the button to open the Dino website where you can download and install "
 "it on your PC."
 msgstr ""
+"Нажмите на кнопку, чтобы перейти на сайт Dino, где вы сможете скачать и "
+"установить программу на свой компьютер."
 
 #: priv/mod_invites/index.html:59 priv/mod_invites/register.html:39
 msgid "Please provide a valid username!"
-msgstr ""
+msgstr "Пожалуйста, введите действительное имя пользователя!"
 
 #: priv/mod_invites/roster.html:15
 msgid "Hint"
-msgstr ""
+msgstr "Подсказка"
 
 #: priv/mod_invites/apps.html:25
 msgid ""
@@ -3675,40 +3713,54 @@ msgid ""
 "only. You may also <a href='#' id='show-all-clients-button' "
 "tabindex=\"{{ tabidx }}\">view all apps.</a>"
 msgstr ""
+"Отображаются приложения только для <span class='platform-name'>вашей текущей "
+"платформы</span>. Вы также можете <a href='#' id='show-all-clients-button' "
+"tabindex=\"{{ tabidx }}\">просмотреть все приложения.</a>"
 
 #: priv/mod_invites/register.html:15
 msgid ""
 "If you already have {{ app_name }} installed, we recommend that you continue "
 "the account creation process using the app by clicking on the button below:"
 msgstr ""
+"Если у вас уже установлено приложение {{ app_name }}, мы рекомендуем "
+"продолжить процесс создания учетной записи с помощью этого приложения, нажав "
+"на кнопку ниже:"
 
 #: priv/mod_invites/roster.html:15
 msgid ""
 "If you don't have an XMPP client installed yet, here's a list of suitable "
 "clients for your platform."
 msgstr ""
+"Если у вас ещё не установлен клиент XMPP, вот список подходящих клиентов для "
+"вашей платформы."
 
 #: priv/mod_invites/apps.json:98
 msgid "Download from Mac App Store"
-msgstr ""
+msgstr "Скачать из Mac App Store"
 
 #: priv/mod_invites/base.html:24
 msgid ""
 "You can transfer this invite to your mobile device by scanning a code with "
 "your camera."
 msgstr ""
+"Вы можете перенести это приглашение на своё мобильное устройство, "
+"отсканировав код с помощью камеры."
 
 #: priv/mod_invites/reset_success.html:10
 msgid ""
 "To continue chatting, you need to enter your new account credentials into "
 "your chosen XMPP software."
 msgstr ""
+"Чтобы продолжить общение, вам необходимо ввести данные для входа в новую "
+"учетную запись в выбранной вами программе XMPP."
 
 #: priv/mod_invites/register.html:11
 msgid ""
 "Creating an account will allow to communicate with other people on "
 "<strong>{{ site_name }}</strong> and other services on the XMPP network."
 msgstr ""
+"Создание учётной записи позволит вам общаться с другими пользователями на "
+"<strong>{{ site_name }}</strong> и других сервисах в сети XMPP."
 
 #~ msgid "List of users with hats"
 #~ msgstr "Список пользователей со шляпами"
