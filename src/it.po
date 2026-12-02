@@ -83,7 +83,7 @@ msgid "Account doesn't exist"
 msgstr "L'account non esiste"
 
 #: src/mod_register.erl:322
-msgid "Account must me authenticated with current password"
+msgid "Account must be authenticated with current password"
 msgstr ""
 
 #: src/mod_configure.erl:1753
@@ -503,12 +503,12 @@ msgstr "Configurazione delle tabelle del database su "
 #: src/mod_vcard.erl:248 src/node_flat_sql.erl:809
 #: src/nodetree_tree_sql.erl:100 src/nodetree_tree_sql.erl:130
 #: src/nodetree_tree_sql.erl:144 src/nodetree_tree_sql.erl:321
-#: src/gen_iq_handler.erl:119 src/mod_mix.erl:660 src/mod_mix_pam.erl:379
-#: src/mod_muc.erl:824 src/mod_muc.erl:1204 src/mod_proxy65_service.erl:242
-#: src/mod_pubsub.erl:3844 src/mod_pubsub.erl:3888 src/mod_pubsub.erl:3910
-#: src/mod_pubsub.erl:3996 src/mod_pubsub.erl:4215 src/mod_push.erl:301
-#: src/mod_push.erl:319 src/mod_mam.erl:977 src/mod_mam.erl:995
-#: src/mod_mam.erl:1008 src/mod_mam.erl:1406 src/mod_roster.erl:453
+#: src/gen_iq_handler.erl:119 src/mod_mix_pam.erl:379 src/mod_muc.erl:824
+#: src/mod_muc.erl:1204 src/mod_proxy65_service.erl:242 src/mod_pubsub.erl:3844
+#: src/mod_pubsub.erl:3888 src/mod_pubsub.erl:3910 src/mod_pubsub.erl:3996
+#: src/mod_pubsub.erl:4215 src/mod_push.erl:301 src/mod_push.erl:319
+#: src/mod_mam.erl:977 src/mod_mam.erl:995 src/mod_mam.erl:1008
+#: src/mod_mam.erl:1406 src/mod_roster.erl:453 src/mod_mix.erl:660
 #: src/mod_register.erl:460
 msgid "Database failure"
 msgstr "Errore del database"
@@ -1418,9 +1418,9 @@ msgstr "Nessun limite"
 #: src/mod_offline.erl:356 src/mod_privacy.erl:147 src/mod_privacy.erl:264
 #: src/ejabberd_captcha.erl:314 src/gen_iq_handler.erl:83
 #: src/mod_blocking.erl:93 src/mod_blocking.erl:111 src/mod_http_upload.erl:828
-#: src/mod_mix.erl:680 src/mod_mix_pam.erl:374 src/mod_muc.erl:272
-#: src/mod_muc.erl:705 src/mod_muc.erl:777 src/mod_muc.erl:797
-#: src/mod_muc.erl:828 src/mod_stun_disco.erl:482 src/mod_roster.erl:188
+#: src/mod_mix_pam.erl:374 src/mod_muc.erl:272 src/mod_muc.erl:705
+#: src/mod_muc.erl:777 src/mod_muc.erl:797 src/mod_muc.erl:828
+#: src/mod_stun_disco.erl:482 src/mod_roster.erl:188 src/mod_mix.erl:680
 msgid "No module is handling this query"
 msgstr "Nessun modulo gestisce questa query"
 
@@ -1720,11 +1720,11 @@ msgstr "Altri Moduli Disponibili:"
 msgid "Outgoing s2s Connections"
 msgstr "Connessioni s2s in uscita"
 
-#: src/mod_mix.erl:685 src/mod_pubsub.erl:1384 src/mod_pubsub.erl:1479
-#: src/mod_pubsub.erl:1653 src/mod_pubsub.erl:2262 src/mod_pubsub.erl:2340
-#: src/mod_pubsub.erl:2550 src/mod_pubsub.erl:2644 src/mod_pubsub.erl:3363
-#: src/mod_pubsub.erl:3530 src/mod_muc_room.erl:4117 src/mod_muc_room.erl:4162
-#: src/mod_muc_room.erl:5218
+#: src/mod_pubsub.erl:1384 src/mod_pubsub.erl:1479 src/mod_pubsub.erl:1653
+#: src/mod_pubsub.erl:2262 src/mod_pubsub.erl:2340 src/mod_pubsub.erl:2550
+#: src/mod_pubsub.erl:2644 src/mod_pubsub.erl:3363 src/mod_pubsub.erl:3530
+#: src/mod_muc_room.erl:4117 src/mod_muc_room.erl:4162
+#: src/mod_muc_room.erl:5218 src/mod_mix.erl:685
 msgid "Owner privileges required"
 msgstr "Necessari i privilegi di proprietario"
 
@@ -2807,13 +2807,13 @@ msgstr "Il valore 'get' dell'attributo 'type' non è consentito"
 #: src/mod_last.erl:109 src/mod_matrix_gw.erl:938 src/mod_matrix_gw.erl:957
 #: src/mod_sic.erl:61 src/mod_sic.erl:73 src/mod_stats.erl:54
 #: src/mod_time.erl:53 src/mod_vcard.erl:215 src/mod_vcard.erl:258
-#: src/mod_version.erl:53 src/mod_mix.erl:157 src/mod_mix.erl:205
-#: src/mod_muc.erl:702 src/mod_muc.erl:740 src/mod_muc.erl:782
-#: src/mod_muc.erl:802 src/mod_muc.erl:812 src/mod_proxy65_service.erl:148
-#: src/mod_proxy65_service.erl:165 src/mod_proxy65_service.erl:172
-#: src/mod_pubsub.erl:852 src/mod_pubsub.erl:871 src/mod_pubsub.erl:910
-#: src/mod_stun_disco.erl:479 src/mod_muc_room.erl:4965
-#: src/mod_muc_room.erl:5101
+#: src/mod_version.erl:53 src/mod_muc.erl:702 src/mod_muc.erl:740
+#: src/mod_muc.erl:782 src/mod_muc.erl:802 src/mod_muc.erl:812
+#: src/mod_proxy65_service.erl:148 src/mod_proxy65_service.erl:165
+#: src/mod_proxy65_service.erl:172 src/mod_pubsub.erl:852
+#: src/mod_pubsub.erl:871 src/mod_pubsub.erl:910 src/mod_stun_disco.erl:479
+#: src/mod_muc_room.erl:4965 src/mod_muc_room.erl:5101 src/mod_mix.erl:157
+#: src/mod_mix.erl:205
 msgid "Value 'set' of 'type' attribute is not allowed"
 msgstr "Il valore 'set' dell'attributo 'type' non è consentito"
 
@@ -2985,7 +2985,7 @@ msgstr "Stai per essere rimosso dalla stanza a causa di un arresto del sistema"
 
 #: src/mod_mix.erl:690
 #, fuzzy
-msgid "You are not allowed to do this operations"
+msgid "You are not allowed to do this operation"
 msgstr "Non ti è consentito inviare messaggi privati"
 
 #: src/mod_muc_room.erl:696 src/mod_muc_room.erl:707
