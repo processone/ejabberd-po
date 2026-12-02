@@ -22,11 +22,11 @@ msgstr ""
 msgid " (Add * to the end of field to match substring)"
 msgstr " （在字段末尾添加 * 以匹配子字符串）"
 
-#: src/mod_muc_log.erl:431 src/mod_muc_log.erl:605
+#: src/mod_muc_log.erl:434 src/mod_muc_log.erl:608
 msgid " has set the subject to: "
 msgstr " 已将主题设置为： "
 
-#: src/mod_muc_admin.erl:1195
+#: src/mod_muc_admin.erl:1171
 msgid "# participants"
 msgstr "# 参与者"
 
@@ -45,30 +45,30 @@ msgstr "节点的描述"
 msgid "A friendly name for the node"
 msgstr "节点的友好名称"
 
-#: src/mod_muc_room.erl:2437
+#: src/mod_muc_room.erl:2621
 msgid "A password is required to enter this room"
 msgstr "需要密码才能进入此房间"
 
-#: src/mod_adhoc_api.erl:157 src/mod_adhoc_api.erl:282
+#: src/mod_adhoc_api.erl:155 src/mod_adhoc_api.erl:280
 msgid "API Commands"
 msgstr "API 命令"
 
-#: src/ejabberd_oauth.erl:562
+#: src/ejabberd_oauth.erl:573
 msgid "Accept"
 msgstr "接受"
 
-#: src/ejabberd_s2s.erl:345 src/mod_s2s_dialback.erl:331
-#: src/ejabberd_service.erl:232 src/mod_muc.erl:242 src/mod_muc.erl:731
-#: src/mod_multicast.erl:304 src/mod_http_upload.erl:828
-#: src/mod_announce.erl:282 src/mod_announce.erl:297 src/mod_announce.erl:350
-#: src/mod_announce.erl:467 src/mod_announce.erl:890
-#: src/mod_legacy_auth.erl:146 src/mod_stun_disco.erl:506
+#: src/ejabberd_s2s.erl:345 src/mod_legacy_auth.erl:146
+#: src/mod_s2s_dialback.erl:331 src/ejabberd_c2s.erl:554
+#: src/ejabberd_c2s.erl:843 src/ejabberd_service.erl:242
+#: src/mod_configure.erl:188 src/mod_configure.erl:329
+#: src/mod_configure.erl:456 src/mod_configure.erl:791
+#: src/mod_configure.erl:1719 src/mod_http_upload.erl:858 src/mod_muc.erl:242
+#: src/mod_muc.erl:733 src/mod_multicast.erl:304
 #: src/mod_proxy65_service.erl:197 src/mod_proxy65_service.erl:246
-#: src/ejabberd_c2s.erl:552 src/ejabberd_c2s.erl:840 src/mod_configure.erl:188
-#: src/mod_configure.erl:329 src/mod_configure.erl:456
-#: src/mod_configure.erl:791 src/mod_configure.erl:1719 src/mod_invites.erl:886
-#: src/mod_register.erl:118 src/mod_register.erl:287 src/mod_register.erl:398
-#: src/mod_roster.erl:168
+#: src/mod_stun_disco.erl:506 src/mod_announce.erl:282 src/mod_announce.erl:297
+#: src/mod_announce.erl:350 src/mod_announce.erl:467 src/mod_announce.erl:890
+#: src/mod_invites.erl:892 src/mod_roster.erl:168 src/mod_register.erl:162
+#: src/mod_register.erl:337 src/mod_register.erl:448
 msgid "Access denied by service policy"
 msgstr "服务策略拒绝访问"
 
@@ -76,9 +76,13 @@ msgstr "服务策略拒绝访问"
 msgid "Access model"
 msgstr "访问模型"
 
-#: src/mod_register_web.erl:603
+#: src/mod_register_web.erl:604
 msgid "Account doesn't exist"
 msgstr "账号不存在"
+
+#: src/mod_register.erl:322
+msgid "Account must me authenticated with current password"
+msgstr ""
 
 #: src/mod_configure.erl:1753
 msgid "Action on user"
@@ -108,7 +112,7 @@ msgstr "管理"
 msgid "Administration of "
 msgstr "管理 "
 
-#: src/mod_muc_room.erl:3134
+#: src/mod_muc_room.erl:3451
 msgid "Administrator privileges required"
 msgstr "需要管理员权限"
 
@@ -132,17 +136,17 @@ msgstr "是否允许此 Jabber ID 订阅此 pubsub 节点？"
 msgid "Allow this person to register with the room?"
 msgstr "是否允许此用户在房间注册？"
 
-#: src/mod_muc_log.erl:862
+#: src/mod_muc_log.erl:865
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1915
 msgid "Allow users to change the subject"
 msgstr "允许用户更改主题"
 
-#: src/mod_muc_log.erl:868
+#: src/mod_muc_log.erl:871
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1884
 msgid "Allow users to query other users"
 msgstr "允许用户查询其他用户"
 
-#: src/mod_muc_log.erl:870
+#: src/mod_muc_log.erl:873
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1899
 msgid "Allow users to send invites"
 msgstr "允许用户发送邀请"
@@ -151,17 +155,17 @@ msgstr "允许用户发送邀请"
 msgid "Allow users to send private messages"
 msgstr "允许用户发送私信"
 
-#: src/mod_muc_log.erl:873
+#: src/mod_muc_log.erl:876
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1787
 msgid "Allow visitors to change nickname"
 msgstr "允许参观者更改昵称"
 
-#: src/mod_muc_log.erl:866
+#: src/mod_muc_log.erl:869
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1752
 msgid "Allow visitors to send private messages to"
 msgstr "允许参观者发送私信至"
 
-#: src/mod_muc_log.erl:875
+#: src/mod_muc_log.erl:878
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1768
 msgid "Allow visitors to send status text in presence updates"
 msgstr "允许参观者在在线状态更新中发送状态文本"
@@ -243,20 +247,20 @@ msgid ""
 "retrieve items"
 msgstr "任何拥有 both 或 from 的在线状态订阅的用户都可以订阅和检索项目"
 
-#: src/mod_muc_log.erl:494
+#: src/mod_muc_log.erl:497
 msgid "April"
 msgstr "四月"
 
-#: src/mod_adhoc_api.erl:413 src/mod_adhoc_api.erl:481
+#: src/mod_adhoc_api.erl:411 src/mod_adhoc_api.erl:479
 msgid "Arguments"
 msgstr "参数"
 
-#: src/mod_muc_room.erl:4563 src/mod_muc_room.erl:4701
-#: src/mod_muc_room.erl:5134
+#: src/mod_muc_room.erl:5005 src/mod_muc_room.erl:5143
+#: src/mod_muc_room.erl:5577
 msgid "Assign a hat to a user"
 msgstr "为用户分配头衔"
 
-#: src/mod_mix_pam.erl:362
+#: src/mod_mix_pam.erl:364
 msgid "Attribute 'channel' is required for this request"
 msgstr "此请求要求“channel”属性"
 
@@ -264,11 +268,11 @@ msgstr "此请求要求“channel”属性"
 msgid "Attribute 'id' is mandatory for MIX messages"
 msgstr "对于 MIX 消息，“id”属性是必需的"
 
-#: src/mod_pubsub.erl:1180
+#: src/mod_pubsub.erl:1202
 msgid "Attribute 'jid' is not allowed here"
 msgstr "此处不允许“jid”属性"
 
-#: src/mod_pubsub.erl:1183
+#: src/mod_pubsub.erl:1205
 msgid "Attribute 'node' is not allowed here"
 msgstr "此处不允许“node”属性"
 
@@ -276,11 +280,11 @@ msgstr "此处不允许“node”属性"
 msgid "Attribute 'to' of stanza that triggered challenge"
 msgstr "触发挑战节的“to”属性"
 
-#: src/mod_muc_log.erl:498
+#: src/mod_muc_log.erl:501
 msgid "August"
 msgstr "八月"
 
-#: src/mod_pubsub.erl:1925
+#: src/mod_pubsub.erl:1947
 msgid "Automatic node creation is not enabled"
 msgstr "自动节点创建未启用"
 
@@ -308,9 +312,9 @@ msgstr "备份文件位于 "
 msgid "Bad format"
 msgstr "格式错误"
 
+#: src/mod_vcard_mnesia.erl:105 src/mod_vcard_mnesia.erl:119
 #: src/mod_vcard_sql.erl:233 src/mod_vcard_sql.erl:247
 #: src/mod_vcard_ldap.erl:338 src/mod_vcard_ldap.erl:351
-#: src/mod_vcard_mnesia.erl:105 src/mod_vcard_mnesia.erl:119
 msgid "Birthday"
 msgstr "生日"
 
@@ -348,23 +352,23 @@ msgstr "更改密码"
 msgid "Change User Password"
 msgstr "更改用户密码"
 
-#: src/mod_register.erl:313
+#: src/mod_register.erl:363
 msgid "Changing password is not allowed"
 msgstr "不允许更改密码"
 
-#: src/mod_muc_room.erl:3428
+#: src/mod_muc_room.erl:3803
 msgid "Changing role/affiliation is not allowed"
 msgstr "不允许更改角色/从属关系"
 
-#: src/mod_mix_pam.erl:500
+#: src/mod_mix_pam.erl:502
 msgid "Channel JID"
 msgstr "频道 JID"
 
-#: src/mod_mix.erl:658
+#: src/mod_mix.erl:665
 msgid "Channel already exists"
 msgstr "频道已存在"
 
-#: src/mod_mix.erl:663
+#: src/mod_mix.erl:670
 msgid "Channel does not exist"
 msgstr "频道不存在"
 
@@ -376,31 +380,31 @@ msgstr "频道"
 msgid "Characters not allowed:"
 msgstr "不允许字符："
 
-#: src/mod_muc_log.erl:376 src/mod_muc_log.erl:385
+#: src/mod_muc_log.erl:379 src/mod_muc_log.erl:388
 msgid "Chatroom configuration modified"
 msgstr "聊天室配置已修改"
 
-#: src/mod_muc_log.erl:471
+#: src/mod_muc_log.erl:474
 msgid "Chatroom is created"
 msgstr "聊天室已创建"
 
-#: src/mod_muc_log.erl:473
+#: src/mod_muc_log.erl:476
 msgid "Chatroom is destroyed"
 msgstr "聊天室已解散"
 
-#: src/mod_muc_log.erl:475
+#: src/mod_muc_log.erl:478
 msgid "Chatroom is started"
 msgstr "聊天室已启动"
 
-#: src/mod_muc_log.erl:477
+#: src/mod_muc_log.erl:480
 msgid "Chatroom is stopped"
 msgstr "聊天室已停止"
 
-#: src/mod_muc.erl:1503 src/mod_muc_admin.erl:1216
+#: src/mod_muc.erl:1513 src/mod_muc_admin.erl:1192
 msgid "Chatrooms"
 msgstr "聊天室"
 
-#: src/mod_register.erl:216
+#: src/mod_register.erl:260
 msgid "Choose a username and password to register with this server"
 msgstr "选择用户名和密码以在此服务器上注册"
 
@@ -408,31 +412,31 @@ msgstr "选择用户名和密码以在此服务器上注册"
 msgid "Choose storage type of tables"
 msgstr "选择表的存储类型"
 
-#: src/mod_pubsub.erl:1397
+#: src/mod_pubsub.erl:1419
 msgid "Choose whether to approve this entity's subscription."
 msgstr "选择是否批准此实体的订阅。"
 
+#: src/mod_vcard_mnesia.erl:107 src/mod_vcard_mnesia.erl:121
 #: src/mod_vcard_sql.erl:235 src/mod_vcard_sql.erl:249
 #: src/mod_vcard_ldap.erl:340 src/mod_vcard_ldap.erl:353
-#: src/mod_vcard_mnesia.erl:107 src/mod_vcard_mnesia.erl:121
 msgid "City"
 msgstr "城市"
 
-#: src/mod_stream_mgmt.erl:529
+#: src/mod_stream_mgmt.erl:536
 msgid "Client acknowledged more stanzas than sent by server"
 msgstr "客户端确认的节数多于服务器发送的节数"
 
-#: src/mod_adhoc_api.erl:439
+#: src/mod_adhoc_api.erl:437
 msgid "Clustering"
 msgstr "集群"
 
 #: src/mod_adhoc.erl:78 src/mod_adhoc.erl:105 src/mod_adhoc.erl:121
-#: src/mod_adhoc.erl:137 src/mod_muc_room.erl:4544
+#: src/mod_adhoc.erl:137 src/mod_muc_room.erl:4986
 msgid "Commands"
 msgstr "命令"
 
-#: src/mod_muc.erl:649 src/mod_muc.erl:673 src/mod_muc_room.erl:247
-#: src/mod_muc_room.erl:258
+#: src/mod_muc.erl:651 src/mod_muc.erl:675 src/mod_muc_room.erl:286
+#: src/mod_muc_room.erl:297
 msgid "Conference room does not exist"
 msgstr "会议室不存在"
 
@@ -441,7 +445,7 @@ msgstr "会议室不存在"
 msgid "Configuration"
 msgstr "配置"
 
-#: src/mod_muc_room.erl:3876
+#: src/mod_muc_room.erl:4274
 msgid "Configuration of room ~s"
 msgstr "房间 ~s 的配置"
 
@@ -453,19 +457,19 @@ msgstr "联系地址（通常为房间所有者）"
 msgid "Contacts"
 msgstr "联系人"
 
+#: src/mod_vcard_mnesia.erl:106 src/mod_vcard_mnesia.erl:120
 #: src/mod_vcard_sql.erl:234 src/mod_vcard_sql.erl:248
 #: src/mod_vcard_ldap.erl:339 src/mod_vcard_ldap.erl:352
-#: src/mod_vcard_mnesia.erl:106 src/mod_vcard_mnesia.erl:120
 msgid "Country"
 msgstr "国家/地区"
 
-#: src/mod_invites.erl:657 src/mod_invites.erl:861
+#: src/mod_invites.erl:660 src/mod_invites.erl:867
 #: priv/mod_invites/client.html:2 priv/mod_invites/invite.html:2
 msgid "Create Account"
 msgstr "创建账号"
 
-#: src/mod_muc_room.erl:4560 src/mod_muc_room.erl:4689
-#: src/mod_muc_room.erl:5099
+#: src/mod_muc_room.erl:5002 src/mod_muc_room.erl:5131
+#: src/mod_muc_room.erl:5542
 msgid "Create a Hat"
 msgstr "创建头衔"
 
@@ -481,28 +485,28 @@ msgstr "数据库"
 msgid "Database Tables Configuration at "
 msgstr "数据库表配置在 "
 
-#: src/mod_private.erl:195 src/mod_private.erl:202 src/mod_last.erl:185
-#: src/node_flat_sql.erl:809 src/mod_offline.erl:344 src/mod_offline.erl:735
-#: src/mod_muc.erl:822 src/mod_muc.erl:1196 src/mod_mam.erl:868
-#: src/mod_mam.erl:886 src/mod_mam.erl:916 src/mod_mam.erl:1290
-#: src/mod_privacy.erl:165 src/mod_privacy.erl:183 src/mod_privacy.erl:277
-#: src/mod_privacy.erl:293 src/mod_privacy.erl:326 src/mod_privacy.erl:343
-#: src/mod_vcard.erl:248 src/mod_blocking.erl:261 src/mod_mix_pam.erl:377
-#: src/mod_push.erl:301 src/mod_push.erl:316 src/mod_mix.erl:653
-#: src/mod_proxy65_service.erl:242 src/mod_carboncopy.erl:93
-#: src/mod_pubsub.erl:3815 src/mod_pubsub.erl:3859 src/mod_pubsub.erl:3881
-#: src/mod_pubsub.erl:3967 src/mod_pubsub.erl:4186
+#: src/mod_carboncopy.erl:93 src/mod_last.erl:185 src/mod_offline.erl:344
+#: src/mod_offline.erl:735 src/mod_privacy.erl:165 src/mod_privacy.erl:183
+#: src/mod_privacy.erl:277 src/mod_privacy.erl:293 src/mod_privacy.erl:326
+#: src/mod_privacy.erl:343 src/mod_private.erl:195 src/mod_private.erl:202
+#: src/mod_vcard.erl:248 src/node_flat_sql.erl:809
 #: src/nodetree_tree_sql.erl:100 src/nodetree_tree_sql.erl:130
 #: src/nodetree_tree_sql.erl:144 src/nodetree_tree_sql.erl:321
-#: src/mod_register.erl:410 src/mod_roster.erl:453
+#: src/gen_iq_handler.erl:119 src/mod_mix.erl:660 src/mod_mix_pam.erl:379
+#: src/mod_muc.erl:824 src/mod_muc.erl:1204 src/mod_proxy65_service.erl:242
+#: src/mod_pubsub.erl:3844 src/mod_pubsub.erl:3888 src/mod_pubsub.erl:3910
+#: src/mod_pubsub.erl:3996 src/mod_pubsub.erl:4215 src/mod_push.erl:301
+#: src/mod_push.erl:319 src/mod_mam.erl:977 src/mod_mam.erl:995
+#: src/mod_mam.erl:1008 src/mod_mam.erl:1406 src/mod_roster.erl:453
+#: src/mod_register.erl:460
 msgid "Database failure"
 msgstr "数据库失败"
 
-#: src/mod_muc_log.erl:502
+#: src/mod_muc_log.erl:505
 msgid "December"
 msgstr "十二月"
 
-#: src/mod_muc_log.erl:860
+#: src/mod_muc_log.erl:863
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2062
 msgid "Default users as participants"
 msgstr "默认用户为参与者"
@@ -530,8 +534,8 @@ msgstr "传递事件通知"
 msgid "Deliver payloads with event notifications"
 msgstr "用事件通知传递有效负载"
 
-#: src/mod_muc_room.erl:4561 src/mod_muc_room.erl:4693
-#: src/mod_muc_room.erl:5120
+#: src/mod_muc_room.erl:5003 src/mod_muc_room.erl:5135
+#: src/mod_muc_room.erl:5563
 msgid "Destroy a Hat"
 msgstr "删除头衔"
 
@@ -571,13 +575,13 @@ msgstr "动态指定项目发布者的 replyto"
 msgid "Edit Properties"
 msgstr "编辑属性"
 
-#: src/mod_muc_room.erl:5479
+#: src/mod_muc_room.erl:5929
 msgid "Either approve or decline the voice request."
 msgstr "批准或拒绝发言权请求。"
 
+#: src/mod_vcard_mnesia.erl:108 src/mod_vcard_mnesia.erl:122
 #: src/mod_vcard_sql.erl:236 src/mod_vcard_sql.erl:250
 #: src/mod_vcard_ldap.erl:341 src/mod_vcard_ldap.erl:354
-#: src/mod_vcard_mnesia.erl:108 src/mod_vcard_mnesia.erl:122
 msgid "Email"
 msgstr "电子邮件"
 
@@ -589,7 +593,7 @@ msgstr "电子邮件地址"
 msgid "Enable hats"
 msgstr "启用头衔"
 
-#: src/mod_muc_log.erl:871
+#: src/mod_muc_log.erl:874
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1929
 msgid "Enable logging"
 msgstr "启用日志记录"
@@ -607,7 +611,7 @@ msgstr "不支持没有“node”属性就启用推送"
 msgid "End User Session"
 msgstr "结束用户会话"
 
-#: src/mod_muc.erl:1148
+#: src/mod_muc.erl:1156
 msgid "Enter nickname you want to register"
 msgstr "输入您要注册的昵称"
 
@@ -627,7 +631,7 @@ msgstr "输入 jabberd14 spool 文件的路径"
 msgid "Enter path to text file"
 msgstr "输入文本文件的路径"
 
-#: src/ejabberd_captcha.erl:73
+#: src/ejabberd_captcha.erl:78
 #: _build/translations/lib/xmpp/src/captcha_form.erl:837
 msgid "Enter the text you see"
 msgstr "输入您看到的文本"
@@ -668,7 +672,7 @@ msgstr "常见问题条目"
 msgid "Failed to activate bytestream"
 msgstr "无法激活字节流"
 
-#: src/mod_muc_room.erl:1306
+#: src/mod_muc_room.erl:1378
 msgid "Failed to extract JID from your voice request approval"
 msgstr "无法从您的发言权请求批准中提取 JID"
 
@@ -676,26 +680,26 @@ msgstr "无法从您的发言权请求批准中提取 JID"
 msgid "Failed to map delegated namespace to external component"
 msgstr "无法将委托命名空间映射到外部组件"
 
-#: src/mod_http_upload.erl:893
+#: src/mod_http_upload.erl:923
 msgid "Failed to parse HTTP response"
 msgstr "无法解析 HTTP 响应"
 
-#: src/mod_muc_room.erl:4024
+#: src/mod_muc_room.erl:4422
 msgid "Failed to process option '~s'"
 msgstr "无法处理选项“~s”"
 
+#: src/mod_vcard_mnesia.erl:103 src/mod_vcard_mnesia.erl:117
 #: src/mod_vcard_sql.erl:231 src/mod_vcard_sql.erl:245
 #: src/mod_vcard_ldap.erl:336 src/mod_vcard_ldap.erl:349
-#: src/mod_vcard_mnesia.erl:103 src/mod_vcard_mnesia.erl:117
 #: _build/translations/lib/xmpp/src/muc_register.erl:522
 msgid "Family Name"
 msgstr "姓氏"
 
-#: src/mod_muc_log.erl:492
+#: src/mod_muc_log.erl:495
 msgid "February"
 msgstr "二月"
 
-#: src/mod_http_upload.erl:839
+#: src/mod_http_upload.erl:869
 msgid "File larger than ~w bytes"
 msgstr "文件大于 ~w 字节"
 
@@ -703,7 +707,7 @@ msgstr "文件大于 ~w 字节"
 msgid "Fill in the form to search for any matching XMPP User"
 msgstr "填写表单以搜索任何匹配的 XMPP 用户"
 
-#: src/mod_muc_log.erl:485
+#: src/mod_muc_log.erl:488
 msgid "Friday"
 msgstr "周五"
 
@@ -719,9 +723,9 @@ msgstr "房间管理员的完整列表"
 msgid "Full List of Room Owners"
 msgstr "房间所有者的完整列表"
 
+#: src/mod_vcard_mnesia.erl:100 src/mod_vcard_mnesia.erl:114
 #: src/mod_vcard_sql.erl:228 src/mod_vcard_sql.erl:242
 #: src/mod_vcard_ldap.erl:333 src/mod_vcard_ldap.erl:346
-#: src/mod_vcard_mnesia.erl:100 src/mod_vcard_mnesia.erl:114
 msgid "Full Name"
 msgstr "全名"
 
@@ -765,7 +769,7 @@ msgstr "获取在线用户数"
 msgid "Get Number of Registered Users"
 msgstr "获取注册用户数"
 
-#: src/mod_pubsub.erl:1043
+#: src/mod_pubsub.erl:1065
 msgid "Get Pending"
 msgstr "获取待处理"
 
@@ -793,7 +797,7 @@ msgstr "名字"
 msgid "Grant voice to this person?"
 msgstr "是否授予此用户发言权？"
 
-#: src/mod_http_upload.erl:205
+#: src/mod_http_upload.erl:206
 msgid "HTTP File Upload"
 msgstr "HTTP 文件上传"
 
@@ -805,31 +809,31 @@ msgstr "根据房间中可用头衔列表计算的散列"
 msgid "Hash of the vCard-temp avatar of this room"
 msgstr "此房间的 vCard-temp 头像的散列"
 
-#: src/mod_muc_room.erl:5089 src/mod_muc_room.erl:5103
-#: src/mod_muc_room.erl:5188
+#: src/mod_muc_room.erl:5532 src/mod_muc_room.erl:5546
+#: src/mod_muc_room.erl:5631
 msgid "Hat URI"
 msgstr "头衔 URI"
 
-#: src/mod_muc_room.erl:5093 src/mod_muc_room.erl:5111
-#: src/mod_muc_room.erl:5192
+#: src/mod_muc_room.erl:5536 src/mod_muc_room.erl:5554
+#: src/mod_muc_room.erl:5635
 msgid "Hat hue"
 msgstr "头衔色调"
 
-#: src/mod_muc_room.erl:5091 src/mod_muc_room.erl:5107
-#: src/mod_muc_room.erl:5190
+#: src/mod_muc_room.erl:5534 src/mod_muc_room.erl:5550
+#: src/mod_muc_room.erl:5633
 msgid "Hat title"
 msgstr "头衔标题"
 
-#: src/mod_muc_room.erl:5248
+#: src/mod_muc_room.erl:5691
 msgid "Hats limit exceeded"
 msgstr "已超过头衔限制"
 
-#: src/mod_s2s_dialback.erl:333 src/mod_register_web.erl:601
-#: src/mod_invites.erl:1335
+#: src/mod_s2s_dialback.erl:333 src/mod_register_web.erl:602
+#: src/mod_invites.erl:1345
 msgid "Host unknown"
 msgstr "主机未知"
 
-#: src/mod_invites.erl:1337
+#: src/mod_invites.erl:1347
 msgid "Hostname invalid"
 msgstr "主机名无效"
 
@@ -841,7 +845,7 @@ msgstr "IP 地址"
 msgid "Idle connection"
 msgstr "空闲连接"
 
-#: src/ejabberd_captcha.erl:125
+#: src/ejabberd_captcha.erl:167
 msgid "If you don't see the CAPTCHA image here, visit the web page."
 msgstr "如果您在此处没有看到验证码图片，请访问网页。"
 
@@ -877,31 +881,31 @@ msgstr "从 PIEFXIS 文件（XEP-0227）导入用户数据："
 msgid "Import users data from jabberd14 spool directory:"
 msgstr "从 jabberd14 spool 目录导入用户数据："
 
-#: src/ejabberd_service.erl:219
+#: src/ejabberd_service.erl:229
 msgid "Improper domain part of 'from' attribute"
 msgstr "“from”属性域名部分不正确"
 
-#: src/mod_muc_room.erl:468
+#: src/mod_muc_room.erl:509
 msgid "Improper message type"
 msgstr "消息类型不正确"
 
-#: src/mod_invites_register.erl:307 src/mod_muc_room.erl:4746
-#: src/ejabberd_captcha.erl:221 src/mod_register.erl:192
+#: src/ejabberd_captcha.erl:304 src/mod_invites_register.erl:308
+#: src/mod_muc_room.erl:5188 src/mod_register.erl:236
 msgid "Incorrect CAPTCHA submit"
 msgstr "提交的验证码不正确"
 
-#: src/mod_muc.erl:1219 src/mod_invites_register.erl:303
-#: src/mod_muc_room.erl:3749 src/mod_vcard.erl:277 src/mod_pubsub.erl:1254
-#: src/mod_register.erl:188
+#: src/mod_vcard.erl:277 src/mod_muc.erl:1227 src/mod_pubsub.erl:1276
+#: src/mod_invites_register.erl:304 src/mod_muc_room.erl:4147
+#: src/mod_register.erl:232
 msgid "Incorrect data form"
 msgstr "数据表单不正确"
 
-#: src/mod_muc_room.erl:2487 src/mod_register_web.erl:599
-#: src/mod_register.erl:143
+#: src/mod_register_web.erl:600 src/mod_muc_room.erl:2671
+#: src/mod_register.erl:187
 msgid "Incorrect password"
 msgstr "密码不正确"
 
-#: src/mod_adhoc.erl:233 src/mod_muc_room.erl:5067
+#: src/mod_adhoc.erl:233 src/mod_muc_room.erl:5510
 msgid "Incorrect value of 'action' attribute"
 msgstr "“action”属性的值不正确"
 
@@ -923,7 +927,7 @@ msgstr "安装"
 msgid "Installed Modules:"
 msgstr "已安装的模块："
 
-#: src/mod_privilege.erl:244
+#: src/mod_privilege.erl:246
 msgid "Insufficient privilege"
 msgstr "权限不足"
 
@@ -931,23 +935,23 @@ msgstr "权限不足"
 msgid "Internal server error"
 msgstr "内部服务器错误"
 
-#: src/mod_privilege.erl:538
+#: src/mod_privilege.erl:540
 msgid "Invalid 'from' attribute in forwarded message"
 msgstr "转发消息中的“from”属性无效"
 
-#: src/mod_stream_mgmt.erl:844
+#: src/mod_stream_mgmt.erl:851
 msgid "Invalid 'previd' value"
 msgstr "“previd”值无效"
 
-#: src/mod_muc_room.erl:4596
+#: src/mod_muc_room.erl:5038
 msgid "Invalid node name"
 msgstr "节点名称无效"
 
-#: src/mod_muc_room.erl:5524
+#: src/mod_muc_room.erl:5974
 msgid "Invitations are not allowed in this conference"
 msgstr "此会议中不允许邀请"
 
-#: src/mod_invites.erl:653 src/mod_invites.erl:863
+#: src/mod_invites.erl:656 src/mod_invites.erl:869
 msgid "Invite User"
 msgstr "邀请用户"
 
@@ -956,7 +960,7 @@ msgstr "邀请用户"
 msgid "Invites"
 msgstr "邀请"
 
-#: src/mod_muc_room.erl:441 src/mod_muc_room.erl:604 src/mod_muc_room.erl:1487
+#: src/mod_muc_room.erl:482 src/mod_muc_room.erl:645 src/mod_muc_room.erl:1555
 msgid ""
 "It is not allowed to send error messages to the room. The participant (~s) "
 "has sent an error message (~s) and got kicked from the room"
@@ -964,13 +968,18 @@ msgstr ""
 "不允许向此房间发送错误消息。该参与者（~s）已发送错误消息（~s），并已被踢出房"
 "间"
 
-#: src/mod_muc_room.erl:618
+#: src/mod_muc_room.erl:659
 msgid "It is not allowed to send private messages of type \"groupchat\""
 msgstr "不允许发送“groupchat”类型的私信"
 
-#: src/mod_muc_room.erl:452
+#: src/mod_muc_room.erl:493
 msgid "It is not allowed to send private messages to the conference"
 msgstr "不允许向会议发送私信"
+
+#: src/mod_mam.erl:1402
+#, fuzzy
+msgid "Item Not Found"
+msgstr "未找到"
 
 #: src/mod_jidprep.erl:137
 msgid "JID normalization denied by service policy"
@@ -980,39 +989,39 @@ msgstr "服务策略拒绝 JID 规范化"
 msgid "JID normalization failed"
 msgstr "JID 规范化失败"
 
-#: src/mod_vcard_sql.erl:241 src/mod_muc_room.erl:5138
-#: src/mod_muc_room.erl:5156 src/mod_muc_room.erl:5186
-#: src/mod_muc_admin.erl:1194 src/mod_vcard_mnesia.erl:113
+#: src/mod_vcard_mnesia.erl:113 src/mod_vcard_sql.erl:241
 #: src/mod_configure.erl:1071 src/mod_configure.erl:1088
 #: src/mod_configure.erl:1097 src/mod_configure.erl:1106
 #: src/mod_configure.erl:1116 src/mod_configure.erl:1126
 #: src/mod_configure.erl:1140 src/mod_configure.erl:1150
 #: src/mod_configure.erl:1159 src/mod_configure.erl:1575
 #: src/mod_configure.erl:1607 src/mod_configure.erl:1632
+#: src/mod_muc_admin.erl:1170 src/mod_muc_room.erl:5581
+#: src/mod_muc_room.erl:5599 src/mod_muc_room.erl:5629
 msgid "Jabber ID"
 msgstr "Jabber ID"
 
-#: src/mod_muc_log.erl:491
+#: src/mod_muc_log.erl:494
 msgid "January"
 msgstr "一月"
 
-#: src/mod_mix_pam.erl:510
+#: src/mod_mix_pam.erl:512
 msgid "Joined MIX channels of ~ts"
 msgstr "加入了 ~ts 的 MIX 频道"
 
-#: src/mod_mix_pam.erl:475
+#: src/mod_mix_pam.erl:477
 msgid "Joined MIX channels:"
 msgstr "加入了 MIX 频道："
 
-#: src/mod_muc_log.erl:497
+#: src/mod_muc_log.erl:500
 msgid "July"
 msgstr "七月"
 
-#: src/mod_muc_log.erl:496
+#: src/mod_muc_log.erl:499
 msgid "June"
 msgstr "六月"
 
-#: src/mod_muc_admin.erl:1200
+#: src/mod_muc_admin.erl:1176
 msgid "Just created"
 msgstr "刚刚创建"
 
@@ -1024,7 +1033,7 @@ msgstr "上次活动"
 msgid "Last login"
 msgstr "上次登录"
 
-#: src/mod_muc_admin.erl:1196
+#: src/mod_muc_admin.erl:1172
 msgid "Last message"
 msgstr "最后一条消息"
 
@@ -1041,13 +1050,17 @@ msgid ""
 "Least significant bits of SHA-256 hash of text should equal hexadecimal label"
 msgstr "文本的 SHA-256 散列的最低有效位应等于十六进制标签"
 
-#: src/mod_muc_room.erl:4562 src/mod_muc_room.erl:4697
-#: src/mod_muc_room.erl:5086
+#: src/mod_muc_room.erl:5004 src/mod_muc_room.erl:5139
+#: src/mod_muc_room.erl:5529
 msgid "List of Hats"
 msgstr "头衔列表"
 
-#: src/mod_muc_room.erl:4565 src/mod_muc_room.erl:4709
-#: src/mod_muc_room.erl:5183
+#: _build/translations/lib/xmpp/src/mam_query.erl:540
+msgid "List of stanza ids to retrieve"
+msgstr ""
+
+#: src/mod_muc_room.erl:5007 src/mod_muc_room.erl:5151
+#: src/mod_muc_room.erl:5626
 msgid "List users with hats"
 msgstr "列出有头衔的用户"
 
@@ -1055,54 +1068,54 @@ msgstr "列出有头衔的用户"
 msgid "Logged Out"
 msgstr "已登出"
 
-#: src/mod_muc_admin.erl:1199
+#: src/mod_muc_admin.erl:1175
 msgid "Logging"
 msgstr "日志记录"
 
-#: src/mod_mam.erl:872
+#: src/mod_mam.erl:981
 msgid "MAM preference modification denied by service policy"
 msgstr "服务策略拒绝修改 MAM 首选项"
 
-#: src/mod_muc_log.erl:849
+#: src/mod_muc_log.erl:852
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2155
 msgid "Make participants list public"
 msgstr "公开参与者列表"
 
-#: src/mod_muc_log.erl:877
+#: src/mod_muc_log.erl:880
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1852
 msgid "Make room CAPTCHA protected"
 msgstr "启用房间验证码保护"
 
-#: src/mod_muc_log.erl:856
+#: src/mod_muc_log.erl:859
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2033
 msgid "Make room members-only"
 msgstr "将房间设为仅成员"
 
-#: src/mod_muc_log.erl:858
+#: src/mod_muc_log.erl:861
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2047
 msgid "Make room moderated"
 msgstr "启用房间发言审核"
 
-#: src/mod_muc_log.erl:851
+#: src/mod_muc_log.erl:854
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2079
 msgid "Make room password protected"
 msgstr "启用房间密码保护"
 
-#: src/mod_muc_log.erl:845
+#: src/mod_muc_log.erl:848
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2093
 msgid "Make room persistent"
 msgstr "将房间设为持久"
 
-#: src/mod_muc_log.erl:847
+#: src/mod_muc_log.erl:850
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2140
 msgid "Make room public searchable"
 msgstr "将房间设为可公开搜索"
 
-#: src/mod_register.erl:396
+#: src/mod_register.erl:446
 msgid "Malformed username"
 msgstr "用户名格式不正确"
 
-#: src/mod_muc_log.erl:493
+#: src/mod_muc_log.erl:496
 msgid "March"
 msgstr "三月"
 
@@ -1125,7 +1138,7 @@ msgstr "最大有效负载大小（字节）"
 msgid "Maximum Number of History Messages Returned by Room"
 msgstr "房间返回的最大历史消息数"
 
-#: src/mod_muc_log.erl:883
+#: src/mod_muc_log.erl:886
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2019
 msgid "Maximum Number of Occupants"
 msgstr "最大使用者数"
@@ -1134,7 +1147,7 @@ msgstr "最大使用者数"
 msgid "Maximum file size"
 msgstr "最大文件大小"
 
-#: src/mod_invites_http.erl:693 src/mod_invites.erl:1339
+#: src/mod_invites.erl:1349 src/mod_invites_http.erl:678
 msgid "Maximum number of invites reached"
 msgstr "已达到最大邀请数"
 
@@ -1142,7 +1155,7 @@ msgstr "已达到最大邀请数"
 msgid "Maximum number of items to persist"
 msgstr "要保留的最大项目数"
 
-#: src/mod_muc_log.erl:495
+#: src/mod_muc_log.erl:498
 msgid "May"
 msgstr "五月"
 
@@ -1150,7 +1163,7 @@ msgstr "五月"
 msgid "Members are allowed to invite others"
 msgstr "允许成员邀请他人"
 
-#: src/mod_muc_room.erl:2374
+#: src/mod_muc_room.erl:2555
 msgid "Membership is required to enter this room"
 msgstr "需要成员资格才能进入此房间"
 
@@ -1166,12 +1179,12 @@ msgstr ""
 msgid "Mere Availability in XMPP (No Show Value)"
 msgstr "XMPP 中的可用性（无显示值）"
 
-#: src/mod_announce.erl:573 src/mod_configure.erl:1024
-#: src/mod_configure.erl:1064
+#: src/mod_configure.erl:1024 src/mod_configure.erl:1064
+#: src/mod_announce.erl:573
 msgid "Message body"
 msgstr "消息正文"
 
-#: src/mod_privilege.erl:543
+#: src/mod_privilege.erl:545
 msgid "Message not found in forwarded payload"
 msgstr "在转发的有效负载中未找到消息"
 
@@ -1189,9 +1202,9 @@ msgstr "标题类型的消息"
 msgid "Messages of type normal"
 msgstr "普通类型的消息"
 
+#: src/mod_vcard_mnesia.erl:102 src/mod_vcard_mnesia.erl:116
 #: src/mod_vcard_sql.erl:230 src/mod_vcard_sql.erl:244
 #: src/mod_vcard_ldap.erl:335 src/mod_vcard_ldap.erl:348
-#: src/mod_vcard_mnesia.erl:102 src/mod_vcard_mnesia.erl:116
 msgid "Middle Name"
 msgstr "中间名"
 
@@ -1203,8 +1216,8 @@ msgstr "发言权请求的最短间隔时间（秒）"
 msgid "Moderator"
 msgstr "主持人"
 
-#: src/mod_muc_room.erl:3142 src/mod_muc_room.erl:4800
-#: src/mod_muc_room.erl:4856 src/mod_muc_room.erl:4914
+#: src/mod_muc_room.erl:3459 src/mod_muc_room.erl:5242
+#: src/mod_muc_room.erl:5298 src/mod_muc_room.erl:5356
 msgid "Moderator privileges required"
 msgstr "需要主持人权限"
 
@@ -1215,16 +1228,12 @@ msgstr "需要主持人权限"
 msgid "Moderators Only"
 msgstr "仅主持人"
 
-#: src/gen_iq_handler.erl:119
-msgid "Module failed to handle the query"
-msgstr "模块无法处理查询"
-
-#: src/mod_muc_log.erl:481
+#: src/mod_muc_log.erl:484
 msgid "Monday"
 msgstr "周一"
 
-#: src/mod_muc_admin.erl:812 src/mod_muc_admin.erl:815
-#: src/mod_muc_admin.erl:821 src/mod_muc_admin.erl:829
+#: src/mod_muc_admin.erl:788 src/mod_muc_admin.erl:791
+#: src/mod_muc_admin.erl:797 src/mod_muc_admin.erl:805
 msgid "Multi-User Chat"
 msgstr "多用户聊天"
 
@@ -1240,8 +1249,8 @@ msgstr "按照 RFC6121，多个 <item/> 元素是不允许的"
 msgid "NOT FOUND"
 msgstr "未找到"
 
-#: src/mod_vcard_sql.erl:229 src/mod_vcard_sql.erl:243
 #: src/mod_vcard_mnesia.erl:101 src/mod_vcard_mnesia.erl:115
+#: src/mod_vcard_sql.erl:229 src/mod_vcard_sql.erl:243
 msgid "Name"
 msgstr "名称"
 
@@ -1254,11 +1263,11 @@ msgstr "房间讨论的自然语言"
 msgid "Natural-Language Room Name"
 msgstr "自然语言房间名称"
 
-#: src/mod_muc_room.erl:3355
+#: src/mod_muc_room.erl:3729
 msgid "Neither 'jid' nor 'nick' attribute found"
 msgstr "未找到“jid”和“nick”属性"
 
-#: src/mod_muc_room.erl:3124 src/mod_muc_room.erl:3360
+#: src/mod_muc_room.erl:3441 src/mod_muc_room.erl:3734
 msgid "Neither 'role' nor 'affiliation' attribute found"
 msgstr "未找到“role”或“affiliation”属性"
 
@@ -1272,32 +1281,32 @@ msgstr "从不"
 msgid "New Password:"
 msgstr "新密码："
 
+#: src/mod_vcard_mnesia.erl:104 src/mod_vcard_mnesia.erl:118
 #: src/mod_vcard_sql.erl:232 src/mod_vcard_sql.erl:246
 #: src/mod_vcard_ldap.erl:337 src/mod_vcard_ldap.erl:350
-#: src/mod_vcard_mnesia.erl:104 src/mod_vcard_mnesia.erl:118
 #: _build/translations/lib/xmpp/src/muc_register.erl:536
 #: _build/translations/lib/xmpp/src/muc_request.erl:405
 msgid "Nickname"
 msgstr "昵称"
 
-#: src/mod_muc.erl:1147
+#: src/mod_muc.erl:1155
 msgid "Nickname Registration at "
 msgstr "昵称注册于 "
 
-#: src/mod_muc_room.erl:1436 src/mod_muc_room.erl:2395
-#: src/mod_muc_room.erl:4823
+#: src/mod_muc_room.erl:1508 src/mod_muc_room.erl:2576
+#: src/mod_muc_room.erl:5265
 msgid "Nickname can't be empty"
 msgstr "昵称不能为空"
 
-#: src/mod_muc_room.erl:3372
+#: src/mod_muc_room.erl:3746
 msgid "Nickname ~s does not exist in the room"
 msgstr "昵称 ~s 在房间中不存在"
 
-#: src/mod_muc_room.erl:3772
+#: src/mod_muc_room.erl:4170
 msgid "No 'affiliation' attribute found"
 msgstr "未找到“affiliation”属性"
 
-#: src/mod_muc_room.erl:3106
+#: src/mod_muc_room.erl:3423
 msgid "No 'item' element found"
 msgstr "未找到“item”元素"
 
@@ -1305,7 +1314,7 @@ msgstr "未找到“item”元素"
 msgid "No 'password' found in data form"
 msgstr "在数据表单中未找到“password”"
 
-#: src/mod_register.erl:148
+#: src/mod_register.erl:192
 msgid "No 'password' found in this query"
 msgstr "此查询中未找到“password”"
 
@@ -1315,11 +1324,11 @@ msgstr "此查询中未找到“password”"
 msgid "No 'path' found in data form"
 msgstr "在数据表单中未找到“path”"
 
-#: src/mod_muc_room.erl:5520
+#: src/mod_muc_room.erl:5970
 msgid "No 'to' attribute found in the invitation"
 msgstr "邀请中未找到“to”属性"
 
-#: src/mod_privilege.erl:552
+#: src/mod_privilege.erl:554
 msgid "No <forwarded/> element found"
 msgstr "未找到 <forwarded/> 元素"
 
@@ -1343,15 +1352,15 @@ msgstr "未找到可用资源"
 msgid "No body provided for announce message"
 msgstr "未提供公告消息正文"
 
-#: src/mod_muc_room.erl:1330 src/gen_iq_handler.erl:89
+#: src/gen_iq_handler.erl:90 src/mod_muc_room.erl:1402
 msgid "No child elements found"
 msgstr "未找到子元素"
 
-#: src/mod_pubsub.erl:1243
+#: src/mod_pubsub.erl:1265
 msgid "No data form found"
 msgstr "未找到数据表单"
 
-#: src/mod_disco.erl:168 src/mod_mam.erl:641 src/mod_vcard.erl:303
+#: src/mod_disco.erl:168 src/mod_vcard.erl:303 src/mod_mam.erl:718
 msgid "No features available"
 msgstr "无可用功能"
 
@@ -1363,30 +1372,30 @@ msgstr "没有钩子处理此命令"
 msgid "No info about last activity found"
 msgstr "未找到有关上次活动的信息"
 
-#: src/mod_blocking.erl:88
+#: src/mod_blocking.erl:100
 msgid "No items found in this query"
 msgstr "此查询中未找到项目"
 
-#: src/mod_muc_room.erl:3894
+#: src/mod_muc_room.erl:4292
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1997
 msgid "No limit"
 msgstr "无限制"
 
-#: src/mod_jidprep.erl:141 src/mod_offline.erl:356 src/mod_muc.erl:272
-#: src/mod_muc.erl:703 src/mod_muc.erl:775 src/mod_muc.erl:795
-#: src/mod_muc.erl:826 src/mod_matrix_gw.erl:952 src/mod_matrix_gw.erl:966
-#: src/mod_privacy.erl:147 src/mod_privacy.erl:264 src/mod_blocking.erl:81
-#: src/mod_blocking.erl:99 src/mod_mix_pam.erl:372 src/ejabberd_captcha.erl:231
-#: src/mod_http_upload.erl:798 src/mod_mix.erl:673 src/mod_stun_disco.erl:482
-#: src/gen_iq_handler.erl:82 src/mod_roster.erl:188
+#: src/mod_jidprep.erl:141 src/mod_matrix_gw.erl:952 src/mod_matrix_gw.erl:966
+#: src/mod_offline.erl:356 src/mod_privacy.erl:147 src/mod_privacy.erl:264
+#: src/ejabberd_captcha.erl:314 src/gen_iq_handler.erl:83
+#: src/mod_blocking.erl:93 src/mod_blocking.erl:111 src/mod_http_upload.erl:828
+#: src/mod_mix.erl:680 src/mod_mix_pam.erl:374 src/mod_muc.erl:272
+#: src/mod_muc.erl:705 src/mod_muc.erl:777 src/mod_muc.erl:797
+#: src/mod_muc.erl:828 src/mod_stun_disco.erl:482 src/mod_roster.erl:188
 msgid "No module is handling this query"
 msgstr "没有模块正在处理此查询"
 
-#: src/mod_pubsub.erl:1609
+#: src/mod_pubsub.erl:1631
 msgid "No node specified"
 msgstr "未指定节点"
 
-#: src/mod_pubsub.erl:1486
+#: src/mod_pubsub.erl:1508
 msgid "No pending subscriptions found"
 msgstr "未找到待处理的订阅"
 
@@ -1420,7 +1429,7 @@ msgstr "未找到此项目的统计数据"
 msgid "Nobody"
 msgstr "没有人"
 
-#: src/mod_muc_admin.erl:1202
+#: src/mod_muc_admin.erl:1178
 msgid "Node"
 msgstr "节点"
 
@@ -1436,12 +1445,12 @@ msgstr "节点已存在"
 msgid "Node index not found"
 msgstr "未找到节点索引"
 
-#: src/mod_muc.erl:773 src/mod_muc.erl:1075 src/mod_matrix_gw.erl:950
-#: src/mod_matrix_gw.erl:964 src/nodetree_tree.erl:77 src/nodetree_tree.erl:83
-#: src/mod_muc_room.erl:4546 src/mod_muc_room.erl:4580
-#: src/mod_muc_room.erl:4711 src/mod_muc_room.erl:4729
-#: src/mod_muc_room.erl:4733 src/ejabberd_web_admin.erl:644
-#: src/nodetree_tree_sql.erl:132 src/nodetree_tree_sql.erl:146
+#: src/mod_matrix_gw.erl:950 src/mod_matrix_gw.erl:964 src/nodetree_tree.erl:77
+#: src/nodetree_tree.erl:83 src/nodetree_tree_sql.erl:132
+#: src/nodetree_tree_sql.erl:146 src/mod_muc.erl:775 src/mod_muc.erl:1083
+#: src/ejabberd_web_admin.erl:644 src/mod_muc_room.erl:4988
+#: src/mod_muc_room.erl:5022 src/mod_muc_room.erl:5153
+#: src/mod_muc_room.erl:5171 src/mod_muc_room.erl:5175
 msgid "Node not found"
 msgstr "未找到节点"
 
@@ -1453,11 +1462,11 @@ msgstr "节点 ~p"
 msgid "Nodeprep has failed"
 msgstr "Nodeprep 已失败"
 
-#: src/ejabberd_web_admin.erl:1543 src/ejabberd_web_admin.erl:1566
+#: src/ejabberd_web_admin.erl:1547 src/ejabberd_web_admin.erl:1570
 msgid "Nodes"
 msgstr "节点"
 
-#: src/mod_mix_pam.erl:498
+#: src/mod_mix_pam.erl:500
 msgid "None"
 msgstr "无"
 
@@ -1465,11 +1474,11 @@ msgstr "无"
 msgid "Not Found"
 msgstr "未找到"
 
-#: src/mod_register.erl:406
+#: src/mod_register.erl:456
 msgid "Not allowed"
 msgstr "不允许"
 
-#: src/mod_last.erl:128 src/mod_disco.erl:240 src/mod_disco.erl:299
+#: src/mod_disco.erl:240 src/mod_disco.erl:299 src/mod_last.erl:128
 msgid "Not subscribed"
 msgstr "未订阅"
 
@@ -1488,7 +1497,7 @@ msgstr "节点配置更改时通知订阅者"
 msgid "Notify subscribers when the node is deleted"
 msgstr "删除节点时通知订阅者"
 
-#: src/mod_muc_log.erl:501
+#: src/mod_muc_log.erl:504
 msgid "November"
 msgstr "十一月"
 
@@ -1532,7 +1541,7 @@ msgid ""
 msgstr ""
 "自动清除项目前的秒数，`max` 表示除服务器强制规定的最大值外无其他特定限制"
 
-#: src/ejabberd_captcha.erl:182
+#: src/ejabberd_captcha.erl:236
 msgid "OK"
 msgstr "确定"
 
@@ -1544,7 +1553,7 @@ msgstr "使用者可以更改主题"
 msgid "Occupants are allowed to query others"
 msgstr "允许使用者查询他人"
 
-#: src/mod_muc_log.erl:500
+#: src/mod_muc_log.erl:503
 msgid "October"
 msgstr "十月"
 
@@ -1556,8 +1565,8 @@ msgstr "旧密码："
 msgid "Online"
 msgstr "在线"
 
-#: src/ejabberd_web_admin.erl:603 src/ejabberd_web_admin.erl:1540
-#: src/mod_configure.erl:545
+#: src/mod_configure.erl:545 src/ejabberd_web_admin.erl:603
+#: src/ejabberd_web_admin.erl:1544
 msgid "Online Users"
 msgstr "在线用户"
 
@@ -1568,6 +1577,10 @@ msgstr "仅允许 <enable/> 或 <disable/> 标签"
 #: src/mod_privacy.erl:133
 msgid "Only <list/> element is allowed in this query"
 msgstr "此查询中只允许 <list/> 元素"
+
+#: src/mod_muc_room.erl:3569 src/mod_muc_room.erl:3815
+msgid "Only a user, a component or a local service can be a room owner"
+msgstr ""
 
 #: _build/translations/lib/xmpp/src/pubsub_node_config.erl:1596
 #: _build/translations/lib/xmpp/src/pubsub_publish_options.erl:1598
@@ -1580,33 +1593,33 @@ msgstr "只有集合节点所有者可以将叶节点与集合关联"
 msgid "Only deliver notifications to available users"
 msgstr "仅向在线用户发送通知"
 
-#: src/mod_mam.erl:589
+#: src/mod_mam.erl:666
 msgid "Only members may query archives of this room"
 msgstr "只有成员才能查询此房间的归档"
 
-#: src/mod_muc_room.erl:1125
+#: src/mod_muc_room.erl:1157
 msgid ""
 "Only moderators and participants are allowed to change the subject in this "
 "room"
 msgstr "此房间中只允许主持人和参与者更改主题"
 
-#: src/mod_muc_room.erl:1130
+#: src/mod_muc_room.erl:1162
 msgid "Only moderators are allowed to change the subject in this room"
 msgstr "此房间中只允许主持人更改主题"
 
-#: src/mod_muc_room.erl:5435
+#: src/mod_muc_room.erl:5885
 msgid "Only moderators are allowed to retract messages"
 msgstr "只允许主持人撤回消息"
 
-#: src/mod_muc_room.erl:1313
+#: src/mod_muc_room.erl:1385
 msgid "Only moderators can approve voice requests"
 msgstr "只有主持人可以批准发言权请求"
 
-#: src/mod_muc_room.erl:661 src/mod_muc_room.erl:1144 src/mod_muc_room.erl:5589
+#: src/mod_muc_room.erl:702 src/mod_muc_room.erl:1176 src/mod_muc_room.erl:6048
 msgid "Only occupants are allowed to send messages to the conference"
 msgstr "只允许使用者向会议发送消息"
 
-#: src/mod_muc_room.erl:709
+#: src/mod_muc_room.erl:752
 msgid "Only occupants are allowed to send queries to the conference"
 msgstr "只允许使用者向会议发送查询"
 
@@ -1615,6 +1628,14 @@ msgstr "只允许使用者向会议发送查询"
 #: _build/translations/lib/xmpp/src/pubsub_publish_options.erl:2061
 msgid "Only publishers may publish"
 msgstr "只有发布者才能发布"
+
+#: _build/translations/lib/xmpp/src/mam_query.erl:505
+msgid "Only results after given id"
+msgstr ""
+
+#: _build/translations/lib/xmpp/src/mam_query.erl:520
+msgid "Only results before given id"
+msgstr ""
 
 #: src/mod_muc.erl:262
 msgid "Only service administrators are allowed to send service messages"
@@ -1631,15 +1652,15 @@ msgstr "只有白名单上的那些可以将叶节点与集合关联"
 msgid "Only those on a whitelist may subscribe and retrieve items"
 msgstr "只有白名单上的那些才可以订阅和检索项目"
 
+#: src/mod_vcard_mnesia.erl:109 src/mod_vcard_mnesia.erl:123
 #: src/mod_vcard_sql.erl:237 src/mod_vcard_sql.erl:251
 #: src/mod_vcard_ldap.erl:342 src/mod_vcard_ldap.erl:355
-#: src/mod_vcard_mnesia.erl:109 src/mod_vcard_mnesia.erl:123
 msgid "Organization Name"
 msgstr "组织名称"
 
+#: src/mod_vcard_mnesia.erl:110 src/mod_vcard_mnesia.erl:124
 #: src/mod_vcard_sql.erl:238 src/mod_vcard_sql.erl:252
 #: src/mod_vcard_ldap.erl:343 src/mod_vcard_ldap.erl:356
-#: src/mod_vcard_mnesia.erl:110 src/mod_vcard_mnesia.erl:124
 msgid "Organization Unit"
 msgstr "组织单位"
 
@@ -1651,11 +1672,11 @@ msgstr "其他可用模块："
 msgid "Outgoing s2s Connections"
 msgstr "传出 s2s 连接"
 
-#: src/mod_muc_room.erl:3719 src/mod_muc_room.erl:3764
-#: src/mod_muc_room.erl:4776 src/mod_mix.erl:678 src/mod_pubsub.erl:1362
-#: src/mod_pubsub.erl:1457 src/mod_pubsub.erl:1631 src/mod_pubsub.erl:2240
-#: src/mod_pubsub.erl:2318 src/mod_pubsub.erl:2528 src/mod_pubsub.erl:2622
-#: src/mod_pubsub.erl:3335 src/mod_pubsub.erl:3502
+#: src/mod_mix.erl:685 src/mod_pubsub.erl:1384 src/mod_pubsub.erl:1479
+#: src/mod_pubsub.erl:1653 src/mod_pubsub.erl:2262 src/mod_pubsub.erl:2340
+#: src/mod_pubsub.erl:2550 src/mod_pubsub.erl:2644 src/mod_pubsub.erl:3363
+#: src/mod_pubsub.erl:3530 src/mod_muc_room.erl:4117 src/mod_muc_room.erl:4162
+#: src/mod_muc_room.erl:5218
 msgid "Owner privileges required"
 msgstr "需要所有者权限"
 
@@ -1668,13 +1689,13 @@ msgstr "服务策略拒绝数据包中继"
 msgid "Participant"
 msgstr "参与者"
 
-#: src/mod_mix_pam.erl:501
+#: src/mod_mix_pam.erl:503
 msgid "Participant ID"
 msgstr "参与者 ID"
 
-#: src/ejabberd_oauth.erl:545 src/mod_muc_log.erl:852
 #: src/mod_configure.erl:1075 src/mod_configure.erl:1130
-#: src/mod_configure.erl:1762 src/mod_register.erl:234
+#: src/mod_configure.erl:1762 src/mod_muc_log.erl:855
+#: src/ejabberd_oauth.erl:556 src/mod_register.erl:278
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2227
 #: priv/mod_invites/index.html:66 priv/mod_invites/register.html:46
 #: priv/mod_invites/register_success.html:70
@@ -1696,7 +1717,7 @@ msgstr "密码验证："
 msgid "Password invalid"
 msgstr "密码无效"
 
-#: src/mod_register_web.erl:266 src/mod_register_web.erl:513
+#: src/mod_register_web.erl:266 src/mod_register_web.erl:514
 msgid "Password:"
 msgstr "密码："
 
@@ -1722,7 +1743,7 @@ msgstr "时段： "
 msgid "Persist items to storage"
 msgstr "将项目保留到存储"
 
-#: src/mod_muc_admin.erl:1198
+#: src/mod_muc_admin.erl:1174
 msgid "Persistent"
 msgstr "持久"
 
@@ -1743,7 +1764,7 @@ msgstr ""
 "注意：这些选项只会备份内置的 Mnesia 数据库。如果使用 ODBC 模块，还需要单独备"
 "份 SQL 数据库。"
 
-#: src/mod_muc_room.erl:1274
+#: src/mod_muc_room.erl:1346
 msgid "Please, wait for a while before sending new voice request"
 msgstr "请稍候再发送新的发言权请求"
 
@@ -1759,31 +1780,31 @@ msgstr "按照 RFC6121， 不允许有“ask”属性"
 msgid "Present real Jabber IDs to"
 msgstr "将真实 Jabber ID 显示给"
 
-#: src/mod_stream_mgmt.erl:840
+#: src/mod_stream_mgmt.erl:847
 msgid "Previous session PID has been killed"
 msgstr "上一个会话 PID 已终止"
 
-#: src/mod_stream_mgmt.erl:838
+#: src/mod_stream_mgmt.erl:845
 msgid "Previous session PID has exited"
 msgstr "上一个会话 PID 已退出"
 
-#: src/mod_stream_mgmt.erl:836
+#: src/mod_stream_mgmt.erl:843
 msgid "Previous session PID is dead"
 msgstr "上一个会话 PID 已失效"
 
-#: src/mod_stream_mgmt.erl:832
+#: src/mod_stream_mgmt.erl:839
 msgid "Previous session not found"
 msgstr "未找到上一个会话"
 
-#: src/mod_stream_mgmt.erl:834
+#: src/mod_stream_mgmt.erl:841
 msgid "Previous session timed out"
 msgstr "上一个会话超时"
 
-#: src/mod_pubsub.erl:1394
+#: src/mod_pubsub.erl:1416
 msgid "PubSub subscriber request"
 msgstr "PubSub 订阅者请求"
 
-#: src/mod_muc_admin.erl:1197
+#: src/mod_muc_admin.erl:1173
 msgid "Public"
 msgstr "公开"
 
@@ -1791,7 +1812,7 @@ msgstr "公开"
 msgid "Publish model"
 msgstr "发布模型"
 
-#: src/mod_pubsub.erl:4604
+#: src/mod_pubsub.erl:4633
 msgid "Publish-Subscribe"
 msgstr "发布–订阅"
 
@@ -1800,17 +1821,17 @@ msgstr "发布–订阅"
 msgid "Purge all items when the relevant publisher goes offline"
 msgstr "相关发布者离线后清除所有项目"
 
-#: src/mod_push.erl:319
+#: src/mod_push.erl:322
 msgid "Push record not found"
 msgstr "未找到推送记录"
 
-#: src/mod_muc_room.erl:714
+#: src/mod_muc_room.erl:757
 msgid "Queries to the conference members are not allowed in this room"
 msgstr "此房间中不允许向会议成员查询"
 
-#: src/mod_sic.erl:70 src/mod_private.erl:210 src/mod_disco.erl:269
-#: src/mod_disco.erl:326 src/mod_offline.erl:323 src/mod_privacy.erl:125
-#: src/mod_blocking.erl:74 src/mod_mix_pam.erl:367 src/mod_roster.erl:137
+#: src/mod_disco.erl:269 src/mod_disco.erl:326 src/mod_offline.erl:323
+#: src/mod_privacy.erl:125 src/mod_private.erl:210 src/mod_sic.erl:70
+#: src/mod_blocking.erl:86 src/mod_mix_pam.erl:369 src/mod_roster.erl:137
 msgid "Query to another users is forbidden"
 msgstr "禁止查询其他用户"
 
@@ -1847,7 +1868,7 @@ msgstr "仅接收新项目的通知"
 msgid "Receive notification of new nodes only"
 msgstr "仅接收新节点的通知"
 
-#: src/mod_muc_room.erl:625 src/mod_muc_room.erl:682
+#: src/mod_muc_room.erl:666 src/mod_muc_room.erl:723
 msgid "Recipient is not in the conference room"
 msgstr "接收者不在会议室"
 
@@ -1868,21 +1889,21 @@ msgstr "远程副本"
 msgid "Remove User"
 msgstr "移除用户"
 
-#: src/mod_muc_room.erl:4564 src/mod_muc_room.erl:4705
-#: src/mod_muc_room.erl:5152
+#: src/mod_muc_room.erl:5006 src/mod_muc_room.erl:5147
+#: src/mod_muc_room.erl:5595
 msgid "Remove a hat from a user"
 msgstr "移除用户头衔"
 
-#: src/ejabberd_sm.erl:476 src/ejabberd_sm.erl:481
+#: src/ejabberd_sm.erl:487 src/ejabberd_sm.erl:492
 msgid "Replaced by new connection"
 msgstr "替换为新连接"
 
-#: src/mod_muc_room.erl:245 src/mod_muc_room.erl:254 src/mod_muc_room.erl:974
-#: src/mod_mix_pam.erl:348
+#: src/mod_mix_pam.erl:350 src/mod_muc_room.erl:284 src/mod_muc_room.erl:293
+#: src/mod_muc_room.erl:1038
 msgid "Request has timed out"
 msgstr "请求已超时"
 
-#: src/mod_muc_room.erl:860 src/mod_muc_room.erl:875
+#: src/mod_muc_room.erl:907 src/mod_muc_room.erl:922
 msgid "Request is ignored"
 msgstr "请求被忽略"
 
@@ -1921,7 +1942,7 @@ msgstr "立即恢复二进制备份："
 msgid "Restore plain text backup immediately:"
 msgstr "立即恢复纯文本备份："
 
-#: src/mod_adhoc_api.erl:520
+#: src/mod_adhoc_api.erl:518
 msgid "Result"
 msgstr "结果"
 
@@ -1938,29 +1959,29 @@ msgstr "广播在线状态的角色"
 msgid "Roles that May Send Private Messages"
 msgstr "可以发送私信的角色"
 
-#: src/mod_muc_log.erl:653
+#: src/mod_muc_log.erl:656
 msgid "Room Configuration"
 msgstr "房间配置"
 
-#: src/mod_muc_log.erl:673
+#: src/mod_muc_log.erl:676
 msgid "Room Occupants"
 msgstr "房间使用者"
 
-#: src/mod_muc.erl:667
+#: src/mod_muc.erl:669
 msgid "Room creation is denied by service policy"
 msgstr "服务策略拒绝创建房间"
 
-#: src/mod_muc_log.erl:879
+#: src/mod_muc_log.erl:882
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2184
 #: _build/translations/lib/xmpp/src/muc_roominfo.erl:1046
 msgid "Room description"
 msgstr "房间描述"
 
-#: src/mod_muc_room.erl:1001
+#: src/mod_muc_room.erl:1073
 msgid "Room terminates"
 msgstr "房间终止"
 
-#: src/mod_muc_admin.erl:1201 src/mod_muc_log.erl:843
+#: src/mod_muc_log.erl:846 src/mod_muc_admin.erl:1177
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2198
 msgid "Room title"
 msgstr "房间标题"
@@ -1982,7 +2003,7 @@ msgstr "正在运行的节点"
 msgid "SOCKS5 Bytestreams"
 msgstr "SOCKS5 字节流"
 
-#: src/mod_muc_log.erl:486
+#: src/mod_muc_log.erl:489
 msgid "Saturday"
 msgstr "周六"
 
@@ -1990,15 +2011,15 @@ msgstr "周六"
 msgid "Search Results for "
 msgstr "搜索结果 "
 
-#: _build/translations/lib/xmpp/src/mam_query.erl:362
+#: _build/translations/lib/xmpp/src/mam_query.erl:461
 msgid "Search from the date"
 msgstr "从日期搜索"
 
-#: _build/translations/lib/xmpp/src/mam_query.erl:391
+#: _build/translations/lib/xmpp/src/mam_query.erl:490
 msgid "Search the text (obsolete)"
 msgstr "搜索文本（已废弃）"
 
-#: _build/translations/lib/xmpp/src/mam_query.erl:376
+#: _build/translations/lib/xmpp/src/mam_query.erl:475
 msgid "Search until the date"
 msgstr "搜索截至日期"
 
@@ -2010,8 +2031,8 @@ msgstr "在以下位置搜索用户 "
 msgid "Send announcement to all online users"
 msgstr "向所有在线用户发送公告"
 
-#: src/mod_announce.erl:660 src/mod_configure.erl:1017
-#: src/mod_configure.erl:1057
+#: src/mod_configure.erl:1017 src/mod_configure.erl:1057
+#: src/mod_announce.erl:660
 msgid "Send announcement to all online users on all hosts"
 msgstr "向所有主机上的所有在线用户发送公告"
 
@@ -2023,12 +2044,12 @@ msgstr "向所有用户发送公告"
 msgid "Send announcement to all users on all hosts"
 msgstr "向所有主机上的所有用户发送公告"
 
-#: src/mod_muc_log.erl:499
+#: src/mod_muc_log.erl:502
 msgid "September"
 msgstr "九月"
 
 #: src/mod_register_web.erl:263 src/mod_register_web.erl:399
-#: src/mod_register_web.erl:510
+#: src/mod_register_web.erl:511
 msgid "Server:"
 msgstr "服务器："
 
@@ -2036,7 +2057,7 @@ msgstr "服务器："
 msgid "Service list retrieval timed out"
 msgstr "服务列表检索超时"
 
-#: src/mod_stream_mgmt.erl:842
+#: src/mod_stream_mgmt.erl:849
 msgid "Session state copying timed out"
 msgstr "会话状态复制超时"
 
@@ -2056,7 +2077,7 @@ msgstr "共享名册组"
 msgid "Show Integral Table"
 msgstr "显示完整表"
 
-#: src/mod_muc_log.erl:685
+#: src/mod_muc_log.erl:688
 msgid "Show Occupants Join/Leave"
 msgstr "显示使用者加入/离开"
 
@@ -2101,7 +2122,7 @@ msgstr "指定发布者模型"
 msgid "Stanza ID"
 msgstr "节 ID"
 
-#: src/mod_muc_room.erl:5468
+#: src/mod_muc_room.erl:5918
 msgid "Stanza id is not valid"
 msgstr "节 ID 无效"
 
@@ -2122,20 +2143,20 @@ msgstr "存储二进制备份："
 msgid "Store plain text backup:"
 msgstr "存储纯文本备份："
 
-#: src/mod_stream_mgmt.erl:401
+#: src/mod_stream_mgmt.erl:408
 msgid "Stream management is already enabled"
 msgstr "流管理已启用"
 
-#: src/mod_stream_mgmt.erl:383
+#: src/mod_stream_mgmt.erl:390
 msgid "Stream management is not enabled"
 msgstr "流管理未启用"
 
-#: src/mod_announce.erl:569 src/mod_configure.erl:1021
-#: src/mod_configure.erl:1061
+#: src/mod_configure.erl:1021 src/mod_configure.erl:1061
+#: src/mod_announce.erl:569
 msgid "Subject"
 msgstr "主题"
 
-#: src/ext_mod.erl:1139 src/ejabberd_web_admin.erl:1034
+#: src/ejabberd_web_admin.erl:1034 src/ext_mod.erl:1139
 msgid "Submitted"
 msgstr "已提交"
 
@@ -2157,11 +2178,11 @@ msgid ""
 "items"
 msgstr "订阅请求必须得到批准，只有订阅者才能检索项目"
 
-#: src/mod_muc_room.erl:4787
+#: src/mod_muc_room.erl:5229
 msgid "Subscriptions are not allowed"
 msgstr "不允许订阅"
 
-#: src/mod_muc_log.erl:487
+#: src/mod_muc_log.erl:490
 msgid "Sunday"
 msgstr "周日"
 
@@ -2181,23 +2202,23 @@ msgstr "与视频相关的文本"
 msgid "Text associated with speech"
 msgstr "与语音相关的文本"
 
-#: src/mod_muc_room.erl:1427 src/mod_muc_room.erl:2384
-#: src/mod_muc_room.erl:4813
+#: src/mod_muc_room.erl:1499 src/mod_muc_room.erl:2565
+#: src/mod_muc_room.erl:5255
 msgid "That nickname is already in use by another occupant"
 msgstr "该昵称已被其他使用者使用"
 
-#: src/mod_muc.erl:1193 src/mod_muc_room.erl:1439 src/mod_muc_room.erl:2398
-#: src/mod_muc_room.erl:4827
+#: src/mod_muc.erl:1201 src/mod_muc_room.erl:1511 src/mod_muc_room.erl:2579
+#: src/mod_muc_room.erl:5269
 msgid "That nickname is registered by another person"
 msgstr "该昵称已被其他用户注册"
 
-#: src/ejabberd_captcha.erl:274
+#: src/ejabberd_captcha.erl:357
 msgid "The CAPTCHA is valid."
 msgstr "验证码有效。"
 
-#: src/mod_invites_register.erl:310 src/mod_muc_room.erl:953
-#: src/mod_muc_room.erl:4749 src/ejabberd_captcha.erl:224
-#: src/mod_block_strangers.erl:157 src/mod_register.erl:195
+#: src/mod_block_strangers.erl:157 src/ejabberd_captcha.erl:307
+#: src/mod_invites_register.erl:311 src/mod_muc_room.erl:1017
+#: src/mod_muc_room.erl:5191 src/mod_register.erl:239
 msgid "The CAPTCHA verification has failed"
 msgstr "验证码验证失败"
 
@@ -2244,19 +2265,19 @@ msgstr ""
 "XSL 转换的 URL，可以将其应用于有效负载格式，以生成有效的数据表单结果，客户端"
 "可以使用通用数据表单呈现引擎来显示该结果"
 
-#: src/mod_register_web.erl:597
+#: src/mod_register_web.erl:598
 msgid "The account already exists"
 msgstr "该账号已存在"
 
-#: src/mod_register_web.erl:605
+#: src/mod_register_web.erl:606
 msgid "The account was not unregistered"
 msgstr "该账号未注销"
 
-#: _build/translations/lib/xmpp/src/push_summary.erl:432
+#: _build/translations/lib/xmpp/src/push_summary.erl:410
 msgid "The body text of the last received message"
 msgstr "最后收到的消息的正文"
 
-#: src/mod_register_web.erl:595
+#: src/mod_register_web.erl:596
 msgid "The captcha you entered is wrong"
 msgstr "您输入的验证码错误"
 
@@ -2280,7 +2301,7 @@ msgstr "创建节点的日期时间"
 msgid "The default language of the node"
 msgstr "节点的默认语言"
 
-#: src/mod_muc_room.erl:526 src/mod_muc_room.erl:531
+#: src/mod_muc_room.erl:567 src/mod_muc_room.erl:572
 msgid "The feature requested is not supported by the conference"
 msgstr "会议不支持所请求的功能"
 
@@ -2338,7 +2359,7 @@ msgstr "节点是集合节点"
 msgid "The node is a leaf node (default)"
 msgstr "节点是叶节点（默认）"
 
-#: _build/translations/lib/xmpp/src/push_summary.erl:398
+#: _build/translations/lib/xmpp/src/push_summary.erl:376
 msgid "The number of pending incoming presence subscription requests"
 msgstr "待处理的传入在线状态订阅请求数"
 
@@ -2346,15 +2367,15 @@ msgstr "待处理的传入在线状态订阅请求数"
 msgid "The number of subscribers to the node"
 msgstr "节点的订阅者数"
 
-#: _build/translations/lib/xmpp/src/push_summary.erl:378
+#: _build/translations/lib/xmpp/src/push_summary.erl:356
 msgid "The number of unread or undelivered messages"
 msgstr "未读或未传递的消息数"
 
-#: src/mod_register.erl:404
+#: src/mod_register.erl:454
 msgid "The password contains unacceptable characters"
 msgstr "密码包含不可接受的字符"
 
-#: src/mod_register.erl:402
+#: src/mod_register.erl:452
 msgid "The password is too weak"
 msgstr "密码太弱"
 
@@ -2362,11 +2383,11 @@ msgstr "密码太弱"
 msgid "The password of your XMPP account was successfully changed."
 msgstr "您的 XMPP 账号密码已成功更改。"
 
-#: src/mod_register_web.erl:607
+#: src/mod_register_web.erl:608
 msgid "The password was not changed"
 msgstr "密码未更改"
 
-#: src/mod_register_web.erl:609
+#: src/mod_register_web.erl:610
 msgid "The passwords are different"
 msgstr "密码不同"
 
@@ -2374,7 +2395,7 @@ msgstr "密码不同"
 msgid "The presence states for which an entity wants to receive notifications"
 msgstr "实体要接收通知的在线状态"
 
-#: src/mod_vcard.erl:241 src/mod_register.erl:160
+#: src/mod_vcard.erl:241 src/mod_register.erl:204
 msgid "The query is only allowed from local users"
 msgstr "仅允许来自本地用户的查询"
 
@@ -2382,8 +2403,8 @@ msgstr "仅允许来自本地用户的查询"
 msgid "The query must not contain <item/> elements"
 msgstr "查询不能包含 <item/> 元素"
 
-#: src/mod_muc_room.erl:5124 src/mod_muc_room.erl:5142
-#: src/mod_muc_room.erl:5160
+#: src/mod_muc_room.erl:5567 src/mod_muc_room.erl:5585
+#: src/mod_muc_room.erl:5603
 msgid "The role"
 msgstr "角色"
 
@@ -2398,7 +2419,7 @@ msgid ""
 "namespace of the payload (if any)"
 msgstr "节点中数据的语义类型信息，通常由有效负载的命名空间指定（如果有）"
 
-#: _build/translations/lib/xmpp/src/push_summary.erl:416
+#: _build/translations/lib/xmpp/src/push_summary.erl:394
 msgid "The sender of the last received message"
 msgstr "最后收到的消息的发送者"
 
@@ -2413,7 +2434,7 @@ msgstr ""
 msgid "The subscription identifier associated with the subscription request"
 msgstr "与订阅请求关联的订阅标识符"
 
-#: src/mod_invites_register.erl:214
+#: src/mod_invites_register.erl:213
 msgid "The token provided is either invalid or expired."
 msgstr "提供的令牌无效或已过期。"
 
@@ -2442,11 +2463,11 @@ msgstr ""
 "本页面允许在此服务器中注册 XMPP 账号，您的 JID（Jabber ID）的格式为：用户名@"
 "服务器。请仔细阅读说明以正确填写字段。"
 
-#: src/mod_register_web.erl:500
+#: src/mod_register_web.erl:501
 msgid "This page allows to unregister an XMPP account in this XMPP server."
 msgstr "本页面允许在此 XMPP 服务器中注销 XMPP 账号。"
 
-#: src/mod_muc_log.erl:854
+#: src/mod_muc_log.erl:857
 msgid "This room is not anonymous"
 msgstr "此房间是非匿名的"
 
@@ -2454,7 +2475,7 @@ msgstr "此房间是非匿名的"
 msgid "This service can not process the address: ~s"
 msgstr "此服务无法处理地址：~s"
 
-#: src/mod_muc_log.erl:484
+#: src/mod_muc_log.erl:487
 msgid "Thursday"
 msgstr "周四"
 
@@ -2462,11 +2483,11 @@ msgstr "周四"
 msgid "Time delay"
 msgstr "时间延迟"
 
-#: src/mod_stream_mgmt.erl:293
+#: src/mod_stream_mgmt.erl:294
 msgid "Timed out waiting for stream resumption"
 msgstr "等待流恢复超时"
 
-#: src/mod_register.erl:221
+#: src/mod_register.erl:265
 msgid "To register, visit ~s"
 msgstr "如需注册，请访问 ~s"
 
@@ -2474,7 +2495,7 @@ msgstr "如需注册，请访问 ~s"
 msgid "To ~ts"
 msgstr "到 ~ts"
 
-#: src/ejabberd_oauth.erl:553
+#: src/ejabberd_oauth.erl:564
 msgid "Token TTL"
 msgstr "令牌 TTL"
 
@@ -2486,7 +2507,7 @@ msgstr ""
 "有太多（~p）失败的身份验证来自此 IP 地址（~s），将在 UTC 时间 ~s 解除对该地址"
 "的屏蔽"
 
-#: src/mod_muc_room.erl:3111 src/mod_muc_room.erl:3778
+#: src/mod_muc_room.erl:3428 src/mod_muc_room.erl:4176
 msgid "Too many <item/> elements"
 msgstr "<item/> 元素太多"
 
@@ -2494,8 +2515,8 @@ msgstr "<item/> 元素太多"
 msgid "Too many <list/> elements"
 msgstr "<list/> 元素太多"
 
-#: src/mod_muc_room.erl:2468 src/mod_block_strangers.erl:134
-#: src/mod_register.erl:251
+#: src/mod_block_strangers.erl:134 src/mod_muc_room.erl:2652
+#: src/mod_register.erl:295
 msgid "Too many CAPTCHA requests"
 msgstr "验证码请求太多"
 
@@ -2503,7 +2524,7 @@ msgstr "验证码请求太多"
 msgid "Too many active bytestreams"
 msgstr "活动字节流太多"
 
-#: src/mod_muc_room.erl:1332 src/gen_iq_handler.erl:90
+#: src/gen_iq_handler.erl:91 src/mod_muc_room.erl:1404
 msgid "Too many child elements"
 msgstr "子元素太多"
 
@@ -2511,19 +2532,19 @@ msgstr "子元素太多"
 msgid "Too many receiver fields were specified"
 msgstr "指定的接收者字段太多"
 
-#: src/mod_stream_mgmt.erl:237
+#: src/mod_stream_mgmt.erl:238
 msgid "Too many unacked stanzas"
 msgstr "未确认的节太多"
 
-#: src/mod_muc_room.erl:2343
+#: src/mod_muc_room.erl:2524
 msgid "Too many users in this conference"
 msgstr "此会议中的用户太多"
 
-#: src/mod_muc_room.erl:381
+#: src/mod_muc_room.erl:422
 msgid "Traffic rate limit is exceeded"
 msgstr "超过流量速率限制"
 
-#: src/mod_muc_log.erl:482
+#: src/mod_muc_log.erl:485
 msgid "Tuesday"
 msgstr "周二"
 
@@ -2531,25 +2552,25 @@ msgstr "周二"
 msgid "URL for Archived Discussion Logs"
 msgstr "已归档讨论日志的 URL"
 
-#: src/mod_muc_room.erl:2477 src/mod_block_strangers.erl:138
-#: src/mod_register.erl:255
+#: src/mod_block_strangers.erl:138 src/mod_muc_room.erl:2661
+#: src/mod_register.erl:299
 msgid "Unable to generate a CAPTCHA"
 msgstr "无法生成验证码"
 
-#: src/ejabberd_service.erl:140
+#: src/ejabberd_service.erl:150
 msgid "Unable to register route on existing local domain"
 msgstr "无法在现有本地域上注册路由"
 
-#: src/mod_stream_mgmt.erl:173 src/ejabberd_web_admin.erl:236
+#: src/mod_stream_mgmt.erl:174 src/ejabberd_web_admin.erl:236
 msgid "Unauthorized"
 msgstr "未经授权"
 
-#: src/mod_announce.erl:538 src/mod_adhoc_api.erl:351 src/mod_configure.erl:852
-#: src/mod_configure.erl:1737
+#: src/mod_configure.erl:852 src/mod_configure.erl:1737
+#: src/mod_adhoc_api.erl:349 src/mod_announce.erl:538
 msgid "Unexpected action"
 msgstr "意外操作"
 
-#: src/mod_register.erl:412
+#: src/mod_register.erl:462
 msgid "Unexpected error condition: ~p"
 msgstr "意外错误条件：~p"
 
@@ -2557,20 +2578,20 @@ msgstr "意外错误条件：~p"
 msgid "Uninstall"
 msgstr "卸载"
 
-#: src/mod_register_web.erl:518
+#: src/mod_register_web.erl:519
 msgid "Unregister"
 msgstr "注销"
 
-#: src/mod_register_web.erl:208 src/mod_register_web.erl:490
-#: src/mod_register_web.erl:498
+#: src/mod_register_web.erl:208 src/mod_register_web.erl:491
+#: src/mod_register_web.erl:499
 msgid "Unregister an XMPP account"
 msgstr "注销 XMPP 账号"
 
-#: src/mod_mam.erl:904
+#: src/mod_mam.erl:1020
 msgid "Unsupported <index/> element"
 msgstr "不支持的 <index/> 元素"
 
-#: src/mod_stream_mgmt.erl:407
+#: src/mod_stream_mgmt.erl:414
 msgid "Unsupported version"
 msgstr "不支持的版本"
 
@@ -2598,16 +2619,16 @@ msgstr "vCard 存储后端不支持更新 vCard"
 msgid "Upgrade"
 msgstr "升级"
 
-#: src/mod_vcard_sql.erl:227 src/mod_vcard_ldap.erl:332
-#: src/mod_vcard_mnesia.erl:99 src/mod_register.erl:230
+#: src/mod_vcard_mnesia.erl:99 src/mod_vcard_sql.erl:227
+#: src/mod_vcard_ldap.erl:332 src/mod_register.erl:274
 msgid "User"
 msgstr "用户"
 
-#: src/ejabberd_oauth.erl:542
+#: src/ejabberd_oauth.erl:553
 msgid "User (jid)"
 msgstr "用户（JID）"
 
-#: _build/translations/lib/xmpp/src/mam_query.erl:348
+#: _build/translations/lib/xmpp/src/mam_query.erl:447
 #: _build/translations/lib/xmpp/src/muc_request.erl:391
 msgid "User JID"
 msgstr "用户 JID"
@@ -2616,7 +2637,7 @@ msgstr "用户 JID"
 msgid "User Management"
 msgstr "用户管理"
 
-#: src/mod_invites.erl:1343 src/mod_register.erl:408
+#: src/mod_invites.erl:1353 src/mod_register.erl:458
 msgid "User already exists"
 msgstr "用户已存在"
 
@@ -2628,15 +2649,20 @@ msgstr "不允许用户创建邀请"
 msgid "User not allowed to perform an IQ set on another user's vCard."
 msgstr "不允许用户在其他用户的 vCard 上执行 IQ 设置。"
 
-#: src/ejabberd_sm.erl:237
+#: src/ejabberd_sm.erl:245
 msgid "User removed"
 msgstr "用户已移除"
 
-#: src/mod_sic.erl:86 src/ejabberd_sm.erl:225 src/mod_push.erl:304
+#: src/mod_push.erl:307
+#, fuzzy
+msgid "User session is not owned by this connection"
+msgstr "未找到用户会话"
+
+#: src/mod_sic.erl:86 src/ejabberd_sm.erl:233 src/mod_push.erl:304
 msgid "User session not found"
 msgstr "未找到用户会话"
 
-#: src/mod_stream_mgmt.erl:666 src/mod_stream_mgmt.erl:689
+#: src/mod_stream_mgmt.erl:673 src/mod_stream_mgmt.erl:696
 msgid "User session terminated"
 msgstr "用户会话已终止"
 
@@ -2644,29 +2670,29 @@ msgstr "用户会话已终止"
 msgid "User ~ts"
 msgstr "用户 ~ts"
 
-#: src/mod_invites_http.erl:697
+#: src/mod_invites_http.erl:682
 msgid "Username contains invalid characters"
 msgstr "用户名包含无效字符"
 
-#: src/mod_invites_http.erl:695
+#: src/mod_invites_http.erl:680
 msgid "Username exists already"
 msgstr "用户名已存在"
 
-#: src/mod_invites.erl:1333
+#: src/mod_invites.erl:1343
 msgid "Username invalid"
 msgstr "用户名无效"
 
-#: src/mod_invites_http.erl:699 src/mod_invites.erl:1341
+#: src/mod_invites.erl:1351 src/mod_invites_http.erl:684
 msgid "Username is reserved"
 msgstr "用户名已保留"
 
 #: src/mod_register_web.erl:251 src/mod_register_web.erl:395
-#: src/mod_register_web.erl:506
+#: src/mod_register_web.erl:507
 msgid "Username:"
 msgstr "用户名："
 
 #: src/ejabberd_web_admin.erl:575 src/ejabberd_web_admin.erl:583
-#: src/ejabberd_web_admin.erl:589 src/ejabberd_web_admin.erl:1539
+#: src/ejabberd_web_admin.erl:589 src/ejabberd_web_admin.erl:1543
 msgid "Users"
 msgstr "用户"
 
@@ -2674,28 +2700,28 @@ msgstr "用户"
 msgid "Users Last Activity"
 msgstr "用户上次活动"
 
-#: src/mod_register.erl:400
+#: src/mod_register.erl:450
 msgid "Users are not allowed to register accounts so quickly"
 msgstr "不允许用户太频繁地注册账号"
 
-#: src/mod_muc_room.erl:4739 src/mod_muc_room.erl:4918
-#: src/ejabberd_captcha.erl:228 src/mod_push.erl:286 src/mod_carboncopy.erl:100
-#: src/mod_pubsub.erl:906
+#: src/mod_carboncopy.erl:100 src/ejabberd_captcha.erl:311
+#: src/mod_pubsub.erl:928 src/mod_push.erl:286 src/mod_muc_room.erl:5181
+#: src/mod_muc_room.erl:5360
 msgid "Value 'get' of 'type' attribute is not allowed"
 msgstr "不允许“type”属性的“get”值"
 
-#: src/mod_sic.erl:61 src/mod_sic.erl:73 src/mod_version.erl:53
-#: src/mod_last.erl:91 src/mod_last.erl:109 src/mod_jidprep.erl:114
-#: src/mod_time.erl:53 src/mod_disco.erl:101 src/mod_disco.erl:117
-#: src/mod_disco.erl:223 src/mod_disco.erl:275 src/mod_muc.erl:700
-#: src/mod_muc.erl:738 src/mod_muc.erl:780 src/mod_muc.erl:800
-#: src/mod_muc.erl:810 src/mod_stats.erl:54 src/mod_matrix_gw.erl:938
-#: src/mod_matrix_gw.erl:957 src/mod_muc_room.erl:4523
-#: src/mod_muc_room.erl:4659 src/mod_vcard.erl:215 src/mod_vcard.erl:258
-#: src/mod_mix.erl:157 src/mod_mix.erl:205 src/mod_stun_disco.erl:479
-#: src/mod_proxy65_service.erl:148 src/mod_proxy65_service.erl:165
-#: src/mod_proxy65_service.erl:172 src/mod_pubsub.erl:830
-#: src/mod_pubsub.erl:849 src/mod_pubsub.erl:888
+#: src/mod_disco.erl:101 src/mod_disco.erl:117 src/mod_disco.erl:223
+#: src/mod_disco.erl:275 src/mod_jidprep.erl:114 src/mod_last.erl:91
+#: src/mod_last.erl:109 src/mod_matrix_gw.erl:938 src/mod_matrix_gw.erl:957
+#: src/mod_sic.erl:61 src/mod_sic.erl:73 src/mod_stats.erl:54
+#: src/mod_time.erl:53 src/mod_vcard.erl:215 src/mod_vcard.erl:258
+#: src/mod_version.erl:53 src/mod_mix.erl:157 src/mod_mix.erl:205
+#: src/mod_muc.erl:702 src/mod_muc.erl:740 src/mod_muc.erl:782
+#: src/mod_muc.erl:802 src/mod_muc.erl:812 src/mod_proxy65_service.erl:148
+#: src/mod_proxy65_service.erl:165 src/mod_proxy65_service.erl:172
+#: src/mod_pubsub.erl:852 src/mod_pubsub.erl:871 src/mod_pubsub.erl:910
+#: src/mod_stun_disco.erl:479 src/mod_muc_room.erl:4965
+#: src/mod_muc_room.erl:5101
 msgid "Value 'set' of 'type' attribute is not allowed"
 msgstr "不允许“type”属性的“set”值"
 
@@ -2712,11 +2738,11 @@ msgstr "“~s”的值应为日期时间字符串"
 msgid "Value of '~s' should be integer"
 msgstr "“~s”的值应为整数"
 
-#: src/mod_mix_pam.erl:473
+#: src/mod_mix_pam.erl:475
 msgid "View joined MIX channels"
 msgstr "查看已加入的 MIX 频道"
 
-#: src/ejabberd_web_admin.erl:560 src/ejabberd_web_admin.erl:1565
+#: src/ejabberd_web_admin.erl:560 src/ejabberd_web_admin.erl:1569
 msgid "Virtual Hosts"
 msgstr "虚拟主机"
 
@@ -2724,19 +2750,19 @@ msgstr "虚拟主机"
 msgid "Visitor"
 msgstr "参观者"
 
-#: src/mod_muc_room.erl:1420
+#: src/mod_muc_room.erl:1492
 msgid "Visitors are not allowed to change their nicknames in this room"
 msgstr "此房间中不允许参观者更改其昵称"
 
-#: src/mod_muc_room.erl:1137
+#: src/mod_muc_room.erl:1169
 msgid "Visitors are not allowed to send messages to all occupants"
 msgstr "不允许参观者向所有使用者发送消息"
 
-#: src/mod_muc_room.erl:5477
+#: src/mod_muc_room.erl:5927
 msgid "Voice request"
 msgstr "发言权请求"
 
-#: src/mod_muc_room.erl:1281
+#: src/mod_muc_room.erl:1353
 msgid "Voice requests are disabled in this conference"
 msgstr "此会议中已禁用发言权请求"
 
@@ -2744,7 +2770,7 @@ msgstr "此会议中已禁用发言权请求"
 msgid "Web client which allows to join the room anonymously"
 msgstr "允许匿名加入房间的网络客户端"
 
-#: src/mod_muc_log.erl:483
+#: src/mod_muc_log.erl:486
 msgid "Wednesday"
 msgstr "周三"
 
@@ -2806,7 +2832,7 @@ msgstr "是否根据订阅者的在线状态将所有订阅设为临时订阅"
 msgid "Whether to notify owners about new subscribers and unsubscribes"
 msgstr "是否通知所有者新的订阅者和退订者"
 
-#: src/mod_muc_log.erl:864
+#: src/mod_muc_log.erl:867
 msgid "Who can send private messages"
 msgstr "谁可以发送私信"
 
@@ -2815,7 +2841,7 @@ msgstr "谁可以发送私信"
 msgid "Who may associate leaf nodes with a collection"
 msgstr "谁可以将叶节点与集合关联"
 
-#: src/mod_register_web.erl:611
+#: src/mod_register_web.erl:612
 msgid "Wrong parameters in the web formulary"
 msgstr "网络表单集中的参数错误"
 
@@ -2852,15 +2878,20 @@ msgstr "XMPP 的 XA（延长离开）显示值"
 msgid "XMPP URI of Associated Publish-Subscribe Node"
 msgstr "关联发布–订阅节点的 XMPP URI"
 
-#: src/mod_muc_room.erl:999
+#: src/mod_muc_room.erl:1069
 msgid "You are being removed from the room because of a system shutdown"
 msgstr "您因系统关闭正在被移出房间"
 
-#: src/mod_muc_room.erl:655 src/mod_muc_room.erl:666
+#: src/mod_mix.erl:690
+#, fuzzy
+msgid "You are not allowed to do this operations"
+msgstr "不允许您发送私信"
+
+#: src/mod_muc_room.erl:696 src/mod_muc_room.erl:707
 msgid "You are not allowed to send private messages"
 msgstr "不允许您发送私信"
 
-#: src/mod_mix.erl:668
+#: src/mod_mix.erl:675
 msgid "You are not joined to the channel"
 msgstr "您未加入频道"
 
@@ -2868,23 +2899,24 @@ msgstr "您未加入频道"
 msgid "You can later change your password using an XMPP client."
 msgstr "您之后可以使用 XMPP 客户端更改密码。"
 
-#: src/mod_muc_room.erl:2371 src/mod_muc_rtbl.erl:191
+#: src/mod_antispam_rtbl_muc.erl:78 src/mod_muc_rtbl.erl:194
+#: src/mod_muc_room.erl:2552
 msgid "You have been banned from this room"
 msgstr "您已被禁止进入此房间"
 
-#: src/mod_muc_room.erl:2352
+#: src/mod_muc_room.erl:2533
 msgid "You have joined too many conferences"
 msgstr "您已加入太多会议"
 
-#: src/mod_muc.erl:1224
+#: src/mod_muc.erl:1232
 msgid "You must fill in field \"Nickname\" in the form"
 msgstr "您必须在表单中填写“昵称”字段"
 
-#: src/mod_register.erl:227
+#: src/mod_register.erl:271
 msgid "You need a client that supports x:data and CAPTCHA to register"
 msgstr "您需要支持 x:data 和验证码的客户端来注册"
 
-#: src/mod_muc.erl:1156
+#: src/mod_muc.erl:1164
 msgid "You need a client that supports x:data to register the nickname"
 msgstr "您需要支持 x:data 的客户端来注册昵称"
 
@@ -2892,7 +2924,7 @@ msgstr "您需要支持 x:data 的客户端来注册昵称"
 msgid "You need an x:data capable client to search"
 msgstr "您需要支持 x:data 的客户端来搜索"
 
-#: src/mod_pubsub.erl:1570
+#: src/mod_pubsub.erl:1592
 msgid "You're not allowed to create nodes"
 msgstr "不允许您创建节点"
 
@@ -2904,7 +2936,7 @@ msgstr "您的 XMPP 账号注册成功。"
 msgid "Your XMPP account was successfully unregistered."
 msgstr "您的 XMPP 账号注销成功。"
 
-#: src/ejabberd_c2s.erl:852 src/ejabberd_c2s.erl:1006
+#: src/ejabberd_c2s.erl:855 src/ejabberd_c2s.erl:1009
 msgid "Your active privacy list has denied the routing of this stanza."
 msgstr "您的活动隐私列表已拒绝此节的路由。"
 
@@ -2913,7 +2945,15 @@ msgid ""
 "Your contact offline message queue is full. The message has been discarded."
 msgstr "您的联系人离线消息队列已满。消息已被丢弃。"
 
-#: src/ejabberd_captcha.erl:103
+#: src/ejabberd_captcha.erl:115
+#, fuzzy
+msgid ""
+"Your subscription request and/or messages to ~s have been blocked. To "
+"unblock your subscription request, solve the proof of work in this message"
+msgstr ""
+"您发送给 ~s 的订阅请求和/或消息已被屏蔽。如需解除屏蔽您的订阅请求，请访问 ~s"
+
+#: src/ejabberd_captcha.erl:120
 msgid ""
 "Your subscription request and/or messages to ~s have been blocked. To "
 "unblock your subscription request, visit ~s"
@@ -2924,11 +2964,11 @@ msgstr ""
 msgid "ejabberd"
 msgstr "ejabberd"
 
-#: src/mod_http_upload.erl:780
+#: src/mod_http_upload.erl:810
 msgid "ejabberd HTTP Upload service"
 msgstr "ejabberd HTTP 上传服务"
 
-#: src/mod_muc.erl:694
+#: src/mod_muc.erl:696
 msgid "ejabberd MUC module"
 msgstr "ejabberd MUC 模块"
 
@@ -2936,7 +2976,7 @@ msgstr "ejabberd MUC 模块"
 msgid "ejabberd Multicast service"
 msgstr "ejabberd 多播服务"
 
-#: src/mod_pubsub.erl:1114
+#: src/mod_pubsub.erl:1136
 msgid "ejabberd Publish-Subscribe module"
 msgstr "ejabberd 发布–订阅模块"
 
@@ -2952,43 +2992,43 @@ msgstr "ejabberd Web 管理"
 msgid "ejabberd vCard module"
 msgstr "ejabberd vCard 模块"
 
-#: src/mod_muc_log.erl:398 src/mod_muc_log.erl:401
+#: src/mod_muc_log.erl:401 src/mod_muc_log.erl:404
 msgid "has been banned"
 msgstr "已被封禁"
 
-#: src/ejabberd_sm.erl:489 src/mod_muc_log.erl:405 src/mod_muc_log.erl:408
+#: src/ejabberd_sm.erl:500 src/mod_muc_log.erl:408 src/mod_muc_log.erl:411
 msgid "has been kicked"
 msgstr "已被踢出"
 
-#: src/mod_muc_log.erl:423
+#: src/mod_muc_log.erl:426
 msgid "has been kicked because of a system shutdown"
 msgstr "因系统关闭已被踢出"
 
-#: src/mod_muc_log.erl:413
+#: src/mod_muc_log.erl:416
 msgid "has been kicked because of an affiliation change"
 msgstr "因从属关系更改已被踢出"
 
-#: src/mod_muc_log.erl:418
+#: src/mod_muc_log.erl:421
 msgid "has been kicked because the room has been changed to members-only"
 msgstr "已被踢出，因为房间已更改为仅成员"
 
-#: src/mod_muc_log.erl:428
+#: src/mod_muc_log.erl:431
 msgid "is now known as"
 msgstr "现在昵称为"
 
-#: src/mod_muc_log.erl:388
+#: src/mod_muc_log.erl:391
 msgid "joins the room"
 msgstr "加入房间"
 
-#: src/mod_muc_log.erl:391 src/mod_muc_log.erl:394
+#: src/mod_muc_log.erl:394 src/mod_muc_log.erl:397
 msgid "leaves the room"
 msgstr "离开房间"
 
-#: src/mod_muc_room.erl:4973
+#: src/mod_muc_room.erl:5415
 msgid "private, "
 msgstr "私人， "
 
-#: src/mod_muc_room.erl:5553
+#: src/mod_muc_room.erl:6003
 msgid "the password is"
 msgstr "密码是"
 
@@ -2996,11 +3036,11 @@ msgstr "密码是"
 msgid "vCard User Search"
 msgstr "vCard 用户搜索"
 
-#: src/mod_muc_room.erl:5546
+#: src/mod_muc_room.erl:5996
 msgid "~s invites you to the room ~s"
 msgstr "~s 邀请您加入房间 ~s"
 
-#: src/mod_mam.erl:1753
+#: src/mod_mam.erl:1925
 msgid "~ts's MAM Archive"
 msgstr "~ts 的 MAM 归档"
 
@@ -3655,6 +3695,9 @@ msgid ""
 msgstr ""
 "创建账号后，您即可与 <strong>{{ site_name }}</strong> 上的其他用户以及 XMPP "
 "网络中的其他服务进行通信。"
+
+#~ msgid "Module failed to handle the query"
+#~ msgstr "模块无法处理查询"
 
 #~ msgid ""
 #~ "A lean Jabber/XMPP client for Android. It aims at usability, low overhead "

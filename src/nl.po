@@ -24,11 +24,11 @@ msgstr ""
 " Gebruik de velden om te zoeken (Voeg achteraan het teken * toe om te zoeken "
 "naar alles wat met het eerste deel begint.)."
 
-#: src/mod_muc_log.erl:431 src/mod_muc_log.erl:605
+#: src/mod_muc_log.erl:434 src/mod_muc_log.erl:608
 msgid " has set the subject to: "
 msgstr " veranderde het onderwerp in: "
 
-#: src/mod_muc_admin.erl:1195
+#: src/mod_muc_admin.erl:1171
 #, fuzzy
 msgid "# participants"
 msgstr "Gebruikers standaard instellen als deelnemers"
@@ -49,31 +49,31 @@ msgstr "Bijnaam voor deze knoop"
 msgid "A friendly name for the node"
 msgstr "Bijnaam voor deze knoop"
 
-#: src/mod_muc_room.erl:2437
+#: src/mod_muc_room.erl:2621
 msgid "A password is required to enter this room"
 msgstr "U hebt een wachtwoord nodig om deze chatruimte te kunnen betreden"
 
-#: src/mod_adhoc_api.erl:157 src/mod_adhoc_api.erl:282
+#: src/mod_adhoc_api.erl:155 src/mod_adhoc_api.erl:280
 #, fuzzy
 msgid "API Commands"
 msgstr "Commando's"
 
-#: src/ejabberd_oauth.erl:562
+#: src/ejabberd_oauth.erl:573
 msgid "Accept"
 msgstr ""
 
-#: src/ejabberd_s2s.erl:345 src/mod_s2s_dialback.erl:331
-#: src/ejabberd_service.erl:232 src/mod_muc.erl:242 src/mod_muc.erl:731
-#: src/mod_multicast.erl:304 src/mod_http_upload.erl:828
-#: src/mod_announce.erl:282 src/mod_announce.erl:297 src/mod_announce.erl:350
-#: src/mod_announce.erl:467 src/mod_announce.erl:890
-#: src/mod_legacy_auth.erl:146 src/mod_stun_disco.erl:506
+#: src/ejabberd_s2s.erl:345 src/mod_legacy_auth.erl:146
+#: src/mod_s2s_dialback.erl:331 src/ejabberd_c2s.erl:554
+#: src/ejabberd_c2s.erl:843 src/ejabberd_service.erl:242
+#: src/mod_configure.erl:188 src/mod_configure.erl:329
+#: src/mod_configure.erl:456 src/mod_configure.erl:791
+#: src/mod_configure.erl:1719 src/mod_http_upload.erl:858 src/mod_muc.erl:242
+#: src/mod_muc.erl:733 src/mod_multicast.erl:304
 #: src/mod_proxy65_service.erl:197 src/mod_proxy65_service.erl:246
-#: src/ejabberd_c2s.erl:552 src/ejabberd_c2s.erl:840 src/mod_configure.erl:188
-#: src/mod_configure.erl:329 src/mod_configure.erl:456
-#: src/mod_configure.erl:791 src/mod_configure.erl:1719 src/mod_invites.erl:886
-#: src/mod_register.erl:118 src/mod_register.erl:287 src/mod_register.erl:398
-#: src/mod_roster.erl:168
+#: src/mod_stun_disco.erl:506 src/mod_announce.erl:282 src/mod_announce.erl:297
+#: src/mod_announce.erl:350 src/mod_announce.erl:467 src/mod_announce.erl:890
+#: src/mod_invites.erl:892 src/mod_roster.erl:168 src/mod_register.erl:162
+#: src/mod_register.erl:337 src/mod_register.erl:448
 msgid "Access denied by service policy"
 msgstr "De toegang werd geweigerd door het beleid van deze dienst"
 
@@ -82,10 +82,14 @@ msgstr "De toegang werd geweigerd door het beleid van deze dienst"
 msgid "Access model"
 msgstr "Access rules"
 
-#: src/mod_register_web.erl:603
+#: src/mod_register_web.erl:604
 #, fuzzy
 msgid "Account doesn't exist"
 msgstr "De chatruimte bestaat niet"
+
+#: src/mod_register.erl:322
+msgid "Account must me authenticated with current password"
+msgstr ""
 
 #: src/mod_configure.erl:1753
 msgid "Action on user"
@@ -112,7 +116,7 @@ msgstr "Beheer"
 msgid "Administration of "
 msgstr "Beheer van "
 
-#: src/mod_muc_room.erl:3134
+#: src/mod_muc_room.erl:3451
 msgid "Administrator privileges required"
 msgstr "U hebt beheerdersprivileges nodig"
 
@@ -137,17 +141,17 @@ msgstr "Deze gebruiker toestaan te abonneren op deze pubsub node?"
 msgid "Allow this person to register with the room?"
 msgstr ""
 
-#: src/mod_muc_log.erl:862
+#: src/mod_muc_log.erl:865
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1915
 msgid "Allow users to change the subject"
 msgstr "Sta gebruikers toe het onderwerp te veranderen"
 
-#: src/mod_muc_log.erl:868
+#: src/mod_muc_log.erl:871
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1884
 msgid "Allow users to query other users"
 msgstr "Gebruikers mogen naar andere gebruikers verzoeken verzenden"
 
-#: src/mod_muc_log.erl:870
+#: src/mod_muc_log.erl:873
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1899
 msgid "Allow users to send invites"
 msgstr "Gebruikers mogen uitnodigingen verzenden"
@@ -156,17 +160,17 @@ msgstr "Gebruikers mogen uitnodigingen verzenden"
 msgid "Allow users to send private messages"
 msgstr "Gebruikers mogen privéberichten verzenden"
 
-#: src/mod_muc_log.erl:873
+#: src/mod_muc_log.erl:876
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1787
 msgid "Allow visitors to change nickname"
 msgstr "Sta bezoekers toe hun naam te veranderen"
 
-#: src/mod_muc_log.erl:866
+#: src/mod_muc_log.erl:869
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1752
 msgid "Allow visitors to send private messages to"
 msgstr "Gebruikers mogen privéberichten verzenden aan"
 
-#: src/mod_muc_log.erl:875
+#: src/mod_muc_log.erl:878
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1768
 msgid "Allow visitors to send status text in presence updates"
 msgstr "Sta bezoekers toe hun statusbericht in te stellen"
@@ -247,21 +251,21 @@ msgid ""
 "retrieve items"
 msgstr ""
 
-#: src/mod_muc_log.erl:494
+#: src/mod_muc_log.erl:497
 msgid "April"
 msgstr "April"
 
-#: src/mod_adhoc_api.erl:413 src/mod_adhoc_api.erl:481
+#: src/mod_adhoc_api.erl:411 src/mod_adhoc_api.erl:479
 #, fuzzy
 msgid "Arguments"
 msgstr "Mededelingen"
 
-#: src/mod_muc_room.erl:4563 src/mod_muc_room.erl:4701
-#: src/mod_muc_room.erl:5134
+#: src/mod_muc_room.erl:5005 src/mod_muc_room.erl:5143
+#: src/mod_muc_room.erl:5577
 msgid "Assign a hat to a user"
 msgstr ""
 
-#: src/mod_mix_pam.erl:362
+#: src/mod_mix_pam.erl:364
 msgid "Attribute 'channel' is required for this request"
 msgstr ""
 
@@ -269,11 +273,11 @@ msgstr ""
 msgid "Attribute 'id' is mandatory for MIX messages"
 msgstr ""
 
-#: src/mod_pubsub.erl:1180
+#: src/mod_pubsub.erl:1202
 msgid "Attribute 'jid' is not allowed here"
 msgstr ""
 
-#: src/mod_pubsub.erl:1183
+#: src/mod_pubsub.erl:1205
 msgid "Attribute 'node' is not allowed here"
 msgstr ""
 
@@ -281,11 +285,11 @@ msgstr ""
 msgid "Attribute 'to' of stanza that triggered challenge"
 msgstr ""
 
-#: src/mod_muc_log.erl:498
+#: src/mod_muc_log.erl:501
 msgid "August"
 msgstr "Augustus"
 
-#: src/mod_pubsub.erl:1925
+#: src/mod_pubsub.erl:1947
 msgid "Automatic node creation is not enabled"
 msgstr ""
 
@@ -313,9 +317,9 @@ msgstr "Binaire backup maken op "
 msgid "Bad format"
 msgstr "Verkeerd formaat"
 
+#: src/mod_vcard_mnesia.erl:105 src/mod_vcard_mnesia.erl:119
 #: src/mod_vcard_sql.erl:233 src/mod_vcard_sql.erl:247
 #: src/mod_vcard_ldap.erl:338 src/mod_vcard_ldap.erl:351
-#: src/mod_vcard_mnesia.erl:105 src/mod_vcard_mnesia.erl:119
 msgid "Birthday"
 msgstr "Geboortedatum"
 
@@ -353,25 +357,25 @@ msgstr "Wachtwoord wijzigen"
 msgid "Change User Password"
 msgstr "Verander Gebruikerswachtwoord"
 
-#: src/mod_register.erl:313
+#: src/mod_register.erl:363
 #, fuzzy
 msgid "Changing password is not allowed"
 msgstr "Niet-toegestane karakters:"
 
-#: src/mod_muc_room.erl:3428
+#: src/mod_muc_room.erl:3803
 #, fuzzy
 msgid "Changing role/affiliation is not allowed"
 msgstr "Niet-toegestane karakters:"
 
-#: src/mod_mix_pam.erl:500
+#: src/mod_mix_pam.erl:502
 msgid "Channel JID"
 msgstr ""
 
-#: src/mod_mix.erl:658
+#: src/mod_mix.erl:665
 msgid "Channel already exists"
 msgstr ""
 
-#: src/mod_mix.erl:663
+#: src/mod_mix.erl:670
 #, fuzzy
 msgid "Channel does not exist"
 msgstr "De chatruimte bestaat niet"
@@ -384,31 +388,31 @@ msgstr ""
 msgid "Characters not allowed:"
 msgstr "Niet-toegestane karakters:"
 
-#: src/mod_muc_log.erl:376 src/mod_muc_log.erl:385
+#: src/mod_muc_log.erl:379 src/mod_muc_log.erl:388
 msgid "Chatroom configuration modified"
 msgstr "De instellingen van de chatruimte werden veranderd"
 
-#: src/mod_muc_log.erl:471
+#: src/mod_muc_log.erl:474
 msgid "Chatroom is created"
 msgstr "Gespreksruimte gecreëerd"
 
-#: src/mod_muc_log.erl:473
+#: src/mod_muc_log.erl:476
 msgid "Chatroom is destroyed"
 msgstr "Gespreksruimte vernietigd"
 
-#: src/mod_muc_log.erl:475
+#: src/mod_muc_log.erl:478
 msgid "Chatroom is started"
 msgstr "Gespreksruimte gestart"
 
-#: src/mod_muc_log.erl:477
+#: src/mod_muc_log.erl:480
 msgid "Chatroom is stopped"
 msgstr "Gespreksruimte gestopt"
 
-#: src/mod_muc.erl:1503 src/mod_muc_admin.erl:1216
+#: src/mod_muc.erl:1513 src/mod_muc_admin.erl:1192
 msgid "Chatrooms"
 msgstr "Groepsgesprekken"
 
-#: src/mod_register.erl:216
+#: src/mod_register.erl:260
 msgid "Choose a username and password to register with this server"
 msgstr ""
 "Kies een gebruikersnaam en een wachtwoord om u te registreren op deze server"
@@ -417,31 +421,31 @@ msgstr ""
 msgid "Choose storage type of tables"
 msgstr "Opslagmethode voor tabellen kiezen"
 
-#: src/mod_pubsub.erl:1397
+#: src/mod_pubsub.erl:1419
 msgid "Choose whether to approve this entity's subscription."
 msgstr "Beslis of dit verzoek tot abonneren zal worden goedgekeurd"
 
+#: src/mod_vcard_mnesia.erl:107 src/mod_vcard_mnesia.erl:121
 #: src/mod_vcard_sql.erl:235 src/mod_vcard_sql.erl:249
 #: src/mod_vcard_ldap.erl:340 src/mod_vcard_ldap.erl:353
-#: src/mod_vcard_mnesia.erl:107 src/mod_vcard_mnesia.erl:121
 msgid "City"
 msgstr "Plaats"
 
-#: src/mod_stream_mgmt.erl:529
+#: src/mod_stream_mgmt.erl:536
 msgid "Client acknowledged more stanzas than sent by server"
 msgstr ""
 
-#: src/mod_adhoc_api.erl:439
+#: src/mod_adhoc_api.erl:437
 msgid "Clustering"
 msgstr ""
 
 #: src/mod_adhoc.erl:78 src/mod_adhoc.erl:105 src/mod_adhoc.erl:121
-#: src/mod_adhoc.erl:137 src/mod_muc_room.erl:4544
+#: src/mod_adhoc.erl:137 src/mod_muc_room.erl:4986
 msgid "Commands"
 msgstr "Commando's"
 
-#: src/mod_muc.erl:649 src/mod_muc.erl:673 src/mod_muc_room.erl:247
-#: src/mod_muc_room.erl:258
+#: src/mod_muc.erl:651 src/mod_muc.erl:675 src/mod_muc_room.erl:286
+#: src/mod_muc_room.erl:297
 msgid "Conference room does not exist"
 msgstr "De chatruimte bestaat niet"
 
@@ -450,7 +454,7 @@ msgstr "De chatruimte bestaat niet"
 msgid "Configuration"
 msgstr "Instellingen"
 
-#: src/mod_muc_room.erl:3876
+#: src/mod_muc_room.erl:4274
 msgid "Configuration of room ~s"
 msgstr "Instellingen van chatruimte ~s"
 
@@ -462,19 +466,19 @@ msgstr ""
 msgid "Contacts"
 msgstr ""
 
+#: src/mod_vcard_mnesia.erl:106 src/mod_vcard_mnesia.erl:120
 #: src/mod_vcard_sql.erl:234 src/mod_vcard_sql.erl:248
 #: src/mod_vcard_ldap.erl:339 src/mod_vcard_ldap.erl:352
-#: src/mod_vcard_mnesia.erl:106 src/mod_vcard_mnesia.erl:120
 msgid "Country"
 msgstr "Land"
 
-#: src/mod_invites.erl:657 src/mod_invites.erl:861
+#: src/mod_invites.erl:660 src/mod_invites.erl:867
 #: priv/mod_invites/client.html:2 priv/mod_invites/invite.html:2
 msgid "Create Account"
 msgstr ""
 
-#: src/mod_muc_room.erl:4560 src/mod_muc_room.erl:4689
-#: src/mod_muc_room.erl:5099
+#: src/mod_muc_room.erl:5002 src/mod_muc_room.erl:5131
+#: src/mod_muc_room.erl:5542
 msgid "Create a Hat"
 msgstr ""
 
@@ -490,29 +494,29 @@ msgstr "Database"
 msgid "Database Tables Configuration at "
 msgstr "Instellingen van databasetabellen op "
 
-#: src/mod_private.erl:195 src/mod_private.erl:202 src/mod_last.erl:185
-#: src/node_flat_sql.erl:809 src/mod_offline.erl:344 src/mod_offline.erl:735
-#: src/mod_muc.erl:822 src/mod_muc.erl:1196 src/mod_mam.erl:868
-#: src/mod_mam.erl:886 src/mod_mam.erl:916 src/mod_mam.erl:1290
-#: src/mod_privacy.erl:165 src/mod_privacy.erl:183 src/mod_privacy.erl:277
-#: src/mod_privacy.erl:293 src/mod_privacy.erl:326 src/mod_privacy.erl:343
-#: src/mod_vcard.erl:248 src/mod_blocking.erl:261 src/mod_mix_pam.erl:377
-#: src/mod_push.erl:301 src/mod_push.erl:316 src/mod_mix.erl:653
-#: src/mod_proxy65_service.erl:242 src/mod_carboncopy.erl:93
-#: src/mod_pubsub.erl:3815 src/mod_pubsub.erl:3859 src/mod_pubsub.erl:3881
-#: src/mod_pubsub.erl:3967 src/mod_pubsub.erl:4186
+#: src/mod_carboncopy.erl:93 src/mod_last.erl:185 src/mod_offline.erl:344
+#: src/mod_offline.erl:735 src/mod_privacy.erl:165 src/mod_privacy.erl:183
+#: src/mod_privacy.erl:277 src/mod_privacy.erl:293 src/mod_privacy.erl:326
+#: src/mod_privacy.erl:343 src/mod_private.erl:195 src/mod_private.erl:202
+#: src/mod_vcard.erl:248 src/node_flat_sql.erl:809
 #: src/nodetree_tree_sql.erl:100 src/nodetree_tree_sql.erl:130
 #: src/nodetree_tree_sql.erl:144 src/nodetree_tree_sql.erl:321
-#: src/mod_register.erl:410 src/mod_roster.erl:453
+#: src/gen_iq_handler.erl:119 src/mod_mix.erl:660 src/mod_mix_pam.erl:379
+#: src/mod_muc.erl:824 src/mod_muc.erl:1204 src/mod_proxy65_service.erl:242
+#: src/mod_pubsub.erl:3844 src/mod_pubsub.erl:3888 src/mod_pubsub.erl:3910
+#: src/mod_pubsub.erl:3996 src/mod_pubsub.erl:4215 src/mod_push.erl:301
+#: src/mod_push.erl:319 src/mod_mam.erl:977 src/mod_mam.erl:995
+#: src/mod_mam.erl:1008 src/mod_mam.erl:1406 src/mod_roster.erl:453
+#: src/mod_register.erl:460
 #, fuzzy
 msgid "Database failure"
 msgstr "Database"
 
-#: src/mod_muc_log.erl:502
+#: src/mod_muc_log.erl:505
 msgid "December"
 msgstr "December"
 
-#: src/mod_muc_log.erl:860
+#: src/mod_muc_log.erl:863
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2062
 msgid "Default users as participants"
 msgstr "Gebruikers standaard instellen als deelnemers"
@@ -540,8 +544,8 @@ msgstr "Gebeurtenisbevestigingen Sturen"
 msgid "Deliver payloads with event notifications"
 msgstr "Berichten bezorgen samen met gebeurtenisnotificaties"
 
-#: src/mod_muc_room.erl:4561 src/mod_muc_room.erl:4693
-#: src/mod_muc_room.erl:5120
+#: src/mod_muc_room.erl:5003 src/mod_muc_room.erl:5135
+#: src/mod_muc_room.erl:5563
 msgid "Destroy a Hat"
 msgstr ""
 
@@ -585,13 +589,13 @@ msgstr ""
 msgid "Edit Properties"
 msgstr "Eigenschappen bewerken"
 
-#: src/mod_muc_room.erl:5479
+#: src/mod_muc_room.erl:5929
 msgid "Either approve or decline the voice request."
 msgstr "Keur stemaanvraag goed of af."
 
+#: src/mod_vcard_mnesia.erl:108 src/mod_vcard_mnesia.erl:122
 #: src/mod_vcard_sql.erl:236 src/mod_vcard_sql.erl:250
 #: src/mod_vcard_ldap.erl:341 src/mod_vcard_ldap.erl:354
-#: src/mod_vcard_mnesia.erl:108 src/mod_vcard_mnesia.erl:122
 msgid "Email"
 msgstr "E-mail"
 
@@ -603,7 +607,7 @@ msgstr ""
 msgid "Enable hats"
 msgstr ""
 
-#: src/mod_muc_log.erl:871
+#: src/mod_muc_log.erl:874
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1929
 msgid "Enable logging"
 msgstr "Logs aanzetten"
@@ -621,7 +625,7 @@ msgstr ""
 msgid "End User Session"
 msgstr "Verwijder Gebruikers-sessie"
 
-#: src/mod_muc.erl:1148
+#: src/mod_muc.erl:1156
 msgid "Enter nickname you want to register"
 msgstr "Voer de bijnaam in die u wilt registreren"
 
@@ -641,7 +645,7 @@ msgstr "Voer pad naar jabberd14-spool-bestand in"
 msgid "Enter path to text file"
 msgstr "Voer pad naar backupbestand in"
 
-#: src/ejabberd_captcha.erl:73
+#: src/ejabberd_captcha.erl:78
 #: _build/translations/lib/xmpp/src/captcha_form.erl:837
 msgid "Enter the text you see"
 msgstr "Voer de getoonde tekst in"
@@ -687,7 +691,7 @@ msgstr ""
 msgid "Failed to activate bytestream"
 msgstr ""
 
-#: src/mod_muc_room.erl:1306
+#: src/mod_muc_room.erl:1378
 msgid "Failed to extract JID from your voice request approval"
 msgstr "Er kon geen JID worden ontleend uit deze stemaanvraag"
 
@@ -695,26 +699,26 @@ msgstr "Er kon geen JID worden ontleend uit deze stemaanvraag"
 msgid "Failed to map delegated namespace to external component"
 msgstr ""
 
-#: src/mod_http_upload.erl:893
+#: src/mod_http_upload.erl:923
 msgid "Failed to parse HTTP response"
 msgstr ""
 
-#: src/mod_muc_room.erl:4024
+#: src/mod_muc_room.erl:4422
 msgid "Failed to process option '~s'"
 msgstr ""
 
+#: src/mod_vcard_mnesia.erl:103 src/mod_vcard_mnesia.erl:117
 #: src/mod_vcard_sql.erl:231 src/mod_vcard_sql.erl:245
 #: src/mod_vcard_ldap.erl:336 src/mod_vcard_ldap.erl:349
-#: src/mod_vcard_mnesia.erl:103 src/mod_vcard_mnesia.erl:117
 #: _build/translations/lib/xmpp/src/muc_register.erl:522
 msgid "Family Name"
 msgstr "Achternaam"
 
-#: src/mod_muc_log.erl:492
+#: src/mod_muc_log.erl:495
 msgid "February"
 msgstr "Februari"
 
-#: src/mod_http_upload.erl:839
+#: src/mod_http_upload.erl:869
 msgid "File larger than ~w bytes"
 msgstr ""
 
@@ -723,7 +727,7 @@ msgstr ""
 msgid "Fill in the form to search for any matching XMPP User"
 msgstr "Vul de velden in om te zoeken naar XMPP-gebruikers op deze server"
 
-#: src/mod_muc_log.erl:485
+#: src/mod_muc_log.erl:488
 msgid "Friday"
 msgstr "Vrijdag"
 
@@ -742,9 +746,9 @@ msgstr "Lijst van groepsgesprekken"
 msgid "Full List of Room Owners"
 msgstr "Lijst van groepsgesprekken"
 
+#: src/mod_vcard_mnesia.erl:100 src/mod_vcard_mnesia.erl:114
 #: src/mod_vcard_sql.erl:228 src/mod_vcard_sql.erl:242
 #: src/mod_vcard_ldap.erl:333 src/mod_vcard_ldap.erl:346
-#: src/mod_vcard_mnesia.erl:100 src/mod_vcard_mnesia.erl:114
 msgid "Full Name"
 msgstr "Volledige naam"
 
@@ -796,7 +800,7 @@ msgstr "Aantal Aanwezige Gebruikers Opvragen"
 msgid "Get Number of Registered Users"
 msgstr "Aantal Geregistreerde Gebruikers Opvragen"
 
-#: src/mod_pubsub.erl:1043
+#: src/mod_pubsub.erl:1065
 #, fuzzy
 msgid "Get Pending"
 msgstr "Bezig"
@@ -827,7 +831,7 @@ msgstr "Tussennaam"
 msgid "Grant voice to this person?"
 msgstr "Stemaanvraag honoreren voor deze persoon?"
 
-#: src/mod_http_upload.erl:205
+#: src/mod_http_upload.erl:206
 msgid "HTTP File Upload"
 msgstr ""
 
@@ -839,34 +843,34 @@ msgstr ""
 msgid "Hash of the vCard-temp avatar of this room"
 msgstr ""
 
-#: src/mod_muc_room.erl:5089 src/mod_muc_room.erl:5103
-#: src/mod_muc_room.erl:5188
+#: src/mod_muc_room.erl:5532 src/mod_muc_room.erl:5546
+#: src/mod_muc_room.erl:5631
 msgid "Hat URI"
 msgstr ""
 
-#: src/mod_muc_room.erl:5093 src/mod_muc_room.erl:5111
-#: src/mod_muc_room.erl:5192
+#: src/mod_muc_room.erl:5536 src/mod_muc_room.erl:5554
+#: src/mod_muc_room.erl:5635
 #, fuzzy
 msgid "Hat hue"
 msgstr "Naam van de chatruimte"
 
-#: src/mod_muc_room.erl:5091 src/mod_muc_room.erl:5107
-#: src/mod_muc_room.erl:5190
+#: src/mod_muc_room.erl:5534 src/mod_muc_room.erl:5550
+#: src/mod_muc_room.erl:5633
 #, fuzzy
 msgid "Hat title"
 msgstr "Naam van de chatruimte"
 
-#: src/mod_muc_room.erl:5248
+#: src/mod_muc_room.erl:5691
 #, fuzzy
 msgid "Hats limit exceeded"
 msgstr "Dataverkeerslimiet overschreden"
 
-#: src/mod_s2s_dialback.erl:333 src/mod_register_web.erl:601
-#: src/mod_invites.erl:1335
+#: src/mod_s2s_dialback.erl:333 src/mod_register_web.erl:602
+#: src/mod_invites.erl:1345
 msgid "Host unknown"
 msgstr ""
 
-#: src/mod_invites.erl:1337
+#: src/mod_invites.erl:1347
 msgid "Hostname invalid"
 msgstr ""
 
@@ -879,7 +883,7 @@ msgstr "IP-adres"
 msgid "Idle connection"
 msgstr "Vervangen door een nieuwe verbinding"
 
-#: src/ejabberd_captcha.erl:125
+#: src/ejabberd_captcha.erl:167
 msgid "If you don't see the CAPTCHA image here, visit the web page."
 msgstr "Als U het CAPTCHA-plaatje niet ziet, bezoek dan de webpagina."
 
@@ -915,32 +919,32 @@ msgstr "Importeer gebruikersdata van een PIEFXIS-bestand (XEP-0227):"
 msgid "Import users data from jabberd14 spool directory:"
 msgstr "Importeer gebruikersdata via spool-bestanden van jabberd14"
 
-#: src/ejabberd_service.erl:219
+#: src/ejabberd_service.erl:229
 msgid "Improper domain part of 'from' attribute"
 msgstr ""
 
-#: src/mod_muc_room.erl:468
+#: src/mod_muc_room.erl:509
 msgid "Improper message type"
 msgstr "Onjuist berichttype"
 
-#: src/mod_invites_register.erl:307 src/mod_muc_room.erl:4746
-#: src/ejabberd_captcha.erl:221 src/mod_register.erl:192
+#: src/ejabberd_captcha.erl:304 src/mod_invites_register.erl:308
+#: src/mod_muc_room.erl:5188 src/mod_register.erl:236
 msgid "Incorrect CAPTCHA submit"
 msgstr ""
 
-#: src/mod_muc.erl:1219 src/mod_invites_register.erl:303
-#: src/mod_muc_room.erl:3749 src/mod_vcard.erl:277 src/mod_pubsub.erl:1254
-#: src/mod_register.erl:188
+#: src/mod_vcard.erl:277 src/mod_muc.erl:1227 src/mod_pubsub.erl:1276
+#: src/mod_invites_register.erl:304 src/mod_muc_room.erl:4147
+#: src/mod_register.erl:232
 #, fuzzy
 msgid "Incorrect data form"
 msgstr "Foutief wachtwoord"
 
-#: src/mod_muc_room.erl:2487 src/mod_register_web.erl:599
-#: src/mod_register.erl:143
+#: src/mod_register_web.erl:600 src/mod_muc_room.erl:2671
+#: src/mod_register.erl:187
 msgid "Incorrect password"
 msgstr "Foutief wachtwoord"
 
-#: src/mod_adhoc.erl:233 src/mod_muc_room.erl:5067
+#: src/mod_adhoc.erl:233 src/mod_muc_room.erl:5510
 msgid "Incorrect value of 'action' attribute"
 msgstr ""
 
@@ -963,7 +967,7 @@ msgstr ""
 msgid "Installed Modules:"
 msgstr "Modules starten"
 
-#: src/mod_privilege.erl:244
+#: src/mod_privilege.erl:246
 msgid "Insufficient privilege"
 msgstr ""
 
@@ -971,26 +975,26 @@ msgstr ""
 msgid "Internal server error"
 msgstr ""
 
-#: src/mod_privilege.erl:538
+#: src/mod_privilege.erl:540
 msgid "Invalid 'from' attribute in forwarded message"
 msgstr ""
 
-#: src/mod_stream_mgmt.erl:844
+#: src/mod_stream_mgmt.erl:851
 #, fuzzy
 msgid "Invalid 'previd' value"
 msgstr "Ongeldige rol: ~s"
 
-#: src/mod_muc_room.erl:4596
+#: src/mod_muc_room.erl:5038
 #, fuzzy
 msgid "Invalid node name"
 msgstr "Ongeldige rol: ~s"
 
-#: src/mod_muc_room.erl:5524
+#: src/mod_muc_room.erl:5974
 #, fuzzy
 msgid "Invitations are not allowed in this conference"
 msgstr "Stemaanvragen zijn uitgeschakeld voor deze chatruimte"
 
-#: src/mod_invites.erl:653 src/mod_invites.erl:863
+#: src/mod_invites.erl:656 src/mod_invites.erl:869
 #, fuzzy
 msgid "Invite User"
 msgstr "Online gebruikers"
@@ -1001,20 +1005,25 @@ msgstr "Online gebruikers"
 msgid "Invites"
 msgstr "Online gebruikers"
 
-#: src/mod_muc_room.erl:441 src/mod_muc_room.erl:604 src/mod_muc_room.erl:1487
+#: src/mod_muc_room.erl:482 src/mod_muc_room.erl:645 src/mod_muc_room.erl:1555
 msgid ""
 "It is not allowed to send error messages to the room. The participant (~s) "
 "has sent an error message (~s) and got kicked from the room"
 msgstr ""
 
-#: src/mod_muc_room.erl:618
+#: src/mod_muc_room.erl:659
 msgid "It is not allowed to send private messages of type \"groupchat\""
 msgstr ""
 "Er mogen geen privéberichten van het type \"groupchat\" worden verzonden"
 
-#: src/mod_muc_room.erl:452
+#: src/mod_muc_room.erl:493
 msgid "It is not allowed to send private messages to the conference"
 msgstr "Er mogen geen privéberichten naar de chatruimte worden verzonden"
+
+#: src/mod_mam.erl:1402
+#, fuzzy
+msgid "Item Not Found"
+msgstr "Niet gevonden"
 
 #: src/mod_jidprep.erl:137
 #, fuzzy
@@ -1027,41 +1036,41 @@ msgstr ""
 msgid "JID normalization failed"
 msgstr ""
 
-#: src/mod_vcard_sql.erl:241 src/mod_muc_room.erl:5138
-#: src/mod_muc_room.erl:5156 src/mod_muc_room.erl:5186
-#: src/mod_muc_admin.erl:1194 src/mod_vcard_mnesia.erl:113
+#: src/mod_vcard_mnesia.erl:113 src/mod_vcard_sql.erl:241
 #: src/mod_configure.erl:1071 src/mod_configure.erl:1088
 #: src/mod_configure.erl:1097 src/mod_configure.erl:1106
 #: src/mod_configure.erl:1116 src/mod_configure.erl:1126
 #: src/mod_configure.erl:1140 src/mod_configure.erl:1150
 #: src/mod_configure.erl:1159 src/mod_configure.erl:1575
 #: src/mod_configure.erl:1607 src/mod_configure.erl:1632
+#: src/mod_muc_admin.erl:1170 src/mod_muc_room.erl:5581
+#: src/mod_muc_room.erl:5599 src/mod_muc_room.erl:5629
 msgid "Jabber ID"
 msgstr "Jabber ID"
 
-#: src/mod_muc_log.erl:491
+#: src/mod_muc_log.erl:494
 msgid "January"
 msgstr "Januari"
 
-#: src/mod_mix_pam.erl:510
+#: src/mod_mix_pam.erl:512
 #, fuzzy
 msgid "Joined MIX channels of ~ts"
 msgstr "Ga IRC kanaal binnen"
 
-#: src/mod_mix_pam.erl:475
+#: src/mod_mix_pam.erl:477
 #, fuzzy
 msgid "Joined MIX channels:"
 msgstr "Ga IRC kanaal binnen"
 
-#: src/mod_muc_log.erl:497
+#: src/mod_muc_log.erl:500
 msgid "July"
 msgstr "Juli"
 
-#: src/mod_muc_log.erl:496
+#: src/mod_muc_log.erl:499
 msgid "June"
 msgstr "Juni"
 
-#: src/mod_muc_admin.erl:1200
+#: src/mod_muc_admin.erl:1176
 msgid "Just created"
 msgstr ""
 
@@ -1073,7 +1082,7 @@ msgstr "Laatste activiteit"
 msgid "Last login"
 msgstr "Laatste Aanmelding"
 
-#: src/mod_muc_admin.erl:1196
+#: src/mod_muc_admin.erl:1172
 #, fuzzy
 msgid "Last message"
 msgstr "Afgelopen jaar"
@@ -1091,14 +1100,18 @@ msgid ""
 "Least significant bits of SHA-256 hash of text should equal hexadecimal label"
 msgstr ""
 
-#: src/mod_muc_room.erl:4562 src/mod_muc_room.erl:4697
-#: src/mod_muc_room.erl:5086
+#: src/mod_muc_room.erl:5004 src/mod_muc_room.erl:5139
+#: src/mod_muc_room.erl:5529
 #, fuzzy
 msgid "List of Hats"
 msgstr "Openstaande poorten"
 
-#: src/mod_muc_room.erl:4565 src/mod_muc_room.erl:4709
-#: src/mod_muc_room.erl:5183
+#: _build/translations/lib/xmpp/src/mam_query.erl:540
+msgid "List of stanza ids to retrieve"
+msgstr ""
+
+#: src/mod_muc_room.erl:5007 src/mod_muc_room.erl:5151
+#: src/mod_muc_room.erl:5626
 msgid "List users with hats"
 msgstr ""
 
@@ -1106,58 +1119,58 @@ msgstr ""
 msgid "Logged Out"
 msgstr ""
 
-#: src/mod_muc_admin.erl:1199
+#: src/mod_muc_admin.erl:1175
 msgid "Logging"
 msgstr ""
 
-#: src/mod_mam.erl:872
+#: src/mod_mam.erl:981
 #, fuzzy
 msgid "MAM preference modification denied by service policy"
 msgstr ""
 "De aanmaak van de chatruimte is verhinderd door de instellingen van deze "
 "server"
 
-#: src/mod_muc_log.erl:849
+#: src/mod_muc_log.erl:852
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2155
 msgid "Make participants list public"
 msgstr "Deelnemerslijst publiek maken"
 
-#: src/mod_muc_log.erl:877
+#: src/mod_muc_log.erl:880
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1852
 msgid "Make room CAPTCHA protected"
 msgstr "Chatruimte beveiligen met een geautomatiseerde Turing test"
 
-#: src/mod_muc_log.erl:856
+#: src/mod_muc_log.erl:859
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2033
 msgid "Make room members-only"
 msgstr "Chatruimte enkel toegankelijk maken voor leden"
 
-#: src/mod_muc_log.erl:858
+#: src/mod_muc_log.erl:861
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2047
 msgid "Make room moderated"
 msgstr "Chatruimte gemodereerd maken"
 
-#: src/mod_muc_log.erl:851
+#: src/mod_muc_log.erl:854
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2079
 msgid "Make room password protected"
 msgstr "Chatruimte beveiligen met een wachtwoord"
 
-#: src/mod_muc_log.erl:845
+#: src/mod_muc_log.erl:848
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2093
 msgid "Make room persistent"
 msgstr "Chatruimte blijvend maken"
 
-#: src/mod_muc_log.erl:847
+#: src/mod_muc_log.erl:850
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2140
 msgid "Make room public searchable"
 msgstr "Chatruimte doorzoekbaar maken"
 
-#: src/mod_register.erl:396
+#: src/mod_register.erl:446
 #, fuzzy
 msgid "Malformed username"
 msgstr "Gebruikersnaam voor IRC"
 
-#: src/mod_muc_log.erl:493
+#: src/mod_muc_log.erl:496
 msgid "March"
 msgstr "Maart"
 
@@ -1178,7 +1191,7 @@ msgstr "Maximumgrootte van bericht in bytes"
 msgid "Maximum Number of History Messages Returned by Room"
 msgstr ""
 
-#: src/mod_muc_log.erl:883
+#: src/mod_muc_log.erl:886
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2019
 msgid "Maximum Number of Occupants"
 msgstr "Maximum aantal aanwezigen"
@@ -1187,7 +1200,7 @@ msgstr "Maximum aantal aanwezigen"
 msgid "Maximum file size"
 msgstr ""
 
-#: src/mod_invites_http.erl:693 src/mod_invites.erl:1339
+#: src/mod_invites.erl:1349 src/mod_invites_http.erl:678
 #, fuzzy
 msgid "Maximum number of invites reached"
 msgstr "Maximum aantal in het geheugen te bewaren items"
@@ -1197,7 +1210,7 @@ msgstr "Maximum aantal in het geheugen te bewaren items"
 msgid "Maximum number of items to persist"
 msgstr "Maximum aantal in het geheugen te bewaren items"
 
-#: src/mod_muc_log.erl:495
+#: src/mod_muc_log.erl:498
 msgid "May"
 msgstr "Mei"
 
@@ -1206,7 +1219,7 @@ msgstr "Mei"
 msgid "Members are allowed to invite others"
 msgstr "Alleen aanwezigen mogen verzoeken verzenden naar de chatruimte"
 
-#: src/mod_muc_room.erl:2374
+#: src/mod_muc_room.erl:2555
 msgid "Membership is required to enter this room"
 msgstr "U moet lid zijn om deze chatruimte te kunnen betreden"
 
@@ -1224,12 +1237,12 @@ msgstr ""
 msgid "Mere Availability in XMPP (No Show Value)"
 msgstr ""
 
-#: src/mod_announce.erl:573 src/mod_configure.erl:1024
-#: src/mod_configure.erl:1064
+#: src/mod_configure.erl:1024 src/mod_configure.erl:1064
+#: src/mod_announce.erl:573
 msgid "Message body"
 msgstr "Bericht"
 
-#: src/mod_privilege.erl:543
+#: src/mod_privilege.erl:545
 msgid "Message not found in forwarded payload"
 msgstr ""
 
@@ -1247,9 +1260,9 @@ msgstr ""
 msgid "Messages of type normal"
 msgstr ""
 
+#: src/mod_vcard_mnesia.erl:102 src/mod_vcard_mnesia.erl:116
 #: src/mod_vcard_sql.erl:230 src/mod_vcard_sql.erl:244
 #: src/mod_vcard_ldap.erl:335 src/mod_vcard_ldap.erl:348
-#: src/mod_vcard_mnesia.erl:102 src/mod_vcard_mnesia.erl:116
 msgid "Middle Name"
 msgstr "Tussennaam"
 
@@ -1262,8 +1275,8 @@ msgstr "Minimale interval tussen stemaanvragen (in seconden)"
 msgid "Moderator"
 msgstr "moderators"
 
-#: src/mod_muc_room.erl:3142 src/mod_muc_room.erl:4800
-#: src/mod_muc_room.erl:4856 src/mod_muc_room.erl:4914
+#: src/mod_muc_room.erl:3459 src/mod_muc_room.erl:5242
+#: src/mod_muc_room.erl:5298 src/mod_muc_room.erl:5356
 msgid "Moderator privileges required"
 msgstr "U hebt moderatorprivileges nodig"
 
@@ -1275,16 +1288,12 @@ msgstr "U hebt moderatorprivileges nodig"
 msgid "Moderators Only"
 msgstr "moderators"
 
-#: src/gen_iq_handler.erl:119
-msgid "Module failed to handle the query"
-msgstr ""
-
-#: src/mod_muc_log.erl:481
+#: src/mod_muc_log.erl:484
 msgid "Monday"
 msgstr "Maandag"
 
-#: src/mod_muc_admin.erl:812 src/mod_muc_admin.erl:815
-#: src/mod_muc_admin.erl:821 src/mod_muc_admin.erl:829
+#: src/mod_muc_admin.erl:788 src/mod_muc_admin.erl:791
+#: src/mod_muc_admin.erl:797 src/mod_muc_admin.erl:805
 msgid "Multi-User Chat"
 msgstr "Groepschat"
 
@@ -1300,8 +1309,8 @@ msgstr ""
 msgid "NOT FOUND"
 msgstr ""
 
-#: src/mod_vcard_sql.erl:229 src/mod_vcard_sql.erl:243
 #: src/mod_vcard_mnesia.erl:101 src/mod_vcard_mnesia.erl:115
+#: src/mod_vcard_sql.erl:229 src/mod_vcard_sql.erl:243
 msgid "Name"
 msgstr "Naam"
 
@@ -1314,11 +1323,11 @@ msgstr ""
 msgid "Natural-Language Room Name"
 msgstr ""
 
-#: src/mod_muc_room.erl:3355
+#: src/mod_muc_room.erl:3729
 msgid "Neither 'jid' nor 'nick' attribute found"
 msgstr ""
 
-#: src/mod_muc_room.erl:3124 src/mod_muc_room.erl:3360
+#: src/mod_muc_room.erl:3441 src/mod_muc_room.erl:3734
 msgid "Neither 'role' nor 'affiliation' attribute found"
 msgstr ""
 
@@ -1332,32 +1341,32 @@ msgstr "Nooit"
 msgid "New Password:"
 msgstr "Nieuw Wachtwoord:"
 
+#: src/mod_vcard_mnesia.erl:104 src/mod_vcard_mnesia.erl:118
 #: src/mod_vcard_sql.erl:232 src/mod_vcard_sql.erl:246
 #: src/mod_vcard_ldap.erl:337 src/mod_vcard_ldap.erl:350
-#: src/mod_vcard_mnesia.erl:104 src/mod_vcard_mnesia.erl:118
 #: _build/translations/lib/xmpp/src/muc_register.erl:536
 #: _build/translations/lib/xmpp/src/muc_request.erl:405
 msgid "Nickname"
 msgstr "Bijnaam"
 
-#: src/mod_muc.erl:1147
+#: src/mod_muc.erl:1155
 msgid "Nickname Registration at "
 msgstr "Registratie van een bijnaam op "
 
-#: src/mod_muc_room.erl:1436 src/mod_muc_room.erl:2395
-#: src/mod_muc_room.erl:4823
+#: src/mod_muc_room.erl:1508 src/mod_muc_room.erl:2576
+#: src/mod_muc_room.erl:5265
 msgid "Nickname can't be empty"
 msgstr ""
 
-#: src/mod_muc_room.erl:3372
+#: src/mod_muc_room.erl:3746
 msgid "Nickname ~s does not exist in the room"
 msgstr "De bijnaam ~s bestaat niet in deze chatruimte"
 
-#: src/mod_muc_room.erl:3772
+#: src/mod_muc_room.erl:4170
 msgid "No 'affiliation' attribute found"
 msgstr ""
 
-#: src/mod_muc_room.erl:3106
+#: src/mod_muc_room.erl:3423
 #, fuzzy
 msgid "No 'item' element found"
 msgstr "Node niet gevonden"
@@ -1366,7 +1375,7 @@ msgstr "Node niet gevonden"
 msgid "No 'password' found in data form"
 msgstr ""
 
-#: src/mod_register.erl:148
+#: src/mod_register.erl:192
 msgid "No 'password' found in this query"
 msgstr ""
 
@@ -1376,11 +1385,11 @@ msgstr ""
 msgid "No 'path' found in data form"
 msgstr ""
 
-#: src/mod_muc_room.erl:5520
+#: src/mod_muc_room.erl:5970
 msgid "No 'to' attribute found in the invitation"
 msgstr ""
 
-#: src/mod_privilege.erl:552
+#: src/mod_privilege.erl:554
 #, fuzzy
 msgid "No <forwarded/> element found"
 msgstr "Node niet gevonden"
@@ -1407,17 +1416,17 @@ msgstr ""
 msgid "No body provided for announce message"
 msgstr "De mededeling bevat geen bericht"
 
-#: src/mod_muc_room.erl:1330 src/gen_iq_handler.erl:89
+#: src/gen_iq_handler.erl:90 src/mod_muc_room.erl:1402
 #, fuzzy
 msgid "No child elements found"
 msgstr "Node niet gevonden"
 
-#: src/mod_pubsub.erl:1243
+#: src/mod_pubsub.erl:1265
 #, fuzzy
 msgid "No data form found"
 msgstr "Node niet gevonden"
 
-#: src/mod_disco.erl:168 src/mod_mam.erl:641 src/mod_vcard.erl:303
+#: src/mod_disco.erl:168 src/mod_vcard.erl:303 src/mod_mam.erl:718
 msgid "No features available"
 msgstr ""
 
@@ -1429,30 +1438,30 @@ msgstr ""
 msgid "No info about last activity found"
 msgstr ""
 
-#: src/mod_blocking.erl:88
+#: src/mod_blocking.erl:100
 msgid "No items found in this query"
 msgstr ""
 
-#: src/mod_muc_room.erl:3894
+#: src/mod_muc_room.erl:4292
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1997
 msgid "No limit"
 msgstr "Geen limiet"
 
-#: src/mod_jidprep.erl:141 src/mod_offline.erl:356 src/mod_muc.erl:272
-#: src/mod_muc.erl:703 src/mod_muc.erl:775 src/mod_muc.erl:795
-#: src/mod_muc.erl:826 src/mod_matrix_gw.erl:952 src/mod_matrix_gw.erl:966
-#: src/mod_privacy.erl:147 src/mod_privacy.erl:264 src/mod_blocking.erl:81
-#: src/mod_blocking.erl:99 src/mod_mix_pam.erl:372 src/ejabberd_captcha.erl:231
-#: src/mod_http_upload.erl:798 src/mod_mix.erl:673 src/mod_stun_disco.erl:482
-#: src/gen_iq_handler.erl:82 src/mod_roster.erl:188
+#: src/mod_jidprep.erl:141 src/mod_matrix_gw.erl:952 src/mod_matrix_gw.erl:966
+#: src/mod_offline.erl:356 src/mod_privacy.erl:147 src/mod_privacy.erl:264
+#: src/ejabberd_captcha.erl:314 src/gen_iq_handler.erl:83
+#: src/mod_blocking.erl:93 src/mod_blocking.erl:111 src/mod_http_upload.erl:828
+#: src/mod_mix.erl:680 src/mod_mix_pam.erl:374 src/mod_muc.erl:272
+#: src/mod_muc.erl:705 src/mod_muc.erl:777 src/mod_muc.erl:797
+#: src/mod_muc.erl:828 src/mod_stun_disco.erl:482 src/mod_roster.erl:188
 msgid "No module is handling this query"
 msgstr ""
 
-#: src/mod_pubsub.erl:1609
+#: src/mod_pubsub.erl:1631
 msgid "No node specified"
 msgstr ""
 
-#: src/mod_pubsub.erl:1486
+#: src/mod_pubsub.erl:1508
 msgid "No pending subscriptions found"
 msgstr ""
 
@@ -1488,7 +1497,7 @@ msgstr ""
 msgid "Nobody"
 msgstr "niemand"
 
-#: src/mod_muc_admin.erl:1202
+#: src/mod_muc_admin.erl:1178
 #, fuzzy
 msgid "Node"
 msgstr "Nodes"
@@ -1506,12 +1515,12 @@ msgstr ""
 msgid "Node index not found"
 msgstr "Node niet gevonden"
 
-#: src/mod_muc.erl:773 src/mod_muc.erl:1075 src/mod_matrix_gw.erl:950
-#: src/mod_matrix_gw.erl:964 src/nodetree_tree.erl:77 src/nodetree_tree.erl:83
-#: src/mod_muc_room.erl:4546 src/mod_muc_room.erl:4580
-#: src/mod_muc_room.erl:4711 src/mod_muc_room.erl:4729
-#: src/mod_muc_room.erl:4733 src/ejabberd_web_admin.erl:644
-#: src/nodetree_tree_sql.erl:132 src/nodetree_tree_sql.erl:146
+#: src/mod_matrix_gw.erl:950 src/mod_matrix_gw.erl:964 src/nodetree_tree.erl:77
+#: src/nodetree_tree.erl:83 src/nodetree_tree_sql.erl:132
+#: src/nodetree_tree_sql.erl:146 src/mod_muc.erl:775 src/mod_muc.erl:1083
+#: src/ejabberd_web_admin.erl:644 src/mod_muc_room.erl:4988
+#: src/mod_muc_room.erl:5022 src/mod_muc_room.erl:5153
+#: src/mod_muc_room.erl:5171 src/mod_muc_room.erl:5175
 msgid "Node not found"
 msgstr "Node niet gevonden"
 
@@ -1523,11 +1532,11 @@ msgstr "Node ~p"
 msgid "Nodeprep has failed"
 msgstr ""
 
-#: src/ejabberd_web_admin.erl:1543 src/ejabberd_web_admin.erl:1566
+#: src/ejabberd_web_admin.erl:1547 src/ejabberd_web_admin.erl:1570
 msgid "Nodes"
 msgstr "Nodes"
 
-#: src/mod_mix_pam.erl:498
+#: src/mod_mix_pam.erl:500
 msgid "None"
 msgstr "Geen"
 
@@ -1535,12 +1544,12 @@ msgstr "Geen"
 msgid "Not Found"
 msgstr "Niet gevonden"
 
-#: src/mod_register.erl:406
+#: src/mod_register.erl:456
 #, fuzzy
 msgid "Not allowed"
 msgstr "Niet gevonden"
 
-#: src/mod_last.erl:128 src/mod_disco.erl:240 src/mod_disco.erl:299
+#: src/mod_disco.erl:240 src/mod_disco.erl:299 src/mod_last.erl:128
 msgid "Not subscribed"
 msgstr ""
 
@@ -1559,7 +1568,7 @@ msgstr "Abonnees informeren wanneer de instellingen van de node veranderen"
 msgid "Notify subscribers when the node is deleted"
 msgstr "Abonnees informeren wanneer de node verwijderd word"
 
-#: src/mod_muc_log.erl:501
+#: src/mod_muc_log.erl:504
 msgid "November"
 msgstr "November"
 
@@ -1607,7 +1616,7 @@ msgid ""
 "specific limit other than a server imposed maximum"
 msgstr ""
 
-#: src/ejabberd_captcha.erl:182
+#: src/ejabberd_captcha.erl:236
 msgid "OK"
 msgstr "OK"
 
@@ -1621,7 +1630,7 @@ msgstr "Sta gebruikers toe het onderwerp te veranderen"
 msgid "Occupants are allowed to query others"
 msgstr "Alleen aanwezigen mogen verzoeken verzenden naar de chatruimte"
 
-#: src/mod_muc_log.erl:500
+#: src/mod_muc_log.erl:503
 msgid "October"
 msgstr "Oktober"
 
@@ -1633,8 +1642,8 @@ msgstr "Oud Wachtwoord:"
 msgid "Online"
 msgstr "Online"
 
-#: src/ejabberd_web_admin.erl:603 src/ejabberd_web_admin.erl:1540
-#: src/mod_configure.erl:545
+#: src/mod_configure.erl:545 src/ejabberd_web_admin.erl:603
+#: src/ejabberd_web_admin.erl:1544
 msgid "Online Users"
 msgstr "Online gebruikers"
 
@@ -1644,6 +1653,10 @@ msgstr ""
 
 #: src/mod_privacy.erl:133
 msgid "Only <list/> element is allowed in this query"
+msgstr ""
+
+#: src/mod_muc_room.erl:3569 src/mod_muc_room.erl:3815
+msgid "Only a user, a component or a local service can be a room owner"
 msgstr ""
 
 #: _build/translations/lib/xmpp/src/pubsub_node_config.erl:1596
@@ -1657,12 +1670,12 @@ msgstr ""
 msgid "Only deliver notifications to available users"
 msgstr "Notificaties alleen verzenden naar online gebruikers"
 
-#: src/mod_mam.erl:589
+#: src/mod_mam.erl:666
 #, fuzzy
 msgid "Only members may query archives of this room"
 msgstr "Alleen moderators mogen het onderwerp van deze chatruimte veranderen"
 
-#: src/mod_muc_room.erl:1125
+#: src/mod_muc_room.erl:1157
 msgid ""
 "Only moderators and participants are allowed to change the subject in this "
 "room"
@@ -1670,26 +1683,26 @@ msgstr ""
 "Alleen moderators en deelnemers mogen het onderwerp van deze chatruimte "
 "veranderen"
 
-#: src/mod_muc_room.erl:1130
+#: src/mod_muc_room.erl:1162
 msgid "Only moderators are allowed to change the subject in this room"
 msgstr "Alleen moderators mogen het onderwerp van deze chatruimte veranderen"
 
-#: src/mod_muc_room.erl:5435
+#: src/mod_muc_room.erl:5885
 #, fuzzy
 msgid "Only moderators are allowed to retract messages"
 msgstr ""
 "Alleen beheerders van deze dienst mogen mededelingen verzenden naar alle "
 "chatruimtes"
 
-#: src/mod_muc_room.erl:1313
+#: src/mod_muc_room.erl:1385
 msgid "Only moderators can approve voice requests"
 msgstr "Alleen moderators kunnen stemaanvragen goedkeuren"
 
-#: src/mod_muc_room.erl:661 src/mod_muc_room.erl:1144 src/mod_muc_room.erl:5589
+#: src/mod_muc_room.erl:702 src/mod_muc_room.erl:1176 src/mod_muc_room.erl:6048
 msgid "Only occupants are allowed to send messages to the conference"
 msgstr "Alleen aanwezigen mogen berichten naar de chatruimte verzenden"
 
-#: src/mod_muc_room.erl:709
+#: src/mod_muc_room.erl:752
 msgid "Only occupants are allowed to send queries to the conference"
 msgstr "Alleen aanwezigen mogen verzoeken verzenden naar de chatruimte"
 
@@ -1697,6 +1710,14 @@ msgstr "Alleen aanwezigen mogen verzoeken verzenden naar de chatruimte"
 #: _build/translations/lib/xmpp/src/pubsub_node_config.erl:2059
 #: _build/translations/lib/xmpp/src/pubsub_publish_options.erl:2061
 msgid "Only publishers may publish"
+msgstr ""
+
+#: _build/translations/lib/xmpp/src/mam_query.erl:505
+msgid "Only results after given id"
+msgstr ""
+
+#: _build/translations/lib/xmpp/src/mam_query.erl:520
+msgid "Only results before given id"
 msgstr ""
 
 #: src/mod_muc.erl:262
@@ -1716,15 +1737,15 @@ msgstr ""
 msgid "Only those on a whitelist may subscribe and retrieve items"
 msgstr ""
 
+#: src/mod_vcard_mnesia.erl:109 src/mod_vcard_mnesia.erl:123
 #: src/mod_vcard_sql.erl:237 src/mod_vcard_sql.erl:251
 #: src/mod_vcard_ldap.erl:342 src/mod_vcard_ldap.erl:355
-#: src/mod_vcard_mnesia.erl:109 src/mod_vcard_mnesia.erl:123
 msgid "Organization Name"
 msgstr "Organisatie"
 
+#: src/mod_vcard_mnesia.erl:110 src/mod_vcard_mnesia.erl:124
 #: src/mod_vcard_sql.erl:238 src/mod_vcard_sql.erl:252
 #: src/mod_vcard_ldap.erl:343 src/mod_vcard_ldap.erl:356
-#: src/mod_vcard_mnesia.erl:110 src/mod_vcard_mnesia.erl:124
 msgid "Organization Unit"
 msgstr "Afdeling"
 
@@ -1736,11 +1757,11 @@ msgstr ""
 msgid "Outgoing s2s Connections"
 msgstr "Uitgaande s2s-verbindingen"
 
-#: src/mod_muc_room.erl:3719 src/mod_muc_room.erl:3764
-#: src/mod_muc_room.erl:4776 src/mod_mix.erl:678 src/mod_pubsub.erl:1362
-#: src/mod_pubsub.erl:1457 src/mod_pubsub.erl:1631 src/mod_pubsub.erl:2240
-#: src/mod_pubsub.erl:2318 src/mod_pubsub.erl:2528 src/mod_pubsub.erl:2622
-#: src/mod_pubsub.erl:3335 src/mod_pubsub.erl:3502
+#: src/mod_mix.erl:685 src/mod_pubsub.erl:1384 src/mod_pubsub.erl:1479
+#: src/mod_pubsub.erl:1653 src/mod_pubsub.erl:2262 src/mod_pubsub.erl:2340
+#: src/mod_pubsub.erl:2550 src/mod_pubsub.erl:2644 src/mod_pubsub.erl:3363
+#: src/mod_pubsub.erl:3530 src/mod_muc_room.erl:4117 src/mod_muc_room.erl:4162
+#: src/mod_muc_room.erl:5218
 msgid "Owner privileges required"
 msgstr "U hebt eigenaarsprivileges nodig"
 
@@ -1756,14 +1777,14 @@ msgstr ""
 msgid "Participant"
 msgstr ""
 
-#: src/mod_mix_pam.erl:501
+#: src/mod_mix_pam.erl:503
 #, fuzzy
 msgid "Participant ID"
 msgstr "Gebruikers standaard instellen als deelnemers"
 
-#: src/ejabberd_oauth.erl:545 src/mod_muc_log.erl:852
 #: src/mod_configure.erl:1075 src/mod_configure.erl:1130
-#: src/mod_configure.erl:1762 src/mod_register.erl:234
+#: src/mod_configure.erl:1762 src/mod_muc_log.erl:855
+#: src/ejabberd_oauth.erl:556 src/mod_register.erl:278
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2227
 #: priv/mod_invites/index.html:66 priv/mod_invites/register.html:46
 #: priv/mod_invites/register_success.html:70
@@ -1786,7 +1807,7 @@ msgstr "Wachtwoord Bevestiging:"
 msgid "Password invalid"
 msgstr "Wachtwoord ~b"
 
-#: src/mod_register_web.erl:266 src/mod_register_web.erl:513
+#: src/mod_register_web.erl:266 src/mod_register_web.erl:514
 msgid "Password:"
 msgstr "Wachtwoord:"
 
@@ -1812,7 +1833,7 @@ msgstr "Periode: "
 msgid "Persist items to storage"
 msgstr "Items in het geheugen bewaren"
 
-#: src/mod_muc_admin.erl:1198
+#: src/mod_muc_admin.erl:1174
 #, fuzzy
 msgid "Persistent"
 msgstr "Chatruimte blijvend maken"
@@ -1835,7 +1856,7 @@ msgstr ""
 "Mnesia. Als U de ODBC module gebruikt dan moeten daarvan afzonderlijke "
 "backups gemaakt worden."
 
-#: src/mod_muc_room.erl:1274
+#: src/mod_muc_room.erl:1346
 msgid "Please, wait for a while before sending new voice request"
 msgstr "Wacht s.v.p. met het maken van een nieuwe stemaanvraag."
 
@@ -1851,32 +1872,32 @@ msgstr ""
 msgid "Present real Jabber IDs to"
 msgstr "Jabber ID's kunnen achterhaald worden door"
 
-#: src/mod_stream_mgmt.erl:840
+#: src/mod_stream_mgmt.erl:847
 msgid "Previous session PID has been killed"
 msgstr ""
 
-#: src/mod_stream_mgmt.erl:838
+#: src/mod_stream_mgmt.erl:845
 msgid "Previous session PID has exited"
 msgstr ""
 
-#: src/mod_stream_mgmt.erl:836
+#: src/mod_stream_mgmt.erl:843
 msgid "Previous session PID is dead"
 msgstr ""
 
-#: src/mod_stream_mgmt.erl:832
+#: src/mod_stream_mgmt.erl:839
 #, fuzzy
 msgid "Previous session not found"
 msgstr "Node niet gevonden"
 
-#: src/mod_stream_mgmt.erl:834
+#: src/mod_stream_mgmt.erl:841
 msgid "Previous session timed out"
 msgstr ""
 
-#: src/mod_pubsub.erl:1394
+#: src/mod_pubsub.erl:1416
 msgid "PubSub subscriber request"
 msgstr "PubSub abonnee verzoek"
 
-#: src/mod_muc_admin.erl:1197
+#: src/mod_muc_admin.erl:1173
 msgid "Public"
 msgstr ""
 
@@ -1885,7 +1906,7 @@ msgstr ""
 msgid "Publish model"
 msgstr "Publicatietype opgeven"
 
-#: src/mod_pubsub.erl:4604
+#: src/mod_pubsub.erl:4633
 msgid "Publish-Subscribe"
 msgstr "Publish-Subscribe"
 
@@ -1894,19 +1915,19 @@ msgstr "Publish-Subscribe"
 msgid "Purge all items when the relevant publisher goes offline"
 msgstr "Verwijder alle items wanneer de gerelateerde publiceerder offline gaat"
 
-#: src/mod_push.erl:319
+#: src/mod_push.erl:322
 #, fuzzy
 msgid "Push record not found"
 msgstr "Node niet gevonden"
 
-#: src/mod_muc_room.erl:714
+#: src/mod_muc_room.erl:757
 msgid "Queries to the conference members are not allowed in this room"
 msgstr ""
 "Er mogen geen verzoeken verzenden worden naar deelnemers in deze chatruimte"
 
-#: src/mod_sic.erl:70 src/mod_private.erl:210 src/mod_disco.erl:269
-#: src/mod_disco.erl:326 src/mod_offline.erl:323 src/mod_privacy.erl:125
-#: src/mod_blocking.erl:74 src/mod_mix_pam.erl:367 src/mod_roster.erl:137
+#: src/mod_disco.erl:269 src/mod_disco.erl:326 src/mod_offline.erl:323
+#: src/mod_privacy.erl:125 src/mod_private.erl:210 src/mod_sic.erl:70
+#: src/mod_blocking.erl:86 src/mod_mix_pam.erl:369 src/mod_roster.erl:137
 msgid "Query to another users is forbidden"
 msgstr ""
 
@@ -1944,7 +1965,7 @@ msgstr ""
 msgid "Receive notification of new nodes only"
 msgstr ""
 
-#: src/mod_muc_room.erl:625 src/mod_muc_room.erl:682
+#: src/mod_muc_room.erl:666 src/mod_muc_room.erl:723
 msgid "Recipient is not in the conference room"
 msgstr "De ontvanger is niet in de chatruimte"
 
@@ -1966,21 +1987,21 @@ msgstr "Op andere nodes in de cluster"
 msgid "Remove User"
 msgstr "Gebruiker verwijderen"
 
-#: src/mod_muc_room.erl:4564 src/mod_muc_room.erl:4705
-#: src/mod_muc_room.erl:5152
+#: src/mod_muc_room.erl:5006 src/mod_muc_room.erl:5147
+#: src/mod_muc_room.erl:5595
 msgid "Remove a hat from a user"
 msgstr ""
 
-#: src/ejabberd_sm.erl:476 src/ejabberd_sm.erl:481
+#: src/ejabberd_sm.erl:487 src/ejabberd_sm.erl:492
 msgid "Replaced by new connection"
 msgstr "Vervangen door een nieuwe verbinding"
 
-#: src/mod_muc_room.erl:245 src/mod_muc_room.erl:254 src/mod_muc_room.erl:974
-#: src/mod_mix_pam.erl:348
+#: src/mod_mix_pam.erl:350 src/mod_muc_room.erl:284 src/mod_muc_room.erl:293
+#: src/mod_muc_room.erl:1038
 msgid "Request has timed out"
 msgstr ""
 
-#: src/mod_muc_room.erl:860 src/mod_muc_room.erl:875
+#: src/mod_muc_room.erl:907 src/mod_muc_room.erl:922
 msgid "Request is ignored"
 msgstr ""
 
@@ -2020,7 +2041,7 @@ msgstr "Binaire backup direct herstellen:"
 msgid "Restore plain text backup immediately:"
 msgstr "Backup in een tekstbestand direct herstellen:"
 
-#: src/mod_adhoc_api.erl:520
+#: src/mod_adhoc_api.erl:518
 msgid "Result"
 msgstr ""
 
@@ -2038,32 +2059,32 @@ msgstr ""
 msgid "Roles that May Send Private Messages"
 msgstr "Gebruikers mogen privéberichten verzenden"
 
-#: src/mod_muc_log.erl:653
+#: src/mod_muc_log.erl:656
 msgid "Room Configuration"
 msgstr "Instellingen van de chatruimte"
 
-#: src/mod_muc_log.erl:673
+#: src/mod_muc_log.erl:676
 msgid "Room Occupants"
 msgstr "Aantal aanwezigen"
 
-#: src/mod_muc.erl:667
+#: src/mod_muc.erl:669
 msgid "Room creation is denied by service policy"
 msgstr ""
 "De aanmaak van de chatruimte is verhinderd door de instellingen van deze "
 "server"
 
-#: src/mod_muc_log.erl:879
+#: src/mod_muc_log.erl:882
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2184
 #: _build/translations/lib/xmpp/src/muc_roominfo.erl:1046
 msgid "Room description"
 msgstr "Beschrijving"
 
-#: src/mod_muc_room.erl:1001
+#: src/mod_muc_room.erl:1073
 #, fuzzy
 msgid "Room terminates"
 msgstr "Naam van de chatruimte"
 
-#: src/mod_muc_admin.erl:1201 src/mod_muc_log.erl:843
+#: src/mod_muc_log.erl:846 src/mod_muc_admin.erl:1177
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2198
 msgid "Room title"
 msgstr "Naam van de chatruimte"
@@ -2086,7 +2107,7 @@ msgstr "Draaiende nodes"
 msgid "SOCKS5 Bytestreams"
 msgstr "ejabberd SOCKS5 Bytestreams module"
 
-#: src/mod_muc_log.erl:486
+#: src/mod_muc_log.erl:489
 msgid "Saturday"
 msgstr "Zaterdag"
 
@@ -2094,16 +2115,16 @@ msgstr "Zaterdag"
 msgid "Search Results for "
 msgstr "Zoekresultaten voor "
 
-#: _build/translations/lib/xmpp/src/mam_query.erl:362
+#: _build/translations/lib/xmpp/src/mam_query.erl:461
 msgid "Search from the date"
 msgstr ""
 
-#: _build/translations/lib/xmpp/src/mam_query.erl:391
+#: _build/translations/lib/xmpp/src/mam_query.erl:490
 #, fuzzy
 msgid "Search the text (obsolete)"
 msgstr "Voer de getoonde tekst in"
 
-#: _build/translations/lib/xmpp/src/mam_query.erl:376
+#: _build/translations/lib/xmpp/src/mam_query.erl:475
 msgid "Search until the date"
 msgstr ""
 
@@ -2115,8 +2136,8 @@ msgstr "Gebruikers zoeken in "
 msgid "Send announcement to all online users"
 msgstr "Mededeling verzenden naar alle online gebruikers"
 
-#: src/mod_announce.erl:660 src/mod_configure.erl:1017
-#: src/mod_configure.erl:1057
+#: src/mod_configure.erl:1017 src/mod_configure.erl:1057
+#: src/mod_announce.erl:660
 msgid "Send announcement to all online users on all hosts"
 msgstr ""
 "Mededeling verzenden naar alle online gebruikers op alle virtuele hosts"
@@ -2129,12 +2150,12 @@ msgstr "Mededeling verzenden naar alle gebruikers"
 msgid "Send announcement to all users on all hosts"
 msgstr "Stuur aankondiging aan alle gebruikers op alle hosts"
 
-#: src/mod_muc_log.erl:499
+#: src/mod_muc_log.erl:502
 msgid "September"
 msgstr "September"
 
 #: src/mod_register_web.erl:263 src/mod_register_web.erl:399
-#: src/mod_register_web.erl:510
+#: src/mod_register_web.erl:511
 msgid "Server:"
 msgstr "Server:"
 
@@ -2142,7 +2163,7 @@ msgstr "Server:"
 msgid "Service list retrieval timed out"
 msgstr ""
 
-#: src/mod_stream_mgmt.erl:842
+#: src/mod_stream_mgmt.erl:849
 msgid "Session state copying timed out"
 msgstr ""
 
@@ -2163,7 +2184,7 @@ msgstr "Gedeelde rostergroepen"
 msgid "Show Integral Table"
 msgstr "Volledige tabel laten zien"
 
-#: src/mod_muc_log.erl:685
+#: src/mod_muc_log.erl:688
 msgid "Show Occupants Join/Leave"
 msgstr ""
 
@@ -2210,7 +2231,7 @@ msgstr "Publicatietype opgeven"
 msgid "Stanza ID"
 msgstr ""
 
-#: src/mod_muc_room.erl:5468
+#: src/mod_muc_room.erl:5918
 msgid "Stanza id is not valid"
 msgstr ""
 
@@ -2231,20 +2252,20 @@ msgstr "Binaire backup maken:"
 msgid "Store plain text backup:"
 msgstr "Backup naar een tekstbestand schrijven:"
 
-#: src/mod_stream_mgmt.erl:401
+#: src/mod_stream_mgmt.erl:408
 msgid "Stream management is already enabled"
 msgstr ""
 
-#: src/mod_stream_mgmt.erl:383
+#: src/mod_stream_mgmt.erl:390
 msgid "Stream management is not enabled"
 msgstr ""
 
-#: src/mod_announce.erl:569 src/mod_configure.erl:1021
-#: src/mod_configure.erl:1061
+#: src/mod_configure.erl:1021 src/mod_configure.erl:1061
+#: src/mod_announce.erl:569
 msgid "Subject"
 msgstr "Onderwerp"
 
-#: src/ext_mod.erl:1139 src/ejabberd_web_admin.erl:1034
+#: src/ejabberd_web_admin.erl:1034 src/ext_mod.erl:1139
 msgid "Submitted"
 msgstr "Verzonden"
 
@@ -2266,11 +2287,11 @@ msgid ""
 "items"
 msgstr ""
 
-#: src/mod_muc_room.erl:4787
+#: src/mod_muc_room.erl:5229
 msgid "Subscriptions are not allowed"
 msgstr ""
 
-#: src/mod_muc_log.erl:487
+#: src/mod_muc_log.erl:490
 msgid "Sunday"
 msgstr "Zondag"
 
@@ -2290,23 +2311,23 @@ msgstr ""
 msgid "Text associated with speech"
 msgstr ""
 
-#: src/mod_muc_room.erl:1427 src/mod_muc_room.erl:2384
-#: src/mod_muc_room.erl:4813
+#: src/mod_muc_room.erl:1499 src/mod_muc_room.erl:2565
+#: src/mod_muc_room.erl:5255
 msgid "That nickname is already in use by another occupant"
 msgstr "Deze bijnaam is al in gebruik door een andere aanwezige"
 
-#: src/mod_muc.erl:1193 src/mod_muc_room.erl:1439 src/mod_muc_room.erl:2398
-#: src/mod_muc_room.erl:4827
+#: src/mod_muc.erl:1201 src/mod_muc_room.erl:1511 src/mod_muc_room.erl:2579
+#: src/mod_muc_room.erl:5269
 msgid "That nickname is registered by another person"
 msgstr "Deze bijnaam is al geregistreerd door iemand anders"
 
-#: src/ejabberd_captcha.erl:274
+#: src/ejabberd_captcha.erl:357
 msgid "The CAPTCHA is valid."
 msgstr "De geautomatiseerde Turing-test is geslaagd."
 
-#: src/mod_invites_register.erl:310 src/mod_muc_room.erl:953
-#: src/mod_muc_room.erl:4749 src/ejabberd_captcha.erl:224
-#: src/mod_block_strangers.erl:157 src/mod_register.erl:195
+#: src/mod_block_strangers.erl:157 src/ejabberd_captcha.erl:307
+#: src/mod_invites_register.erl:311 src/mod_muc_room.erl:1017
+#: src/mod_muc_room.erl:5191 src/mod_register.erl:239
 msgid "The CAPTCHA verification has failed"
 msgstr "De CAPTCHA-verificatie is mislukt"
 
@@ -2351,20 +2372,20 @@ msgid ""
 "using a generic Data Forms rendering engine"
 msgstr ""
 
-#: src/mod_register_web.erl:597
+#: src/mod_register_web.erl:598
 msgid "The account already exists"
 msgstr ""
 
-#: src/mod_register_web.erl:605
+#: src/mod_register_web.erl:606
 #, fuzzy
 msgid "The account was not unregistered"
 msgstr "Uw XMPP-account is succesvol verwijderd."
 
-#: _build/translations/lib/xmpp/src/push_summary.erl:432
+#: _build/translations/lib/xmpp/src/push_summary.erl:410
 msgid "The body text of the last received message"
 msgstr ""
 
-#: src/mod_register_web.erl:595
+#: src/mod_register_web.erl:596
 msgid "The captcha you entered is wrong"
 msgstr ""
 
@@ -2389,7 +2410,7 @@ msgstr ""
 msgid "The default language of the node"
 msgstr "Bijnaam voor deze knoop"
 
-#: src/mod_muc_room.erl:526 src/mod_muc_room.erl:531
+#: src/mod_muc_room.erl:567 src/mod_muc_room.erl:572
 msgid "The feature requested is not supported by the conference"
 msgstr ""
 
@@ -2450,7 +2471,7 @@ msgstr ""
 msgid "The node is a leaf node (default)"
 msgstr ""
 
-#: _build/translations/lib/xmpp/src/push_summary.erl:398
+#: _build/translations/lib/xmpp/src/push_summary.erl:376
 msgid "The number of pending incoming presence subscription requests"
 msgstr ""
 
@@ -2459,15 +2480,15 @@ msgstr ""
 msgid "The number of subscribers to the node"
 msgstr "Deze gebruiker toestaan te abonneren op deze pubsub node?"
 
-#: _build/translations/lib/xmpp/src/push_summary.erl:378
+#: _build/translations/lib/xmpp/src/push_summary.erl:356
 msgid "The number of unread or undelivered messages"
 msgstr ""
 
-#: src/mod_register.erl:404
+#: src/mod_register.erl:454
 msgid "The password contains unacceptable characters"
 msgstr ""
 
-#: src/mod_register.erl:402
+#: src/mod_register.erl:452
 msgid "The password is too weak"
 msgstr "Het wachtwoord is te zwak"
 
@@ -2476,12 +2497,12 @@ msgstr "Het wachtwoord is te zwak"
 msgid "The password of your XMPP account was successfully changed."
 msgstr "Het wachtwoord van Uw XMPP-account is succesvol veranderd."
 
-#: src/mod_register_web.erl:607
+#: src/mod_register_web.erl:608
 #, fuzzy
 msgid "The password was not changed"
 msgstr "Het wachtwoord is te zwak"
 
-#: src/mod_register_web.erl:609
+#: src/mod_register_web.erl:610
 #, fuzzy
 msgid "The passwords are different"
 msgstr "Het wachtwoord is te zwak"
@@ -2490,7 +2511,7 @@ msgstr "Het wachtwoord is te zwak"
 msgid "The presence states for which an entity wants to receive notifications"
 msgstr ""
 
-#: src/mod_vcard.erl:241 src/mod_register.erl:160
+#: src/mod_vcard.erl:241 src/mod_register.erl:204
 msgid "The query is only allowed from local users"
 msgstr ""
 
@@ -2498,8 +2519,8 @@ msgstr ""
 msgid "The query must not contain <item/> elements"
 msgstr ""
 
-#: src/mod_muc_room.erl:5124 src/mod_muc_room.erl:5142
-#: src/mod_muc_room.erl:5160
+#: src/mod_muc_room.erl:5567 src/mod_muc_room.erl:5585
+#: src/mod_muc_room.erl:5603
 msgid "The role"
 msgstr ""
 
@@ -2514,7 +2535,7 @@ msgid ""
 "namespace of the payload (if any)"
 msgstr ""
 
-#: _build/translations/lib/xmpp/src/push_summary.erl:416
+#: _build/translations/lib/xmpp/src/push_summary.erl:394
 msgid "The sender of the last received message"
 msgstr ""
 
@@ -2528,7 +2549,7 @@ msgstr ""
 msgid "The subscription identifier associated with the subscription request"
 msgstr ""
 
-#: src/mod_invites_register.erl:214
+#: src/mod_invites_register.erl:213
 msgid "The token provided is either invalid or expired."
 msgstr ""
 
@@ -2563,13 +2584,13 @@ msgstr ""
 "gebruikersnaam@server. Lees de instructies zorgvuldig teneinde de velden "
 "correct in te vullen."
 
-#: src/mod_register_web.erl:500
+#: src/mod_register_web.erl:501
 #, fuzzy
 msgid "This page allows to unregister an XMPP account in this XMPP server."
 msgstr ""
 "Deze pagina maakt het mogelijk een XMPP-account op deze server op te heffen."
 
-#: src/mod_muc_log.erl:854
+#: src/mod_muc_log.erl:857
 msgid "This room is not anonymous"
 msgstr "Deze chatruimte is niet anoniem"
 
@@ -2577,7 +2598,7 @@ msgstr "Deze chatruimte is niet anoniem"
 msgid "This service can not process the address: ~s"
 msgstr ""
 
-#: src/mod_muc_log.erl:484
+#: src/mod_muc_log.erl:487
 msgid "Thursday"
 msgstr "Donderdag"
 
@@ -2585,11 +2606,11 @@ msgstr "Donderdag"
 msgid "Time delay"
 msgstr "Vertraging"
 
-#: src/mod_stream_mgmt.erl:293
+#: src/mod_stream_mgmt.erl:294
 msgid "Timed out waiting for stream resumption"
 msgstr ""
 
-#: src/mod_register.erl:221
+#: src/mod_register.erl:265
 msgid "To register, visit ~s"
 msgstr ""
 
@@ -2598,7 +2619,7 @@ msgstr ""
 msgid "To ~ts"
 msgstr "Naar ~s"
 
-#: src/ejabberd_oauth.erl:553
+#: src/ejabberd_oauth.erl:564
 msgid "Token TTL"
 msgstr ""
 
@@ -2610,7 +2631,7 @@ msgstr ""
 "Te veel (~p) mislukte authenticatie-pogingen van dit IP-adres (~s). Dit "
 "adres zal worden gedeblokkeerd om ~s UTC"
 
-#: src/mod_muc_room.erl:3111 src/mod_muc_room.erl:3778
+#: src/mod_muc_room.erl:3428 src/mod_muc_room.erl:4176
 msgid "Too many <item/> elements"
 msgstr ""
 
@@ -2618,8 +2639,8 @@ msgstr ""
 msgid "Too many <list/> elements"
 msgstr ""
 
-#: src/mod_muc_room.erl:2468 src/mod_block_strangers.erl:134
-#: src/mod_register.erl:251
+#: src/mod_block_strangers.erl:134 src/mod_muc_room.erl:2652
+#: src/mod_register.erl:295
 msgid "Too many CAPTCHA requests"
 msgstr "Te veel CAPTCHA-aanvragen"
 
@@ -2628,7 +2649,7 @@ msgstr "Te veel CAPTCHA-aanvragen"
 msgid "Too many active bytestreams"
 msgstr "Te veel niet-bevestigde stanzas"
 
-#: src/mod_muc_room.erl:1332 src/gen_iq_handler.erl:90
+#: src/gen_iq_handler.erl:91 src/mod_muc_room.erl:1404
 #, fuzzy
 msgid "Too many child elements"
 msgstr "Te veel niet-bevestigde stanzas"
@@ -2637,20 +2658,20 @@ msgstr "Te veel niet-bevestigde stanzas"
 msgid "Too many receiver fields were specified"
 msgstr ""
 
-#: src/mod_stream_mgmt.erl:237
+#: src/mod_stream_mgmt.erl:238
 msgid "Too many unacked stanzas"
 msgstr "Te veel niet-bevestigde stanzas"
 
-#: src/mod_muc_room.erl:2343
+#: src/mod_muc_room.erl:2524
 #, fuzzy
 msgid "Too many users in this conference"
 msgstr "Stemaanvragen zijn uitgeschakeld voor deze chatruimte"
 
-#: src/mod_muc_room.erl:381
+#: src/mod_muc_room.erl:422
 msgid "Traffic rate limit is exceeded"
 msgstr "Dataverkeerslimiet overschreden"
 
-#: src/mod_muc_log.erl:482
+#: src/mod_muc_log.erl:485
 msgid "Tuesday"
 msgstr "Dinsdag"
 
@@ -2658,25 +2679,25 @@ msgstr "Dinsdag"
 msgid "URL for Archived Discussion Logs"
 msgstr ""
 
-#: src/mod_muc_room.erl:2477 src/mod_block_strangers.erl:138
-#: src/mod_register.erl:255
+#: src/mod_block_strangers.erl:138 src/mod_muc_room.erl:2661
+#: src/mod_register.erl:299
 msgid "Unable to generate a CAPTCHA"
 msgstr "Het generen van een CAPTCHA is mislukt"
 
-#: src/ejabberd_service.erl:140
+#: src/ejabberd_service.erl:150
 msgid "Unable to register route on existing local domain"
 msgstr ""
 
-#: src/mod_stream_mgmt.erl:173 src/ejabberd_web_admin.erl:236
+#: src/mod_stream_mgmt.erl:174 src/ejabberd_web_admin.erl:236
 msgid "Unauthorized"
 msgstr "Niet geautoriseerd"
 
-#: src/mod_announce.erl:538 src/mod_adhoc_api.erl:351 src/mod_configure.erl:852
-#: src/mod_configure.erl:1737
+#: src/mod_configure.erl:852 src/mod_configure.erl:1737
+#: src/mod_adhoc_api.erl:349 src/mod_announce.erl:538
 msgid "Unexpected action"
 msgstr ""
 
-#: src/mod_register.erl:412
+#: src/mod_register.erl:462
 msgid "Unexpected error condition: ~p"
 msgstr ""
 
@@ -2684,21 +2705,21 @@ msgstr ""
 msgid "Uninstall"
 msgstr ""
 
-#: src/mod_register_web.erl:518
+#: src/mod_register_web.erl:519
 msgid "Unregister"
 msgstr "Opheffen"
 
-#: src/mod_register_web.erl:208 src/mod_register_web.erl:490
-#: src/mod_register_web.erl:498
+#: src/mod_register_web.erl:208 src/mod_register_web.erl:491
+#: src/mod_register_web.erl:499
 #, fuzzy
 msgid "Unregister an XMPP account"
 msgstr "Opheffen van XMPP-account"
 
-#: src/mod_mam.erl:904
+#: src/mod_mam.erl:1020
 msgid "Unsupported <index/> element"
 msgstr ""
 
-#: src/mod_stream_mgmt.erl:407
+#: src/mod_stream_mgmt.erl:414
 msgid "Unsupported version"
 msgstr ""
 
@@ -2727,17 +2748,17 @@ msgstr ""
 msgid "Upgrade"
 msgstr ""
 
-#: src/mod_vcard_sql.erl:227 src/mod_vcard_ldap.erl:332
-#: src/mod_vcard_mnesia.erl:99 src/mod_register.erl:230
+#: src/mod_vcard_mnesia.erl:99 src/mod_vcard_sql.erl:227
+#: src/mod_vcard_ldap.erl:332 src/mod_register.erl:274
 msgid "User"
 msgstr "Gebruiker"
 
-#: src/ejabberd_oauth.erl:542
+#: src/ejabberd_oauth.erl:553
 #, fuzzy
 msgid "User (jid)"
 msgstr "JID Gebruiker"
 
-#: _build/translations/lib/xmpp/src/mam_query.erl:348
+#: _build/translations/lib/xmpp/src/mam_query.erl:447
 #: _build/translations/lib/xmpp/src/muc_request.erl:391
 msgid "User JID"
 msgstr "JID Gebruiker"
@@ -2746,7 +2767,7 @@ msgstr "JID Gebruiker"
 msgid "User Management"
 msgstr "Gebruikersbeheer"
 
-#: src/mod_invites.erl:1343 src/mod_register.erl:408
+#: src/mod_invites.erl:1353 src/mod_register.erl:458
 msgid "User already exists"
 msgstr ""
 
@@ -2759,16 +2780,21 @@ msgstr "Het is niet toegestaan priveberichten te sturen"
 msgid "User not allowed to perform an IQ set on another user's vCard."
 msgstr ""
 
-#: src/ejabberd_sm.erl:237
+#: src/ejabberd_sm.erl:245
 msgid "User removed"
 msgstr ""
 
-#: src/mod_sic.erl:86 src/ejabberd_sm.erl:225 src/mod_push.erl:304
+#: src/mod_push.erl:307
+#, fuzzy
+msgid "User session is not owned by this connection"
+msgstr "Node niet gevonden"
+
+#: src/mod_sic.erl:86 src/ejabberd_sm.erl:233 src/mod_push.erl:304
 #, fuzzy
 msgid "User session not found"
 msgstr "Node niet gevonden"
 
-#: src/mod_stream_mgmt.erl:666 src/mod_stream_mgmt.erl:689
+#: src/mod_stream_mgmt.erl:673 src/mod_stream_mgmt.erl:696
 msgid "User session terminated"
 msgstr ""
 
@@ -2777,32 +2803,32 @@ msgstr ""
 msgid "User ~ts"
 msgstr "Gebruiker ~s"
 
-#: src/mod_invites_http.erl:697
+#: src/mod_invites_http.erl:682
 #, fuzzy
 msgid "Username contains invalid characters"
 msgstr "Gebruikersnaam:"
 
-#: src/mod_invites_http.erl:695
+#: src/mod_invites_http.erl:680
 #, fuzzy
 msgid "Username exists already"
 msgstr "Gebruikersnaam:"
 
-#: src/mod_invites.erl:1333
+#: src/mod_invites.erl:1343
 #, fuzzy
 msgid "Username invalid"
 msgstr "Gebruikersnaam:"
 
-#: src/mod_invites_http.erl:699 src/mod_invites.erl:1341
+#: src/mod_invites.erl:1351 src/mod_invites_http.erl:684
 msgid "Username is reserved"
 msgstr ""
 
 #: src/mod_register_web.erl:251 src/mod_register_web.erl:395
-#: src/mod_register_web.erl:506
+#: src/mod_register_web.erl:507
 msgid "Username:"
 msgstr "Gebruikersnaam:"
 
 #: src/ejabberd_web_admin.erl:575 src/ejabberd_web_admin.erl:583
-#: src/ejabberd_web_admin.erl:589 src/ejabberd_web_admin.erl:1539
+#: src/ejabberd_web_admin.erl:589 src/ejabberd_web_admin.erl:1543
 msgid "Users"
 msgstr "Gebruikers"
 
@@ -2810,28 +2836,28 @@ msgstr "Gebruikers"
 msgid "Users Last Activity"
 msgstr "Laatste activiteit van gebruikers"
 
-#: src/mod_register.erl:400
+#: src/mod_register.erl:450
 msgid "Users are not allowed to register accounts so quickly"
 msgstr "Het is gebruikers niet toegestaan zo snel achter elkaar te registreren"
 
-#: src/mod_muc_room.erl:4739 src/mod_muc_room.erl:4918
-#: src/ejabberd_captcha.erl:228 src/mod_push.erl:286 src/mod_carboncopy.erl:100
-#: src/mod_pubsub.erl:906
+#: src/mod_carboncopy.erl:100 src/ejabberd_captcha.erl:311
+#: src/mod_pubsub.erl:928 src/mod_push.erl:286 src/mod_muc_room.erl:5181
+#: src/mod_muc_room.erl:5360
 msgid "Value 'get' of 'type' attribute is not allowed"
 msgstr ""
 
-#: src/mod_sic.erl:61 src/mod_sic.erl:73 src/mod_version.erl:53
-#: src/mod_last.erl:91 src/mod_last.erl:109 src/mod_jidprep.erl:114
-#: src/mod_time.erl:53 src/mod_disco.erl:101 src/mod_disco.erl:117
-#: src/mod_disco.erl:223 src/mod_disco.erl:275 src/mod_muc.erl:700
-#: src/mod_muc.erl:738 src/mod_muc.erl:780 src/mod_muc.erl:800
-#: src/mod_muc.erl:810 src/mod_stats.erl:54 src/mod_matrix_gw.erl:938
-#: src/mod_matrix_gw.erl:957 src/mod_muc_room.erl:4523
-#: src/mod_muc_room.erl:4659 src/mod_vcard.erl:215 src/mod_vcard.erl:258
-#: src/mod_mix.erl:157 src/mod_mix.erl:205 src/mod_stun_disco.erl:479
-#: src/mod_proxy65_service.erl:148 src/mod_proxy65_service.erl:165
-#: src/mod_proxy65_service.erl:172 src/mod_pubsub.erl:830
-#: src/mod_pubsub.erl:849 src/mod_pubsub.erl:888
+#: src/mod_disco.erl:101 src/mod_disco.erl:117 src/mod_disco.erl:223
+#: src/mod_disco.erl:275 src/mod_jidprep.erl:114 src/mod_last.erl:91
+#: src/mod_last.erl:109 src/mod_matrix_gw.erl:938 src/mod_matrix_gw.erl:957
+#: src/mod_sic.erl:61 src/mod_sic.erl:73 src/mod_stats.erl:54
+#: src/mod_time.erl:53 src/mod_vcard.erl:215 src/mod_vcard.erl:258
+#: src/mod_version.erl:53 src/mod_mix.erl:157 src/mod_mix.erl:205
+#: src/mod_muc.erl:702 src/mod_muc.erl:740 src/mod_muc.erl:782
+#: src/mod_muc.erl:802 src/mod_muc.erl:812 src/mod_proxy65_service.erl:148
+#: src/mod_proxy65_service.erl:165 src/mod_proxy65_service.erl:172
+#: src/mod_pubsub.erl:852 src/mod_pubsub.erl:871 src/mod_pubsub.erl:910
+#: src/mod_stun_disco.erl:479 src/mod_muc_room.erl:4965
+#: src/mod_muc_room.erl:5101
 msgid "Value 'set' of 'type' attribute is not allowed"
 msgstr ""
 
@@ -2848,12 +2874,12 @@ msgstr ""
 msgid "Value of '~s' should be integer"
 msgstr ""
 
-#: src/mod_mix_pam.erl:473
+#: src/mod_mix_pam.erl:475
 #, fuzzy
 msgid "View joined MIX channels"
 msgstr "Ga IRC kanaal binnen"
 
-#: src/ejabberd_web_admin.erl:560 src/ejabberd_web_admin.erl:1565
+#: src/ejabberd_web_admin.erl:560 src/ejabberd_web_admin.erl:1569
 msgid "Virtual Hosts"
 msgstr "Virtuele hosts"
 
@@ -2861,19 +2887,19 @@ msgstr "Virtuele hosts"
 msgid "Visitor"
 msgstr ""
 
-#: src/mod_muc_room.erl:1420
+#: src/mod_muc_room.erl:1492
 msgid "Visitors are not allowed to change their nicknames in this room"
 msgstr "Het is bezoekers niet toegestaan hun naam te veranderen in dit kanaal"
 
-#: src/mod_muc_room.erl:1137
+#: src/mod_muc_room.erl:1169
 msgid "Visitors are not allowed to send messages to all occupants"
 msgstr "Bezoekers mogen geen berichten verzenden naar alle aanwezigen"
 
-#: src/mod_muc_room.erl:5477
+#: src/mod_muc_room.erl:5927
 msgid "Voice request"
 msgstr "Stemaanvraag"
 
-#: src/mod_muc_room.erl:1281
+#: src/mod_muc_room.erl:1353
 msgid "Voice requests are disabled in this conference"
 msgstr "Stemaanvragen zijn uitgeschakeld voor deze chatruimte"
 
@@ -2881,7 +2907,7 @@ msgstr "Stemaanvragen zijn uitgeschakeld voor deze chatruimte"
 msgid "Web client which allows to join the room anonymously"
 msgstr ""
 
-#: src/mod_muc_log.erl:483
+#: src/mod_muc_log.erl:486
 msgid "Wednesday"
 msgstr "Woensdag"
 
@@ -2944,7 +2970,7 @@ msgstr ""
 msgid "Whether to notify owners about new subscribers and unsubscribes"
 msgstr ""
 
-#: src/mod_muc_log.erl:864
+#: src/mod_muc_log.erl:867
 #, fuzzy
 msgid "Who can send private messages"
 msgstr "Gebruikers mogen privéberichten verzenden"
@@ -2954,7 +2980,7 @@ msgstr "Gebruikers mogen privéberichten verzenden"
 msgid "Who may associate leaf nodes with a collection"
 msgstr ""
 
-#: src/mod_register_web.erl:611
+#: src/mod_register_web.erl:612
 msgid "Wrong parameters in the web formulary"
 msgstr ""
 
@@ -2993,17 +3019,22 @@ msgstr ""
 msgid "XMPP URI of Associated Publish-Subscribe Node"
 msgstr "ejabberd Publish-Subscribe module"
 
-#: src/mod_muc_room.erl:999
+#: src/mod_muc_room.erl:1069
 #, fuzzy
 msgid "You are being removed from the room because of a system shutdown"
 msgstr "is weggestuurd omdat het systeem gestopt wordt"
 
-#: src/mod_muc_room.erl:655 src/mod_muc_room.erl:666
+#: src/mod_mix.erl:690
+#, fuzzy
+msgid "You are not allowed to do this operations"
+msgstr "Het is niet toegestaan priveberichten te sturen"
+
+#: src/mod_muc_room.erl:696 src/mod_muc_room.erl:707
 #, fuzzy
 msgid "You are not allowed to send private messages"
 msgstr "Het is niet toegestaan priveberichten te sturen"
 
-#: src/mod_mix.erl:668
+#: src/mod_mix.erl:675
 #, fuzzy
 msgid "You are not joined to the channel"
 msgstr "Het is niet toegestaan priveberichten te sturen"
@@ -3013,25 +3044,26 @@ msgstr "Het is niet toegestaan priveberichten te sturen"
 msgid "You can later change your password using an XMPP client."
 msgstr "U can het wachtwoord later veranderen met een XMPP-client."
 
-#: src/mod_muc_room.erl:2371 src/mod_muc_rtbl.erl:191
+#: src/mod_antispam_rtbl_muc.erl:78 src/mod_muc_rtbl.erl:194
+#: src/mod_muc_room.erl:2552
 msgid "You have been banned from this room"
 msgstr "U werd verbannen uit deze chatruimte"
 
-#: src/mod_muc_room.erl:2352
+#: src/mod_muc_room.erl:2533
 msgid "You have joined too many conferences"
 msgstr ""
 
-#: src/mod_muc.erl:1224
+#: src/mod_muc.erl:1232
 msgid "You must fill in field \"Nickname\" in the form"
 msgstr "U moet het veld \"bijnaam\" invullen"
 
-#: src/mod_register.erl:227
+#: src/mod_register.erl:271
 msgid "You need a client that supports x:data and CAPTCHA to register"
 msgstr ""
 "U hebt een client nodig die x:data en CAPTCHA ondersteunt om een bijnaam te "
 "registreren"
 
-#: src/mod_muc.erl:1156
+#: src/mod_muc.erl:1164
 msgid "You need a client that supports x:data to register the nickname"
 msgstr ""
 "U hebt een client nodig die x:data ondersteunt om een bijnaam te registreren"
@@ -3040,7 +3072,7 @@ msgstr ""
 msgid "You need an x:data capable client to search"
 msgstr "U hebt een client nodig die x:data ondersteunt om te zoeken"
 
-#: src/mod_pubsub.erl:1570
+#: src/mod_pubsub.erl:1592
 #, fuzzy
 msgid "You're not allowed to create nodes"
 msgstr "Het is niet toegestaan priveberichten te sturen"
@@ -3055,7 +3087,7 @@ msgstr "Uw XMPP-account is succesvol verwijderd."
 msgid "Your XMPP account was successfully unregistered."
 msgstr "Uw XMPP-account is succesvol verwijderd."
 
-#: src/ejabberd_c2s.erl:852 src/ejabberd_c2s.erl:1006
+#: src/ejabberd_c2s.erl:855 src/ejabberd_c2s.erl:1009
 msgid "Your active privacy list has denied the routing of this stanza."
 msgstr "Uw actieve privacy-lijst verbied het routeren van dit stanza."
 
@@ -3066,7 +3098,15 @@ msgstr ""
 "Te veel offline berichten voor dit contactpersoon. Het bericht is niet "
 "opgeslagen."
 
-#: src/ejabberd_captcha.erl:103
+#: src/ejabberd_captcha.erl:115
+#, fuzzy
+msgid ""
+"Your subscription request and/or messages to ~s have been blocked. To "
+"unblock your subscription request, solve the proof of work in this message"
+msgstr ""
+"Uw berichten aan ~s worden geblokkeerd. Om ze te deblokkeren, ga naar ~s"
+
+#: src/ejabberd_captcha.erl:120
 msgid ""
 "Your subscription request and/or messages to ~s have been blocked. To "
 "unblock your subscription request, visit ~s"
@@ -3078,12 +3118,12 @@ msgstr ""
 msgid "ejabberd"
 msgstr "ejabberd Webbeheer"
 
-#: src/mod_http_upload.erl:780
+#: src/mod_http_upload.erl:810
 #, fuzzy
 msgid "ejabberd HTTP Upload service"
 msgstr "ejabberd Multicast service"
 
-#: src/mod_muc.erl:694
+#: src/mod_muc.erl:696
 msgid "ejabberd MUC module"
 msgstr "ejabberd's MUC module"
 
@@ -3091,7 +3131,7 @@ msgstr "ejabberd's MUC module"
 msgid "ejabberd Multicast service"
 msgstr "ejabberd Multicast service"
 
-#: src/mod_pubsub.erl:1114
+#: src/mod_pubsub.erl:1136
 msgid "ejabberd Publish-Subscribe module"
 msgstr "ejabberd Publish-Subscribe module"
 
@@ -3107,45 +3147,45 @@ msgstr "ejabberd Webbeheer"
 msgid "ejabberd vCard module"
 msgstr "ejabberd's vCard-module"
 
-#: src/mod_muc_log.erl:398 src/mod_muc_log.erl:401
+#: src/mod_muc_log.erl:401 src/mod_muc_log.erl:404
 msgid "has been banned"
 msgstr "is verbannen"
 
-#: src/ejabberd_sm.erl:489 src/mod_muc_log.erl:405 src/mod_muc_log.erl:408
+#: src/ejabberd_sm.erl:500 src/mod_muc_log.erl:408 src/mod_muc_log.erl:411
 msgid "has been kicked"
 msgstr "is weggestuurd"
 
-#: src/mod_muc_log.erl:423
+#: src/mod_muc_log.erl:426
 msgid "has been kicked because of a system shutdown"
 msgstr "is weggestuurd omdat het systeem gestopt wordt"
 
-#: src/mod_muc_log.erl:413
+#: src/mod_muc_log.erl:416
 msgid "has been kicked because of an affiliation change"
 msgstr "is weggestuurd vanwege een affiliatieverandering"
 
-#: src/mod_muc_log.erl:418
+#: src/mod_muc_log.erl:421
 msgid "has been kicked because the room has been changed to members-only"
 msgstr ""
 "is weggestuurd omdat de chatruimte vanaf heden alleen toegankelijk is voor "
 "leden"
 
-#: src/mod_muc_log.erl:428
+#: src/mod_muc_log.erl:431
 msgid "is now known as"
 msgstr "heet nu"
 
-#: src/mod_muc_log.erl:388
+#: src/mod_muc_log.erl:391
 msgid "joins the room"
 msgstr "betrad de chatruimte"
 
-#: src/mod_muc_log.erl:391 src/mod_muc_log.erl:394
+#: src/mod_muc_log.erl:394 src/mod_muc_log.erl:397
 msgid "leaves the room"
 msgstr "verliet de chatruimte"
 
-#: src/mod_muc_room.erl:4973
+#: src/mod_muc_room.erl:5415
 msgid "private, "
 msgstr "privé, "
 
-#: src/mod_muc_room.erl:5553
+#: src/mod_muc_room.erl:6003
 msgid "the password is"
 msgstr "het wachtwoord is"
 
@@ -3153,12 +3193,12 @@ msgstr "het wachtwoord is"
 msgid "vCard User Search"
 msgstr "Gebruikers zoeken"
 
-#: src/mod_muc_room.erl:5546
+#: src/mod_muc_room.erl:5996
 #, fuzzy
 msgid "~s invites you to the room ~s"
 msgstr "~s nodigt je uit voor het groepsgesprek ~s"
 
-#: src/mod_mam.erl:1753
+#: src/mod_mam.erl:1925
 msgid "~ts's MAM Archive"
 msgstr ""
 
