@@ -4,8 +4,9 @@ msgstr ""
 "Project-Id-Version: 2.1.0-alpha\n"
 "Report-Msgid-Bugs-To: badlop@process-one.net\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-05-14 14:11+0000\n"
-"Last-Translator: Stefan Strigler <stefan@strigler.de>\n"
+"PO-Revision-Date: 2026-12-09 09:51+0000\n"
+"Last-Translator: Stefan Strigler <sstrigler@users.noreply.hosted.weblate.org>"
+"\n"
 "Language-Team: German <https://hosted.weblate.org/projects/ejabberd/ejabberd-"
 "po/de/>\n"
 "Language: de\n"
@@ -13,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.5.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 "X-Language: German (deutsch)\n"
 "X-Additional-Translator: Marina Hahn\n"
 "X-Poedit-Basepath: ../../src\n"
@@ -84,7 +85,7 @@ msgstr "Konto existiert nicht"
 
 #: src/mod_register.erl:322
 msgid "Account must be authenticated with current password"
-msgstr ""
+msgstr "Konto muss mit dem aktuellen Passwort verfiziert werden"
 
 #: src/mod_configure.erl:1753
 msgid "Action on user"
@@ -102,6 +103,11 @@ msgid ""
 "defined here. This is similar to the toplevel _`append_host_config`_ option, "
 "but in this case it's applied to this module options."
 msgstr ""
+"Fügen Sie spezifische Optionen zu einem bestimmten upload host hinzu, "
+"welcher zuvor unter mod_http_upload's 'hosts' Option definiert wurde. "
+"Momentan können hier nur 'name' und 'vcard' definiert werden. Dies ist "
+"vergleichbar mit der toplevel _`append_host_config`_ Option, nur dass es "
+"hier auf die Modul-Optionen angewendet wird."
 
 #: src/ejabberd_web_admin.erl:483
 msgid "Administration"
@@ -992,9 +998,8 @@ msgid "It is not allowed to send private messages to the conference"
 msgstr "Es ist nicht erlaubt private Nachrichten an die Konferenz zu senden"
 
 #: src/mod_mam.erl:1402
-#, fuzzy
 msgid "Item Not Found"
-msgstr "Nicht gefunden"
+msgstr "Eintrag nicht gefunden"
 
 #: src/mod_jidprep.erl:137
 msgid "JID normalization denied by service policy"
@@ -1074,7 +1079,7 @@ msgstr "Liste aller Hüte"
 
 #: _build/translations/lib/xmpp/src/mam_query.erl:540
 msgid "List of stanza ids to retrieve"
-msgstr ""
+msgstr "Liste der abzurufenden Stanza-IDs"
 
 #: src/mod_muc_room.erl:5007 src/mod_muc_room.erl:5151
 #: src/mod_muc_room.erl:5626
@@ -1602,6 +1607,8 @@ msgstr "Nur <list/>-Elemente sind in dieser Anfrage erlaubt"
 #: src/mod_muc_room.erl:3569 src/mod_muc_room.erl:3815
 msgid "Only a user, a component or a local service can be a room owner"
 msgstr ""
+"Nur ein Benutzer, eine Komponenten oder ein lokaler Dienst können Inhaber "
+"eines Raums sein"
 
 #: _build/translations/lib/xmpp/src/pubsub_node_config.erl:1596
 #: _build/translations/lib/xmpp/src/pubsub_publish_options.erl:1598
@@ -1653,11 +1660,11 @@ msgstr "Nur Veröffentlicher dürfen veröffentlichen"
 
 #: _build/translations/lib/xmpp/src/mam_query.erl:505
 msgid "Only results after given id"
-msgstr ""
+msgstr "Nur Einträge nach der angegeben ID"
 
 #: _build/translations/lib/xmpp/src/mam_query.erl:520
 msgid "Only results before given id"
-msgstr ""
+msgstr "Nur Einträge vor der angegebenen ID"
 
 #: src/mod_muc.erl:262
 msgid "Only service administrators are allowed to send service messages"
@@ -2706,9 +2713,8 @@ msgid "User removed"
 msgstr "Benutzer entfernt"
 
 #: src/mod_push.erl:307
-#, fuzzy
 msgid "User session is not owned by this connection"
-msgstr "Benutzersitzung nicht gefunden"
+msgstr "Benutzersitzung gehört nicht zu dieser Verbindung"
 
 #: src/mod_sic.erl:86 src/ejabberd_sm.erl:233 src/mod_push.erl:304
 msgid "User session not found"
@@ -2945,9 +2951,8 @@ msgid "You are being removed from the room because of a system shutdown"
 msgstr "Sie werden wegen einer Systemabschaltung aus dem Raum entfernt"
 
 #: src/mod_mix.erl:690
-#, fuzzy
 msgid "You are not allowed to do this operation"
-msgstr "Sie dürfen keine privaten Nachrichten senden"
+msgstr "Sie haben nicht die nötigen Rechte für diese Operation"
 
 #: src/mod_muc_room.erl:696 src/mod_muc_room.erl:707
 msgid "You are not allowed to send private messages"
@@ -3014,13 +3019,13 @@ msgstr ""
 "Nachricht wurde verworfen."
 
 #: src/ejabberd_captcha.erl:115
-#, fuzzy
 msgid ""
 "Your subscription request and/or messages to ~s have been blocked. To "
 "unblock your subscription request, solve the proof of work in this message"
 msgstr ""
 "Ihre Abonnement-Anforderung und/oder Nachrichten an ~s wurden blockiert. Um "
-"Ihre Abonnement-Anforderungen freizugeben, besuchen Sie ~s"
+"Ihre Abonnement-Anforderungen freizugeben, müssen sie den proof of work in "
+"dieser Nachricht lösen."
 
 #: src/ejabberd_captcha.erl:120
 msgid ""
@@ -3717,13 +3722,12 @@ msgstr ""
 "XMPP Software deiner Wahl eintragen."
 
 #: priv/mod_invites/index.html:30
-#, fuzzy
 msgid ""
 "You can transfer this invite to a mobile device by scanning the QR code "
 "below with its camera."
 msgstr ""
-"Du kannst diese Einladung auf dein Mobilgerät übertragen indem du den Code "
-"mit Deiner Kamera einscannst."
+"Du kannst diese Einladung auf dein Mobilgerät übertragen, indem du den QR-"
+"Code hier unten mit dessen Kamera einscannst."
 
 #: priv/mod_invites/index.html:16
 msgid "Failed to copy data"
@@ -3802,12 +3806,11 @@ msgstr ""
 "mit Deiner Kamera einscannst."
 
 #: priv/mod_invites/reset_success.html:10
-#, fuzzy
 msgid ""
 "To continue chatting, you need to enter your new account credentials into "
 "your chosen XMPP software."
 msgstr ""
-"Um mit dem Chatten zu beginnen, musst du deine neuen Anmeldedaten in der "
+"Um mit dem Chatten zu fortzufahren, musst du deine neuen Anmeldedaten in der "
 "XMPP Software deiner Wahl eintragen."
 
 #: priv/mod_invites/register.html:11
