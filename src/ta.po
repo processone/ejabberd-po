@@ -43,7 +43,7 @@ msgstr "முனையின் விளக்கம்"
 msgid "A friendly name for the node"
 msgstr "முனைக்கு ஒரு நட்பு பெயர்"
 
-#: src/mod_muc_room.erl:2621
+#: src/mod_muc_room.erl:2635
 msgid "A password is required to enter this room"
 msgstr "இந்த அறைக்குள் நுழைய கடவுச்சொல் தேவை"
 
@@ -58,15 +58,15 @@ msgstr "ஏற்றுக்கொள்"
 #: src/ejabberd_s2s.erl:345 src/mod_legacy_auth.erl:146
 #: src/mod_s2s_dialback.erl:331 src/ejabberd_c2s.erl:554
 #: src/ejabberd_c2s.erl:843 src/ejabberd_service.erl:242
-#: src/mod_configure.erl:188 src/mod_configure.erl:329
-#: src/mod_configure.erl:456 src/mod_configure.erl:791
-#: src/mod_configure.erl:1719 src/mod_http_upload.erl:858 src/mod_muc.erl:242
-#: src/mod_muc.erl:733 src/mod_multicast.erl:304
+#: src/mod_announce.erl:282 src/mod_announce.erl:297 src/mod_announce.erl:350
+#: src/mod_announce.erl:467 src/mod_announce.erl:890 src/mod_configure.erl:188
+#: src/mod_configure.erl:329 src/mod_configure.erl:456
+#: src/mod_configure.erl:791 src/mod_configure.erl:1719
+#: src/mod_http_upload.erl:858 src/mod_multicast.erl:304
 #: src/mod_proxy65_service.erl:197 src/mod_proxy65_service.erl:246
-#: src/mod_stun_disco.erl:506 src/mod_announce.erl:282 src/mod_announce.erl:297
-#: src/mod_announce.erl:350 src/mod_announce.erl:467 src/mod_announce.erl:890
-#: src/mod_invites.erl:892 src/mod_roster.erl:168 src/mod_register.erl:162
-#: src/mod_register.erl:337 src/mod_register.erl:448
+#: src/mod_roster.erl:168 src/mod_stun_disco.erl:506 src/mod_muc.erl:242
+#: src/mod_muc.erl:733 src/mod_invites.erl:888 src/mod_register.erl:181
+#: src/mod_register.erl:356 src/mod_register.erl:467
 msgid "Access denied by service policy"
 msgstr "பணி கொள்கையால் மறுக்கப்பட்டது"
 
@@ -74,11 +74,11 @@ msgstr "பணி கொள்கையால் மறுக்கப்பட�
 msgid "Access model"
 msgstr "அணுகல் மாதிரி"
 
-#: src/mod_register_web.erl:604
+#: src/mod_register_web.erl:623
 msgid "Account doesn't exist"
 msgstr "கணக்கு இல்லை"
 
-#: src/mod_register.erl:322
+#: src/mod_register.erl:341
 msgid "Account must be authenticated with current password"
 msgstr ""
 
@@ -107,7 +107,7 @@ msgstr "நிர்வாகம்"
 msgid "Administration of "
 msgstr "நிர்வாகம் "
 
-#: src/mod_muc_room.erl:3451
+#: src/mod_muc_room.erl:3465
 msgid "Administrator privileges required"
 msgstr "நிர்வாகி சலுகைகள் தேவை"
 
@@ -254,8 +254,8 @@ msgstr "ப-சித்திரை"
 msgid "Arguments"
 msgstr "வாதங்கள்"
 
-#: src/mod_muc_room.erl:5005 src/mod_muc_room.erl:5143
-#: src/mod_muc_room.erl:5577
+#: src/mod_muc_room.erl:5019 src/mod_muc_room.erl:5157
+#: src/mod_muc_room.erl:5591
 msgid "Assign a hat to a user"
 msgstr "ஒரு பயனருக்கு ஒரு தொப்பியை ஒதுக்கவும்"
 
@@ -267,11 +267,11 @@ msgstr "இந்த கோரிக்கைக்கு 'சேனல்' எ�
 msgid "Attribute 'id' is mandatory for MIX messages"
 msgstr "கலவை செய்திகளுக்கு 'ஐடி' கட்டாயமாகும்"
 
-#: src/mod_pubsub.erl:1202
+#: src/mod_pubsub.erl:1276
 msgid "Attribute 'jid' is not allowed here"
 msgstr "'சிட்' என்ற பண்புக்கூறு இங்கே அனுமதிக்கப்படவில்லை"
 
-#: src/mod_pubsub.erl:1205
+#: src/mod_pubsub.erl:1279
 msgid "Attribute 'node' is not allowed here"
 msgstr "'முனை' என்ற பண்புக்கூறு இங்கே அனுமதிக்கப்படவில்லை"
 
@@ -283,7 +283,7 @@ msgstr "சவாலைத் தூண்டும் சரணத்தின�
 msgid "August"
 msgstr "ஆ-ஆவணி"
 
-#: src/mod_pubsub.erl:1947
+#: src/mod_pubsub.erl:2021
 msgid "Automatic node creation is not enabled"
 msgstr "தானியங்கி முனை உருவாக்கம் இயக்கப்படவில்லை"
 
@@ -311,9 +311,9 @@ msgstr "தாக்கல் செய்ய காப்புப்பிர�
 msgid "Bad format"
 msgstr "மோசமான வடிவம்"
 
-#: src/mod_vcard_mnesia.erl:105 src/mod_vcard_mnesia.erl:119
 #: src/mod_vcard_sql.erl:233 src/mod_vcard_sql.erl:247
 #: src/mod_vcard_ldap.erl:338 src/mod_vcard_ldap.erl:351
+#: src/mod_vcard_mnesia.erl:105 src/mod_vcard_mnesia.erl:119
 msgid "Birthday"
 msgstr "பிறந்த நாள்"
 
@@ -341,8 +341,8 @@ msgstr "இயல்புநிலை பட்டியலை அகற்ற 
 msgid "Challenge ID"
 msgstr "அறைகூவல் ஐடி"
 
-#: src/mod_register_web.erl:205 src/mod_register_web.erl:382
-#: src/mod_register_web.erl:390 src/mod_register_web.erl:415
+#: src/mod_register_web.erl:205 src/mod_register_web.erl:401
+#: src/mod_register_web.erl:409 src/mod_register_web.erl:434
 msgid "Change Password"
 msgstr "கடவுச்சொல்லை மாற்றவும்"
 
@@ -351,11 +351,11 @@ msgstr "கடவுச்சொல்லை மாற்றவும்"
 msgid "Change User Password"
 msgstr "பயனர் கடவுச்சொல்லை மாற்றவும்"
 
-#: src/mod_register.erl:363
+#: src/mod_register.erl:382
 msgid "Changing password is not allowed"
 msgstr "கடவுச்சொல்லை மாற்ற அனுமதிக்கப்படவில்லை"
 
-#: src/mod_muc_room.erl:3803
+#: src/mod_muc_room.erl:3817
 msgid "Changing role/affiliation is not allowed"
 msgstr "பங்கு/இணைப்பை மாற்ற அனுமதிக்கப்படவில்லை"
 
@@ -403,7 +403,7 @@ msgstr "அரட்டை அறை நிறுத்தப்பட்டத�
 msgid "Chatrooms"
 msgstr "அரட்டை அறைகள்"
 
-#: src/mod_register.erl:260
+#: src/mod_register.erl:279
 msgid "Choose a username and password to register with this server"
 msgstr "இந்த சேவையகத்துடன் பதிவு செய்ய பயனர்பெயர் மற்றும் கடவுச்சொல்லைத் தேர்வுசெய்க"
 
@@ -411,13 +411,13 @@ msgstr "இந்த சேவையகத்துடன் பதிவு ச
 msgid "Choose storage type of tables"
 msgstr "அட்டவணைகளின் சேமிப்பக வகை என்பதைத் தேர்வுசெய்க"
 
-#: src/mod_pubsub.erl:1419
+#: src/mod_pubsub.erl:1493
 msgid "Choose whether to approve this entity's subscription."
 msgstr "இந்த நிறுவனத்தின் சந்தாவை அங்கீகரிக்க வேண்டுமா என்பதைத் தேர்வுசெய்க."
 
-#: src/mod_vcard_mnesia.erl:107 src/mod_vcard_mnesia.erl:121
 #: src/mod_vcard_sql.erl:235 src/mod_vcard_sql.erl:249
 #: src/mod_vcard_ldap.erl:340 src/mod_vcard_ldap.erl:353
+#: src/mod_vcard_mnesia.erl:107 src/mod_vcard_mnesia.erl:121
 msgid "City"
 msgstr "நகரம்"
 
@@ -430,12 +430,12 @@ msgid "Clustering"
 msgstr "கிளச்டரிங்"
 
 #: src/mod_adhoc.erl:78 src/mod_adhoc.erl:105 src/mod_adhoc.erl:121
-#: src/mod_adhoc.erl:137 src/mod_muc_room.erl:4986
+#: src/mod_adhoc.erl:137 src/mod_muc_room.erl:5000
 msgid "Commands"
 msgstr "கட்டளைகள்"
 
-#: src/mod_muc.erl:651 src/mod_muc.erl:675 src/mod_muc_room.erl:286
-#: src/mod_muc_room.erl:297
+#: src/mod_muc.erl:651 src/mod_muc.erl:675 src/mod_muc_room.erl:287
+#: src/mod_muc_room.erl:298
 msgid "Conference room does not exist"
 msgstr "மாநாட்டு அறை இல்லை"
 
@@ -444,7 +444,7 @@ msgstr "மாநாட்டு அறை இல்லை"
 msgid "Configuration"
 msgstr "உள்ளமைவு"
 
-#: src/mod_muc_room.erl:4274
+#: src/mod_muc_room.erl:4288
 msgid "Configuration of room ~s"
 msgstr "அறையின் உள்ளமைவு ~s"
 
@@ -456,19 +456,19 @@ msgstr "தொடர்பு முகவரிகள் (பொதுவாக
 msgid "Contacts"
 msgstr "தொடர்புகள்"
 
-#: src/mod_vcard_mnesia.erl:106 src/mod_vcard_mnesia.erl:120
 #: src/mod_vcard_sql.erl:234 src/mod_vcard_sql.erl:248
 #: src/mod_vcard_ldap.erl:339 src/mod_vcard_ldap.erl:352
+#: src/mod_vcard_mnesia.erl:106 src/mod_vcard_mnesia.erl:120
 msgid "Country"
 msgstr "நாடு"
 
-#: src/mod_invites.erl:660 src/mod_invites.erl:867
+#: src/mod_invites.erl:660 src/mod_invites.erl:863
 #: priv/mod_invites/client.html:2 priv/mod_invites/invite.html:2
 msgid "Create Account"
 msgstr "கணக்கை உருவாக்கவும்"
 
-#: src/mod_muc_room.erl:5002 src/mod_muc_room.erl:5131
-#: src/mod_muc_room.erl:5542
+#: src/mod_muc_room.erl:5016 src/mod_muc_room.erl:5145
+#: src/mod_muc_room.erl:5556
 msgid "Create a Hat"
 msgstr "ஒரு தொப்பியை உருவாக்கவும்"
 
@@ -484,20 +484,19 @@ msgstr "தரவுத்தளம்"
 msgid "Database Tables Configuration at "
 msgstr "தரவுத்தள அட்டவணைகள் உள்ளமைவு "
 
+#: src/mod_privacy.erl:165 src/mod_privacy.erl:183 src/mod_privacy.erl:277
+#: src/mod_privacy.erl:293 src/mod_privacy.erl:326 src/mod_privacy.erl:343
 #: src/mod_carboncopy.erl:93 src/mod_last.erl:185 src/mod_offline.erl:344
-#: src/mod_offline.erl:735 src/mod_privacy.erl:165 src/mod_privacy.erl:183
-#: src/mod_privacy.erl:277 src/mod_privacy.erl:293 src/mod_privacy.erl:326
-#: src/mod_privacy.erl:343 src/mod_private.erl:195 src/mod_private.erl:202
-#: src/mod_vcard.erl:248 src/node_flat_sql.erl:809
-#: src/nodetree_tree_sql.erl:100 src/nodetree_tree_sql.erl:130
-#: src/nodetree_tree_sql.erl:144 src/nodetree_tree_sql.erl:321
-#: src/gen_iq_handler.erl:119 src/mod_mix_pam.erl:379 src/mod_muc.erl:824
-#: src/mod_muc.erl:1204 src/mod_proxy65_service.erl:242 src/mod_pubsub.erl:3844
-#: src/mod_pubsub.erl:3888 src/mod_pubsub.erl:3910 src/mod_pubsub.erl:3996
-#: src/mod_pubsub.erl:4215 src/mod_push.erl:301 src/mod_push.erl:319
-#: src/mod_mam.erl:977 src/mod_mam.erl:995 src/mod_mam.erl:1008
-#: src/mod_mam.erl:1406 src/mod_roster.erl:453 src/mod_mix.erl:660
-#: src/mod_register.erl:460
+#: src/mod_offline.erl:735 src/gen_iq_handler.erl:119 src/mod_mix.erl:660
+#: src/mod_mix_pam.erl:379 src/mod_proxy65_service.erl:242 src/mod_push.erl:301
+#: src/mod_push.erl:319 src/mod_roster.erl:453 src/mod_vcard.erl:248
+#: src/node_flat_sql.erl:809 src/nodetree_tree_sql.erl:100
+#: src/nodetree_tree_sql.erl:130 src/nodetree_tree_sql.erl:144
+#: src/nodetree_tree_sql.erl:321 src/mod_muc.erl:824 src/mod_muc.erl:1204
+#: src/mod_mam.erl:997 src/mod_mam.erl:1015 src/mod_mam.erl:1028
+#: src/mod_mam.erl:1426 src/mod_private.erl:195 src/mod_private.erl:202
+#: src/mod_pubsub.erl:3918 src/mod_pubsub.erl:3962 src/mod_pubsub.erl:3984
+#: src/mod_pubsub.erl:4070 src/mod_pubsub.erl:4289 src/mod_register.erl:479
 msgid "Database failure"
 msgstr "தரவுத்தள தோல்வி"
 
@@ -533,8 +532,8 @@ msgstr "நிகழ்வு அறிவிப்புகளை வழங்�
 msgid "Deliver payloads with event notifications"
 msgstr "நிகழ்வு அறிவிப்புகளுடன் பேலோடுகளை வழங்கவும்"
 
-#: src/mod_muc_room.erl:5003 src/mod_muc_room.erl:5135
-#: src/mod_muc_room.erl:5563
+#: src/mod_muc_room.erl:5017 src/mod_muc_room.erl:5149
+#: src/mod_muc_room.erl:5577
 msgid "Destroy a Hat"
 msgstr "ஒரு தொப்பியை அழிக்கவும்"
 
@@ -575,13 +574,13 @@ msgstr "உருப்படி வெளியீட்டாளரின் �
 msgid "Edit Properties"
 msgstr "பண்புகளைத் திருத்து"
 
-#: src/mod_muc_room.erl:5929
+#: src/mod_muc_room.erl:5943
 msgid "Either approve or decline the voice request."
 msgstr "குரல் கோரிக்கையை அங்கீகரிக்கவும் அல்லது நிராகரிக்கவும்."
 
-#: src/mod_vcard_mnesia.erl:108 src/mod_vcard_mnesia.erl:122
 #: src/mod_vcard_sql.erl:236 src/mod_vcard_sql.erl:250
 #: src/mod_vcard_ldap.erl:341 src/mod_vcard_ldap.erl:354
+#: src/mod_vcard_mnesia.erl:108 src/mod_vcard_mnesia.erl:122
 msgid "Email"
 msgstr "மின்னஞ்சல்"
 
@@ -674,7 +673,7 @@ msgstr "கேள்விகள் நுழைவு"
 msgid "Failed to activate bytestream"
 msgstr "பைட்டெச்ட்ரீமை செயல்படுத்தத் தவறிவிட்டது"
 
-#: src/mod_muc_room.erl:1378
+#: src/mod_muc_room.erl:1379
 msgid "Failed to extract JID from your voice request approval"
 msgstr "உங்கள் குரல் கோரிக்கை ஒப்புதலிலிருந்து சிட் பிரித்தெடுப்பதில் தோல்வி"
 
@@ -686,13 +685,13 @@ msgstr "வெளிப்புற கூறுகளுக்கு பிர�
 msgid "Failed to parse HTTP response"
 msgstr "HTTP பதிலை அலசத் தவறிவிட்டது"
 
-#: src/mod_muc_room.erl:4422
+#: src/mod_muc_room.erl:4436
 msgid "Failed to process option '~s'"
 msgstr "விருப்பத்தை '~s' செயலாக்குவதில் தோல்வி"
 
-#: src/mod_vcard_mnesia.erl:103 src/mod_vcard_mnesia.erl:117
 #: src/mod_vcard_sql.erl:231 src/mod_vcard_sql.erl:245
 #: src/mod_vcard_ldap.erl:336 src/mod_vcard_ldap.erl:349
+#: src/mod_vcard_mnesia.erl:103 src/mod_vcard_mnesia.erl:117
 #: _build/translations/lib/xmpp/src/muc_register.erl:522
 msgid "Family Name"
 msgstr "குடும்ப பெயர்"
@@ -725,9 +724,9 @@ msgstr "அறை நிர்வாகிகளின் முழு பட்
 msgid "Full List of Room Owners"
 msgstr "அறை உரிமையாளர்களின் முழு பட்டியல்"
 
-#: src/mod_vcard_mnesia.erl:100 src/mod_vcard_mnesia.erl:114
 #: src/mod_vcard_sql.erl:228 src/mod_vcard_sql.erl:242
 #: src/mod_vcard_ldap.erl:333 src/mod_vcard_ldap.erl:346
+#: src/mod_vcard_mnesia.erl:100 src/mod_vcard_mnesia.erl:114
 msgid "Full Name"
 msgstr "முழு பெயர்"
 
@@ -771,7 +770,7 @@ msgstr "நிகழ்நிலை பயனர்களின் எண்ண�
 msgid "Get Number of Registered Users"
 msgstr "பதிவுசெய்யப்பட்ட பயனர்களின் எண்ணிக்கையைப் பெறுங்கள்"
 
-#: src/mod_pubsub.erl:1065
+#: src/mod_pubsub.erl:1139
 msgid "Get Pending"
 msgstr "நிலுவையில் செல்லுங்கள்"
 
@@ -811,31 +810,31 @@ msgstr "ஆச் ஒரு அறையில் இருக்கும் �
 msgid "Hash of the vCard-temp avatar of this room"
 msgstr "இந்த அறையின் vcard-temp அவதாரத்தின் ஆச்"
 
-#: src/mod_muc_room.erl:5532 src/mod_muc_room.erl:5546
-#: src/mod_muc_room.erl:5631
+#: src/mod_muc_room.erl:5546 src/mod_muc_room.erl:5560
+#: src/mod_muc_room.erl:5645
 msgid "Hat URI"
 msgstr "தொப்பி யூரி"
 
-#: src/mod_muc_room.erl:5536 src/mod_muc_room.erl:5554
-#: src/mod_muc_room.erl:5635
+#: src/mod_muc_room.erl:5550 src/mod_muc_room.erl:5568
+#: src/mod_muc_room.erl:5649
 msgid "Hat hue"
 msgstr "தொப்பி சாயல்"
 
-#: src/mod_muc_room.erl:5534 src/mod_muc_room.erl:5550
-#: src/mod_muc_room.erl:5633
+#: src/mod_muc_room.erl:5548 src/mod_muc_room.erl:5564
+#: src/mod_muc_room.erl:5647
 msgid "Hat title"
 msgstr "தொப்பி தலைப்பு"
 
-#: src/mod_muc_room.erl:5691
+#: src/mod_muc_room.erl:5705
 msgid "Hats limit exceeded"
 msgstr "தொப்பிகள் வரம்பு மீறியது"
 
-#: src/mod_s2s_dialback.erl:333 src/mod_register_web.erl:602
-#: src/mod_invites.erl:1345
+#: src/mod_s2s_dialback.erl:333 src/mod_invites.erl:1347
+#: src/mod_register_web.erl:621
 msgid "Host unknown"
 msgstr "புரவலன் தெரியவில்லை"
 
-#: src/mod_invites.erl:1347
+#: src/mod_invites.erl:1349
 msgid "Hostname invalid"
 msgstr "ஓச்ட்பெயர் தவறானது"
 
@@ -843,7 +842,7 @@ msgstr "ஓச்ட்பெயர் தவறானது"
 msgid "IP addresses"
 msgstr "ஐபி முகவரிகள்"
 
-#: src/ejabberd_s2s_out.erl:272
+#: src/ejabberd_s2s_out.erl:273
 msgid "Idle connection"
 msgstr "செயலற்ற இணைப்பு"
 
@@ -887,27 +886,26 @@ msgstr "சாபர்ட் 14 ச்பூல் கோப்பகத்த�
 msgid "Improper domain part of 'from' attribute"
 msgstr "'ஃப்ரம்' பண்புக்கூறின் முறையற்ற டொமைன் பகுதி"
 
-#: src/mod_muc_room.erl:509
+#: src/mod_muc_room.erl:510
 msgid "Improper message type"
 msgstr "முறையற்ற செய்தி வகை"
 
-#: src/ejabberd_captcha.erl:304 src/mod_invites_register.erl:308
-#: src/mod_muc_room.erl:5188 src/mod_register.erl:236
+#: src/ejabberd_captcha.erl:304 src/mod_invites_register.erl:306
+#: src/mod_muc_room.erl:5202 src/mod_register.erl:255
 msgid "Incorrect CAPTCHA submit"
 msgstr "தவறான கேப்ட்சா சமர்ப்பிக்கவும்"
 
-#: src/mod_vcard.erl:277 src/mod_muc.erl:1227 src/mod_pubsub.erl:1276
-#: src/mod_invites_register.erl:304 src/mod_muc_room.erl:4147
-#: src/mod_register.erl:232
+#: src/mod_vcard.erl:277 src/mod_muc.erl:1227 src/mod_invites_register.erl:302
+#: src/mod_muc_room.erl:4161 src/mod_pubsub.erl:1350 src/mod_register.erl:251
 msgid "Incorrect data form"
 msgstr "தவறான தரவு வடிவம்"
 
-#: src/mod_register_web.erl:600 src/mod_muc_room.erl:2671
-#: src/mod_register.erl:187
+#: src/mod_muc_room.erl:2685 src/mod_register.erl:206
+#: src/mod_register_web.erl:619
 msgid "Incorrect password"
 msgstr "தவறான கடவுச்சொல்"
 
-#: src/mod_adhoc.erl:233 src/mod_muc_room.erl:5510
+#: src/mod_adhoc.erl:233 src/mod_muc_room.erl:5524
 msgid "Incorrect value of 'action' attribute"
 msgstr "'செயல்' பண்புக்கூறின் தவறான மதிப்பு"
 
@@ -945,15 +943,15 @@ msgstr "அனுப்பப்பட்ட செய்தியில் 'இ
 msgid "Invalid 'previd' value"
 msgstr "தவறான 'முந்தைய' மதிப்பு"
 
-#: src/mod_muc_room.erl:5038
+#: src/mod_muc_room.erl:5052
 msgid "Invalid node name"
 msgstr "தவறான முனை பெயர்"
 
-#: src/mod_muc_room.erl:5974
+#: src/mod_muc_room.erl:5988
 msgid "Invitations are not allowed in this conference"
 msgstr "இந்த மாநாட்டில் அழைப்புகள் அனுமதிக்கப்படவில்லை"
 
-#: src/mod_invites.erl:656 src/mod_invites.erl:869
+#: src/mod_invites.erl:656 src/mod_invites.erl:865
 msgid "Invite User"
 msgstr "பயனரை அழைக்கவும்"
 
@@ -962,7 +960,7 @@ msgstr "பயனரை அழைக்கவும்"
 msgid "Invites"
 msgstr "அழைக்கிறது"
 
-#: src/mod_muc_room.erl:482 src/mod_muc_room.erl:645 src/mod_muc_room.erl:1555
+#: src/mod_muc_room.erl:483 src/mod_muc_room.erl:646 src/mod_muc_room.erl:1556
 msgid ""
 "It is not allowed to send error messages to the room. The participant (~s) "
 "has sent an error message (~s) and got kicked from the room"
@@ -970,15 +968,15 @@ msgstr ""
 "பிழை செய்திகளை அறைக்கு அனுப்ப அனுமதிக்கப்படவில்லை. பங்கேற்பாளர் (~s) ஒரு பிழை செய்தியை "
 "(~s) அனுப்பி அறையிலிருந்து உதைத்துள்ளார்"
 
-#: src/mod_muc_room.erl:659
+#: src/mod_muc_room.erl:660
 msgid "It is not allowed to send private messages of type \"groupchat\""
 msgstr "\"குரூப்சாட்\" என்ற வகை தனிப்பட்ட செய்திகளை அனுப்ப அனுமதிக்கப்படவில்லை"
 
-#: src/mod_muc_room.erl:493
+#: src/mod_muc_room.erl:494
 msgid "It is not allowed to send private messages to the conference"
 msgstr "தனிப்பட்ட செய்திகளை மாநாட்டிற்கு அனுப்ப அனுமதிக்கப்படவில்லை"
 
-#: src/mod_mam.erl:1402
+#: src/mod_mam.erl:1422
 #, fuzzy
 msgid "Item Not Found"
 msgstr "கண்டுபிடிக்கப்படவில்லை"
@@ -991,15 +989,15 @@ msgstr "பணி கொள்கையால் மறுக்கப்பட�
 msgid "JID normalization failed"
 msgstr "சிட் இயல்பாக்கம் தோல்வியடைந்தது"
 
-#: src/mod_vcard_mnesia.erl:113 src/mod_vcard_sql.erl:241
-#: src/mod_configure.erl:1071 src/mod_configure.erl:1088
-#: src/mod_configure.erl:1097 src/mod_configure.erl:1106
-#: src/mod_configure.erl:1116 src/mod_configure.erl:1126
-#: src/mod_configure.erl:1140 src/mod_configure.erl:1150
-#: src/mod_configure.erl:1159 src/mod_configure.erl:1575
-#: src/mod_configure.erl:1607 src/mod_configure.erl:1632
-#: src/mod_muc_admin.erl:1170 src/mod_muc_room.erl:5581
-#: src/mod_muc_room.erl:5599 src/mod_muc_room.erl:5629
+#: src/mod_vcard_sql.erl:241 src/mod_configure.erl:1071
+#: src/mod_configure.erl:1088 src/mod_configure.erl:1097
+#: src/mod_configure.erl:1106 src/mod_configure.erl:1116
+#: src/mod_configure.erl:1126 src/mod_configure.erl:1140
+#: src/mod_configure.erl:1150 src/mod_configure.erl:1159
+#: src/mod_configure.erl:1575 src/mod_configure.erl:1607
+#: src/mod_configure.erl:1632 src/mod_vcard_mnesia.erl:113
+#: src/mod_muc_admin.erl:1170 src/mod_muc_room.erl:5595
+#: src/mod_muc_room.erl:5613 src/mod_muc_room.erl:5643
 msgid "Jabber ID"
 msgstr "சாபர் ஐடி"
 
@@ -1054,8 +1052,8 @@ msgstr ""
 "உரையின் SHA-256 ஆசின் குறைந்த குறிப்பிடத்தக்க பிட்கள் எக்சாடெசிமல் சிட்டை சமமாக இருக்க "
 "வேண்டும்"
 
-#: src/mod_muc_room.erl:5004 src/mod_muc_room.erl:5139
-#: src/mod_muc_room.erl:5529
+#: src/mod_muc_room.erl:5018 src/mod_muc_room.erl:5153
+#: src/mod_muc_room.erl:5543
 msgid "List of Hats"
 msgstr "தொப்பிகளின் பட்டியல்"
 
@@ -1063,8 +1061,8 @@ msgstr "தொப்பிகளின் பட்டியல்"
 msgid "List of stanza ids to retrieve"
 msgstr ""
 
-#: src/mod_muc_room.erl:5007 src/mod_muc_room.erl:5151
-#: src/mod_muc_room.erl:5626
+#: src/mod_muc_room.erl:5021 src/mod_muc_room.erl:5165
+#: src/mod_muc_room.erl:5640
 msgid "List users with hats"
 msgstr "தொப்பிகளுடன் பயனர்களை பட்டியலிடுங்கள்"
 
@@ -1076,7 +1074,7 @@ msgstr "வெளியேறியது"
 msgid "Logging"
 msgstr "பதிவு"
 
-#: src/mod_mam.erl:981
+#: src/mod_mam.erl:1001
 msgid "MAM preference modification denied by service policy"
 msgstr "பணி கொள்கையால் மறுக்கப்பட்ட மாம் விருப்பத்தேர்வு மாற்றம்"
 
@@ -1115,7 +1113,7 @@ msgstr "அறையை தொடர்ந்து செய்யுங்க�
 msgid "Make room public searchable"
 msgstr "அறையை பொதுவில் தேடலாம்"
 
-#: src/mod_register.erl:446
+#: src/mod_register.erl:465
 msgid "Malformed username"
 msgstr "தவறான பயனர்பெயர்"
 
@@ -1151,7 +1149,7 @@ msgstr "அதிகபட்ச குடியிருப்பாளர்�
 msgid "Maximum file size"
 msgstr "அதிகபட்ச கோப்பு அளவு"
 
-#: src/mod_invites.erl:1349 src/mod_invites_http.erl:678
+#: src/mod_invites_http.erl:678 src/mod_invites.erl:1351
 msgid "Maximum number of invites reached"
 msgstr "அழைப்புகளின் அதிகபட்ச எண்ணிக்கையை அடைந்தது"
 
@@ -1167,7 +1165,7 @@ msgstr "சி-வைகாசி"
 msgid "Members are allowed to invite others"
 msgstr "உறுப்பினர்கள் மற்றவர்களை அழைக்க அனுமதிக்கப்படுகிறார்கள்"
 
-#: src/mod_muc_room.erl:2555
+#: src/mod_muc_room.erl:2569
 msgid "Membership is required to enter this room"
 msgstr "இந்த அறைக்குள் நுழைய உறுப்பினர் தேவை"
 
@@ -1184,8 +1182,8 @@ msgstr ""
 msgid "Mere Availability in XMPP (No Show Value)"
 msgstr "எக்ச்எம்பிபியில் வெறும் கிடைக்கும் (காட்சி மதிப்பு இல்லை)"
 
-#: src/mod_configure.erl:1024 src/mod_configure.erl:1064
-#: src/mod_announce.erl:573
+#: src/mod_announce.erl:573 src/mod_configure.erl:1024
+#: src/mod_configure.erl:1064
 msgid "Message body"
 msgstr "செய்தி உடல்"
 
@@ -1207,9 +1205,9 @@ msgstr "வகை தலைப்பின் செய்திகள்"
 msgid "Messages of type normal"
 msgstr "வகை இயல்பான செய்திகள்"
 
-#: src/mod_vcard_mnesia.erl:102 src/mod_vcard_mnesia.erl:116
 #: src/mod_vcard_sql.erl:230 src/mod_vcard_sql.erl:244
 #: src/mod_vcard_ldap.erl:335 src/mod_vcard_ldap.erl:348
+#: src/mod_vcard_mnesia.erl:102 src/mod_vcard_mnesia.erl:116
 msgid "Middle Name"
 msgstr "நடுத்தர பெயர்"
 
@@ -1221,8 +1219,8 @@ msgstr "குரல் கோரிக்கைகளுக்கு இடை�
 msgid "Moderator"
 msgstr "மதிப்பீட்டாளர்"
 
-#: src/mod_muc_room.erl:3459 src/mod_muc_room.erl:5242
-#: src/mod_muc_room.erl:5298 src/mod_muc_room.erl:5356
+#: src/mod_muc_room.erl:3473 src/mod_muc_room.erl:5256
+#: src/mod_muc_room.erl:5312 src/mod_muc_room.erl:5370
 msgid "Moderator privileges required"
 msgstr "மதிப்பீட்டாளர் சலுகைகள் தேவை"
 
@@ -1254,8 +1252,8 @@ msgstr "பல <item/> கூறுகள் RFC6121 ஆல் அனுமத�
 msgid "NOT FOUND"
 msgstr "கிடைக்கவில்லை"
 
-#: src/mod_vcard_mnesia.erl:101 src/mod_vcard_mnesia.erl:115
 #: src/mod_vcard_sql.erl:229 src/mod_vcard_sql.erl:243
+#: src/mod_vcard_mnesia.erl:101 src/mod_vcard_mnesia.erl:115
 msgid "Name"
 msgstr "பெயர்"
 
@@ -1268,11 +1266,11 @@ msgstr "அறை விவாதங்களுக்கு இயற்கை 
 msgid "Natural-Language Room Name"
 msgstr "இயற்கை மொழி அறை பெயர்"
 
-#: src/mod_muc_room.erl:3729
+#: src/mod_muc_room.erl:3743
 msgid "Neither 'jid' nor 'nick' attribute found"
 msgstr "'சிட்' அல்லது 'நிக்' பண்புக்கூறு இல்லை"
 
-#: src/mod_muc_room.erl:3441 src/mod_muc_room.erl:3734
+#: src/mod_muc_room.erl:3455 src/mod_muc_room.erl:3748
 msgid "Neither 'role' nor 'affiliation' attribute found"
 msgstr "'பங்கு' அல்லது 'இணைப்பு' பண்புக்கூறு இல்லை"
 
@@ -1282,13 +1280,13 @@ msgstr "'பங்கு' அல்லது 'இணைப்பு' பண்�
 msgid "Never"
 msgstr "ஒருபோதும்"
 
-#: src/mod_register_web.erl:406
+#: src/mod_register_web.erl:425
 msgid "New Password:"
 msgstr "புதிய கடவுச்சொல்:"
 
-#: src/mod_vcard_mnesia.erl:104 src/mod_vcard_mnesia.erl:118
 #: src/mod_vcard_sql.erl:232 src/mod_vcard_sql.erl:246
 #: src/mod_vcard_ldap.erl:337 src/mod_vcard_ldap.erl:350
+#: src/mod_vcard_mnesia.erl:104 src/mod_vcard_mnesia.erl:118
 #: _build/translations/lib/xmpp/src/muc_register.erl:536
 #: _build/translations/lib/xmpp/src/muc_request.erl:405
 msgid "Nickname"
@@ -1298,20 +1296,20 @@ msgstr "புனைப்பெயர்"
 msgid "Nickname Registration at "
 msgstr "இல் புனைப்பெயர் பதிவு "
 
-#: src/mod_muc_room.erl:1508 src/mod_muc_room.erl:2576
-#: src/mod_muc_room.erl:5265
+#: src/mod_muc_room.erl:1509 src/mod_muc_room.erl:2590
+#: src/mod_muc_room.erl:5279
 msgid "Nickname can't be empty"
 msgstr "புனைப்பெயர் காலியாக இருக்க முடியாது"
 
-#: src/mod_muc_room.erl:3746
+#: src/mod_muc_room.erl:3760
 msgid "Nickname ~s does not exist in the room"
 msgstr "அறையில் ~s புனைப்பெயர் இல்லை"
 
-#: src/mod_muc_room.erl:4170
+#: src/mod_muc_room.erl:4184
 msgid "No 'affiliation' attribute found"
 msgstr "'இணைப்பு' பண்புக்கூறு இல்லை"
 
-#: src/mod_muc_room.erl:3423
+#: src/mod_muc_room.erl:3437
 msgid "No 'item' element found"
 msgstr "'உருப்படி' உறுப்பு இல்லை"
 
@@ -1319,7 +1317,7 @@ msgstr "'உருப்படி' உறுப்பு இல்லை"
 msgid "No 'password' found in data form"
 msgstr "தரவு வடிவத்தில் 'கடவுச்சொல்' காணப்படவில்லை"
 
-#: src/mod_register.erl:192
+#: src/mod_register.erl:211
 msgid "No 'password' found in this query"
 msgstr "இந்த வினவலில் 'கடவுச்சொல்' இல்லை"
 
@@ -1329,7 +1327,7 @@ msgstr "இந்த வினவலில் 'கடவுச்சொல்' �
 msgid "No 'path' found in data form"
 msgstr "தரவு வடிவத்தில் 'பாதை' இல்லை"
 
-#: src/mod_muc_room.erl:5970
+#: src/mod_muc_room.erl:5984
 msgid "No 'to' attribute found in the invitation"
 msgstr "அழைப்பில் காணப்படும் 'to' பண்புக்கூறு"
 
@@ -1357,15 +1355,15 @@ msgstr "கிடைக்கக்கூடிய வளங்கள் எத�
 msgid "No body provided for announce message"
 msgstr "அறிவிப்பு செய்திக்கு எந்த உடலும் வழங்கப்படவில்லை"
 
-#: src/gen_iq_handler.erl:90 src/mod_muc_room.erl:1402
+#: src/gen_iq_handler.erl:90 src/mod_muc_room.erl:1403
 msgid "No child elements found"
 msgstr "குழந்தை கூறுகள் எதுவும் கிடைக்கவில்லை"
 
-#: src/mod_pubsub.erl:1265
+#: src/mod_pubsub.erl:1339
 msgid "No data form found"
 msgstr "தரவு படிவம் எதுவும் கிடைக்கவில்லை"
 
-#: src/mod_disco.erl:168 src/mod_vcard.erl:303 src/mod_mam.erl:718
+#: src/mod_disco.erl:168 src/mod_vcard.erl:303 src/mod_mam.erl:738
 msgid "No features available"
 msgstr "நற்பொருத்தங்கள் எதுவும் கிடைக்கவில்லை"
 
@@ -1381,26 +1379,27 @@ msgstr "கடைசி செயல்பாட்டைப் பற்றி�
 msgid "No items found in this query"
 msgstr "இந்த வினவலில் எந்த உருப்படிகளும் காணப்படவில்லை"
 
-#: src/mod_muc_room.erl:4292
+#: src/mod_muc_room.erl:4306
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1997
 msgid "No limit"
 msgstr "வரம்பு இல்லை"
 
-#: src/mod_jidprep.erl:141 src/mod_matrix_gw.erl:952 src/mod_matrix_gw.erl:966
-#: src/mod_offline.erl:356 src/mod_privacy.erl:147 src/mod_privacy.erl:264
-#: src/ejabberd_captcha.erl:314 src/gen_iq_handler.erl:83
-#: src/mod_blocking.erl:93 src/mod_blocking.erl:111 src/mod_http_upload.erl:828
-#: src/mod_mix_pam.erl:374 src/mod_muc.erl:272 src/mod_muc.erl:705
+#: src/mod_jidprep.erl:141 src/mod_privacy.erl:147 src/mod_privacy.erl:264
+#: src/mod_offline.erl:356 src/gen_iq_handler.erl:83
+#: src/mod_http_upload.erl:828 src/mod_matrix_gw.erl:952
+#: src/mod_matrix_gw.erl:966 src/mod_mix.erl:680 src/mod_mix_pam.erl:374
+#: src/mod_roster.erl:188 src/mod_stun_disco.erl:482 src/mod_blocking.erl:93
+#: src/mod_blocking.erl:111 src/mod_muc.erl:272 src/mod_muc.erl:705
 #: src/mod_muc.erl:777 src/mod_muc.erl:797 src/mod_muc.erl:828
-#: src/mod_stun_disco.erl:482 src/mod_roster.erl:188 src/mod_mix.erl:680
+#: src/ejabberd_captcha.erl:314
 msgid "No module is handling this query"
 msgstr "இந்த வினவலை எந்த தொகுதியும் கையாளவில்லை"
 
-#: src/mod_pubsub.erl:1631
+#: src/mod_pubsub.erl:1705
 msgid "No node specified"
 msgstr "எந்த முனையும் குறிப்பிடப்படவில்லை"
 
-#: src/mod_pubsub.erl:1508
+#: src/mod_pubsub.erl:1582
 msgid "No pending subscriptions found"
 msgstr "நிலுவையில் உள்ள சந்தாக்கள் எதுவும் கிடைக்கவில்லை"
 
@@ -1450,12 +1449,12 @@ msgstr "முனை ஏற்கனவே உள்ளது"
 msgid "Node index not found"
 msgstr "முனை குறியீடு கிடைக்கவில்லை"
 
-#: src/mod_matrix_gw.erl:950 src/mod_matrix_gw.erl:964 src/nodetree_tree.erl:77
-#: src/nodetree_tree.erl:83 src/nodetree_tree_sql.erl:132
-#: src/nodetree_tree_sql.erl:146 src/mod_muc.erl:775 src/mod_muc.erl:1083
-#: src/ejabberd_web_admin.erl:644 src/mod_muc_room.erl:4988
-#: src/mod_muc_room.erl:5022 src/mod_muc_room.erl:5153
-#: src/mod_muc_room.erl:5171 src/mod_muc_room.erl:5175
+#: src/nodetree_tree.erl:77 src/nodetree_tree.erl:83 src/mod_matrix_gw.erl:950
+#: src/mod_matrix_gw.erl:964 src/nodetree_tree_sql.erl:132
+#: src/nodetree_tree_sql.erl:146 src/ejabberd_web_admin.erl:644
+#: src/mod_muc.erl:775 src/mod_muc.erl:1083 src/mod_muc_room.erl:5002
+#: src/mod_muc_room.erl:5036 src/mod_muc_room.erl:5167
+#: src/mod_muc_room.erl:5185 src/mod_muc_room.erl:5189
 msgid "Node not found"
 msgstr "முனை கிடைக்கவில்லை"
 
@@ -1479,7 +1478,7 @@ msgstr "எதுவுமில்லை"
 msgid "Not Found"
 msgstr "கண்டுபிடிக்கப்படவில்லை"
 
-#: src/mod_register.erl:456
+#: src/mod_register.erl:475
 msgid "Not allowed"
 msgstr "அனுமதிக்கப்படவில்லை"
 
@@ -1563,7 +1562,7 @@ msgstr "குடியிருப்பாளர்கள் மற்றவ�
 msgid "October"
 msgstr "பு-ஐப்பசி"
 
-#: src/mod_register_web.erl:402
+#: src/mod_register_web.erl:421
 msgid "Old Password:"
 msgstr "பழைய கடவுச்சொல்:"
 
@@ -1584,7 +1583,7 @@ msgstr "<enable/>அல்லது <disable/> குறிச்சொற்க
 msgid "Only <list/> element is allowed in this query"
 msgstr "இந்த வினவலில் <list/> உறுப்பு மட்டுமே அனுமதிக்கப்படுகிறது"
 
-#: src/mod_muc_room.erl:3569 src/mod_muc_room.erl:3815
+#: src/mod_muc_room.erl:3583 src/mod_muc_room.erl:3829
 msgid "Only a user, a component or a local service can be a room owner"
 msgstr ""
 
@@ -1599,11 +1598,11 @@ msgstr "சேகரிப்பு முனை உரிமையாளர்�
 msgid "Only deliver notifications to available users"
 msgstr "கிடைக்கக்கூடிய பயனர்களுக்கு மட்டுமே அறிவிப்புகளை வழங்கவும்"
 
-#: src/mod_mam.erl:666
+#: src/mod_mam.erl:686
 msgid "Only members may query archives of this room"
 msgstr "உறுப்பினர்கள் மட்டுமே இந்த அறையின் காப்பகங்களை வினவலாம்"
 
-#: src/mod_muc_room.erl:1157
+#: src/mod_muc_room.erl:1158
 msgid ""
 "Only moderators and participants are allowed to change the subject in this "
 "room"
@@ -1611,23 +1610,23 @@ msgstr ""
 "இந்த அறையில் உள்ள விசயத்தை மாற்ற மதிப்பீட்டாளர்கள் மற்றும் பங்கேற்பாளர்கள் மட்டுமே "
 "அனுமதிக்கப்படுகிறார்கள்"
 
-#: src/mod_muc_room.erl:1162
+#: src/mod_muc_room.erl:1163
 msgid "Only moderators are allowed to change the subject in this room"
 msgstr "இந்த அறையில் உள்ள விசயத்தை மாற்ற மதிப்பீட்டாளர்கள் மட்டுமே அனுமதிக்கப்படுகிறார்கள்"
 
-#: src/mod_muc_room.erl:5885
+#: src/mod_muc_room.erl:5899
 msgid "Only moderators are allowed to retract messages"
 msgstr "மதிப்பீட்டாளர்கள் மட்டுமே செய்திகளைத் திரும்பப் பெற அனுமதிக்கப்படுகிறார்கள்"
 
-#: src/mod_muc_room.erl:1385
+#: src/mod_muc_room.erl:1386
 msgid "Only moderators can approve voice requests"
 msgstr "மதிப்பீட்டாளர்கள் மட்டுமே குரல் கோரிக்கைகளை அங்கீகரிக்க முடியும்"
 
-#: src/mod_muc_room.erl:702 src/mod_muc_room.erl:1176 src/mod_muc_room.erl:6048
+#: src/mod_muc_room.erl:703 src/mod_muc_room.erl:1177 src/mod_muc_room.erl:6062
 msgid "Only occupants are allowed to send messages to the conference"
 msgstr "குடியிருப்பாளர்கள் மட்டுமே மாநாட்டிற்கு செய்திகளை அனுப்ப அனுமதிக்கப்படுகிறார்கள்"
 
-#: src/mod_muc_room.erl:752
+#: src/mod_muc_room.erl:753
 msgid "Only occupants are allowed to send queries to the conference"
 msgstr "மாநாட்டிற்கு வினவல்களை அனுப்ப குடியிருப்பாளர்கள் மட்டுமே அனுமதிக்கப்படுகிறார்கள்"
 
@@ -1661,15 +1660,15 @@ msgid "Only those on a whitelist may subscribe and retrieve items"
 msgstr ""
 "அனுமதிப்பட்டியலில் இருப்பவர்கள் மட்டுமே உருப்படிகளை குழுசேரலாம் மற்றும் மீட்டெடுக்கலாம்"
 
-#: src/mod_vcard_mnesia.erl:109 src/mod_vcard_mnesia.erl:123
 #: src/mod_vcard_sql.erl:237 src/mod_vcard_sql.erl:251
 #: src/mod_vcard_ldap.erl:342 src/mod_vcard_ldap.erl:355
+#: src/mod_vcard_mnesia.erl:109 src/mod_vcard_mnesia.erl:123
 msgid "Organization Name"
 msgstr "அமைப்பு பெயர்"
 
-#: src/mod_vcard_mnesia.erl:110 src/mod_vcard_mnesia.erl:124
 #: src/mod_vcard_sql.erl:238 src/mod_vcard_sql.erl:252
 #: src/mod_vcard_ldap.erl:343 src/mod_vcard_ldap.erl:356
+#: src/mod_vcard_mnesia.erl:110 src/mod_vcard_mnesia.erl:124
 msgid "Organization Unit"
 msgstr "அமைப்பு பிரிவு"
 
@@ -1681,11 +1680,11 @@ msgstr "பிற தொகுதிகள் கிடைக்கின்ற�
 msgid "Outgoing s2s Connections"
 msgstr "வெளிச்செல்லும் எச் 2 எச் இணைப்புகள்"
 
-#: src/mod_pubsub.erl:1384 src/mod_pubsub.erl:1479 src/mod_pubsub.erl:1653
-#: src/mod_pubsub.erl:2262 src/mod_pubsub.erl:2340 src/mod_pubsub.erl:2550
-#: src/mod_pubsub.erl:2644 src/mod_pubsub.erl:3363 src/mod_pubsub.erl:3530
-#: src/mod_muc_room.erl:4117 src/mod_muc_room.erl:4162
-#: src/mod_muc_room.erl:5218 src/mod_mix.erl:685
+#: src/mod_mix.erl:685 src/mod_muc_room.erl:4131 src/mod_muc_room.erl:4176
+#: src/mod_muc_room.erl:5232 src/mod_pubsub.erl:1458 src/mod_pubsub.erl:1553
+#: src/mod_pubsub.erl:1727 src/mod_pubsub.erl:2336 src/mod_pubsub.erl:2414
+#: src/mod_pubsub.erl:2624 src/mod_pubsub.erl:2718 src/mod_pubsub.erl:3437
+#: src/mod_pubsub.erl:3604
 msgid "Owner privileges required"
 msgstr "உரிமையாளர் சலுகைகள் தேவை"
 
@@ -1704,7 +1703,7 @@ msgstr "பங்கேற்பாளர் ஐடி"
 
 #: src/mod_configure.erl:1075 src/mod_configure.erl:1130
 #: src/mod_configure.erl:1762 src/mod_muc_log.erl:855
-#: src/ejabberd_oauth.erl:556 src/mod_register.erl:278
+#: src/ejabberd_oauth.erl:556 src/mod_register.erl:297
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2227
 #: priv/mod_invites/index.html:66 priv/mod_invites/register.html:46
 #: priv/mod_invites/register_success.html:70
@@ -1718,7 +1717,7 @@ msgstr "கடவுச்சொல்"
 msgid "Password Verification"
 msgstr "கடவுச்சொல் சரிபார்ப்பு"
 
-#: src/mod_register_web.erl:289 src/mod_register_web.erl:410
+#: src/mod_register_web.erl:289 src/mod_register_web.erl:429
 msgid "Password Verification:"
 msgstr "கடவுச்சொல் சரிபார்ப்பு:"
 
@@ -1726,7 +1725,7 @@ msgstr "கடவுச்சொல் சரிபார்ப்பு:"
 msgid "Password invalid"
 msgstr "கடவுச்சொல் தவறானது"
 
-#: src/mod_register_web.erl:266 src/mod_register_web.erl:514
+#: src/mod_register_web.erl:266 src/mod_register_web.erl:533
 msgid "Password:"
 msgstr "கடவுச்சொல்:"
 
@@ -1774,7 +1773,7 @@ msgstr ""
 "நினைவில் கொள்க. நீங்கள் ODBC தொகுதியைப் பயன்படுத்துகிறீர்கள் என்றால், உங்கள் கவிமொ "
 "தரவுத்தளத்தையும் தனித்தனியாக காப்புப் பிரதி எடுக்க வேண்டும்."
 
-#: src/mod_muc_room.erl:1346
+#: src/mod_muc_room.erl:1347
 msgid "Please, wait for a while before sending new voice request"
 msgstr "தயவுசெய்து, புதிய குரல் கோரிக்கையை அனுப்புவதற்கு முன் சிறிது நேரம் காத்திருங்கள்"
 
@@ -1810,7 +1809,7 @@ msgstr "முந்தைய அமர்வு காணப்படவில�
 msgid "Previous session timed out"
 msgstr "முந்தைய அமர்வு நேரம் முடிந்தது"
 
-#: src/mod_pubsub.erl:1416
+#: src/mod_pubsub.erl:1490
 msgid "PubSub subscriber request"
 msgstr "பப்சப் சந்தாதாரர் கோரிக்கை"
 
@@ -1822,7 +1821,7 @@ msgstr "பொது"
 msgid "Publish model"
 msgstr "மாதிரி வெளியிடு"
 
-#: src/mod_pubsub.erl:4633
+#: src/mod_pubsub.erl:4708
 msgid "Publish-Subscribe"
 msgstr "வெளியீட்டு-சந்தா"
 
@@ -1836,13 +1835,13 @@ msgstr ""
 msgid "Push record not found"
 msgstr "புச் பதிவு கிடைக்கவில்லை"
 
-#: src/mod_muc_room.erl:757
+#: src/mod_muc_room.erl:758
 msgid "Queries to the conference members are not allowed in this room"
 msgstr "இந்த அறையில் மாநாட்டு உறுப்பினர்களுக்கு வினவல்கள் அனுமதிக்கப்படவில்லை"
 
-#: src/mod_disco.erl:269 src/mod_disco.erl:326 src/mod_offline.erl:323
-#: src/mod_privacy.erl:125 src/mod_private.erl:210 src/mod_sic.erl:70
-#: src/mod_blocking.erl:86 src/mod_mix_pam.erl:369 src/mod_roster.erl:137
+#: src/mod_disco.erl:269 src/mod_disco.erl:326 src/mod_privacy.erl:125
+#: src/mod_sic.erl:70 src/mod_offline.erl:323 src/mod_mix_pam.erl:369
+#: src/mod_roster.erl:137 src/mod_blocking.erl:86 src/mod_private.erl:210
 msgid "Query to another users is forbidden"
 msgstr "மற்றொரு பயனர்களுக்கு வினவல் தடைசெய்யப்பட்டுள்ளது"
 
@@ -1879,7 +1878,7 @@ msgstr "புதிய பொருட்களின் அறிவிப்�
 msgid "Receive notification of new nodes only"
 msgstr "புதிய முனைகளின் அறிவிப்பைப் பெறுங்கள்"
 
-#: src/mod_muc_room.erl:666 src/mod_muc_room.erl:723
+#: src/mod_muc_room.erl:667 src/mod_muc_room.erl:724
 msgid "Recipient is not in the conference room"
 msgstr "பெறுநர் மாநாட்டு அறையில் இல்லை"
 
@@ -1900,8 +1899,8 @@ msgstr "தொலை நகல்"
 msgid "Remove User"
 msgstr "பயனரை அகற்று"
 
-#: src/mod_muc_room.erl:5006 src/mod_muc_room.erl:5147
-#: src/mod_muc_room.erl:5595
+#: src/mod_muc_room.erl:5020 src/mod_muc_room.erl:5161
+#: src/mod_muc_room.erl:5609
 msgid "Remove a hat from a user"
 msgstr "ஒரு பயனரிடமிருந்து ஒரு தொப்பியை அகற்றவும்"
 
@@ -1909,12 +1908,12 @@ msgstr "ஒரு பயனரிடமிருந்து ஒரு தொப
 msgid "Replaced by new connection"
 msgstr "புதிய இணைப்பு மூலம் மாற்றப்பட்டது"
 
-#: src/mod_mix_pam.erl:350 src/mod_muc_room.erl:284 src/mod_muc_room.erl:293
-#: src/mod_muc_room.erl:1038
+#: src/mod_mix_pam.erl:350 src/mod_muc_room.erl:285 src/mod_muc_room.erl:294
+#: src/mod_muc_room.erl:1039
 msgid "Request has timed out"
 msgstr "கோரிக்கை நேரம் முடிந்துவிட்டது"
 
-#: src/mod_muc_room.erl:907 src/mod_muc_room.erl:922
+#: src/mod_muc_room.erl:908 src/mod_muc_room.erl:923
 msgid "Request is ignored"
 msgstr "கோரிக்கை புறக்கணிக்கப்படுகிறது"
 
@@ -1990,7 +1989,7 @@ msgstr "பணி கொள்கையால் அறை உருவாக்
 msgid "Room description"
 msgstr "அறை விளக்கம்"
 
-#: src/mod_muc_room.erl:1073
+#: src/mod_muc_room.erl:1074
 msgid "Room terminates"
 msgstr "அறை முடிவடைகிறது"
 
@@ -2044,8 +2043,8 @@ msgstr "பயனர்களைத் தேடுங்கள் "
 msgid "Send announcement to all online users"
 msgstr "அனைத்து நிகழ்நிலை பயனர்களுக்கும் அறிவிப்பை அனுப்பவும்"
 
-#: src/mod_configure.erl:1017 src/mod_configure.erl:1057
-#: src/mod_announce.erl:660
+#: src/mod_announce.erl:660 src/mod_configure.erl:1017
+#: src/mod_configure.erl:1057
 msgid "Send announcement to all online users on all hosts"
 msgstr "அனைத்து ஓச்ட்களிலும் அனைத்து நிகழ்நிலை பயனர்களுக்கும் அறிவிப்பை அனுப்பவும்"
 
@@ -2061,8 +2060,8 @@ msgstr "அனைத்து ஓச்ட்களிலும் உள்ள 
 msgid "September"
 msgstr "ஆ-புரட்டாசி"
 
-#: src/mod_register_web.erl:263 src/mod_register_web.erl:399
-#: src/mod_register_web.erl:511
+#: src/mod_register_web.erl:263 src/mod_register_web.erl:418
+#: src/mod_register_web.erl:530
 msgid "Server:"
 msgstr "சேவையகம்:"
 
@@ -2135,7 +2134,7 @@ msgstr "வெளியீட்டாளர் மாதிரியைக் �
 msgid "Stanza ID"
 msgstr "முடிப்பு"
 
-#: src/mod_muc_room.erl:5918
+#: src/mod_muc_room.erl:5932
 msgid "Stanza id is not valid"
 msgstr "முடிப்பு ஐடி செல்லுபடியாகாது"
 
@@ -2164,12 +2163,12 @@ msgstr "ச்ட்ரீம் மேலாண்மை ஏற்கனவே 
 msgid "Stream management is not enabled"
 msgstr "ச்ட்ரீம் மேலாண்மை இயக்கப்படவில்லை"
 
-#: src/mod_configure.erl:1021 src/mod_configure.erl:1061
-#: src/mod_announce.erl:569
+#: src/mod_announce.erl:569 src/mod_configure.erl:1021
+#: src/mod_configure.erl:1061
 msgid "Subject"
 msgstr "பொருள்"
 
-#: src/ejabberd_web_admin.erl:1034 src/ext_mod.erl:1139
+#: src/ext_mod.erl:1139 src/ejabberd_web_admin.erl:1034
 msgid "Submitted"
 msgstr "சமர்ப்பிக்கப்பட்டது"
 
@@ -2193,7 +2192,7 @@ msgstr ""
 "சந்தா கோரிக்கைகள் அங்கீகரிக்கப்பட வேண்டும் மற்றும் சந்தாதாரர்கள் மட்டுமே உருப்படிகளை "
 "மீட்டெடுக்க முடியும்"
 
-#: src/mod_muc_room.erl:5229
+#: src/mod_muc_room.erl:5243
 msgid "Subscriptions are not allowed"
 msgstr "சந்தாக்கள் அனுமதிக்கப்படவில்லை"
 
@@ -2217,13 +2216,13 @@ msgstr "வீடியோவுடன் தொடர்புடைய உர�
 msgid "Text associated with speech"
 msgstr "பேச்சுடன் தொடர்புடைய உரை"
 
-#: src/mod_muc_room.erl:1499 src/mod_muc_room.erl:2565
-#: src/mod_muc_room.erl:5255
+#: src/mod_muc_room.erl:1500 src/mod_muc_room.erl:2579
+#: src/mod_muc_room.erl:5269
 msgid "That nickname is already in use by another occupant"
 msgstr "அந்த புனைப்பெயர் ஏற்கனவே மற்றொரு குடியிருப்பாளரால் பயன்பாட்டில் உள்ளது"
 
-#: src/mod_muc.erl:1201 src/mod_muc_room.erl:1511 src/mod_muc_room.erl:2579
-#: src/mod_muc_room.erl:5269
+#: src/mod_muc.erl:1201 src/mod_muc_room.erl:1512 src/mod_muc_room.erl:2593
+#: src/mod_muc_room.erl:5283
 msgid "That nickname is registered by another person"
 msgstr "அந்த புனைப்பெயர் மற்றொரு நபரால் பதிவு செய்யப்பட்டுள்ளது"
 
@@ -2232,8 +2231,8 @@ msgid "The CAPTCHA is valid."
 msgstr "கேப்ட்சா செல்லுபடியாகும்."
 
 #: src/mod_block_strangers.erl:157 src/ejabberd_captcha.erl:307
-#: src/mod_invites_register.erl:311 src/mod_muc_room.erl:1017
-#: src/mod_muc_room.erl:5191 src/mod_register.erl:239
+#: src/mod_invites_register.erl:309 src/mod_muc_room.erl:1018
+#: src/mod_muc_room.erl:5205 src/mod_register.erl:258
 msgid "The CAPTCHA verification has failed"
 msgstr "கேப்ட்சா சரிபார்ப்பு தோல்வியுற்றது"
 
@@ -2283,11 +2282,11 @@ msgstr ""
 "எக்ச்எச்எல் உருமாற்றத்தின் முகவரி, கிளையன்ட் பொதுவான தரவு படிவங்கள் வழங்குதல் எஞ்சின் "
 "பயன்படுத்தி காண்பிக்க முடியும்"
 
-#: src/mod_register_web.erl:598
+#: src/mod_register_web.erl:617
 msgid "The account already exists"
 msgstr "கணக்கு ஏற்கனவே உள்ளது"
 
-#: src/mod_register_web.erl:606
+#: src/mod_register_web.erl:625
 msgid "The account was not unregistered"
 msgstr "கணக்கு பதிவு செய்யப்படவில்லை"
 
@@ -2295,7 +2294,7 @@ msgstr "கணக்கு பதிவு செய்யப்படவில�
 msgid "The body text of the last received message"
 msgstr "கடைசியாக பெறப்பட்ட செய்தியின் உடல் உரை"
 
-#: src/mod_register_web.erl:596
+#: src/mod_register_web.erl:615
 msgid "The captcha you entered is wrong"
 msgstr "நீங்கள் உள்ளிட்ட கேப்ட்சா தவறு"
 
@@ -2319,7 +2318,7 @@ msgstr "முனை உருவாக்கப்பட்ட தேதிந�
 msgid "The default language of the node"
 msgstr "முனையின் இயல்புநிலை மொழி"
 
-#: src/mod_muc_room.erl:567 src/mod_muc_room.erl:572
+#: src/mod_muc_room.erl:568 src/mod_muc_room.erl:573
 msgid "The feature requested is not supported by the conference"
 msgstr "கோரப்பட்ட நற்பொருத்தம் மாநாட்டால் ஆதரிக்கப்படவில்லை"
 
@@ -2391,11 +2390,11 @@ msgstr "முனைக்கு சந்தாதாரர்களின் �
 msgid "The number of unread or undelivered messages"
 msgstr "படிக்காத அல்லது வழங்கப்படாத செய்திகளின் எண்ணிக்கை"
 
-#: src/mod_register.erl:454
+#: src/mod_register.erl:473
 msgid "The password contains unacceptable characters"
 msgstr "கடவுச்சொல்லில் ஏற்றுக்கொள்ள முடியாத எழுத்துக்கள் உள்ளன"
 
-#: src/mod_register.erl:452
+#: src/mod_register.erl:471
 msgid "The password is too weak"
 msgstr "கடவுச்சொல் மிகவும் பலவீனமாக உள்ளது"
 
@@ -2403,11 +2402,11 @@ msgstr "கடவுச்சொல் மிகவும் பலவீனம�
 msgid "The password of your XMPP account was successfully changed."
 msgstr "உங்கள் எக்ச்எம்பிபி கணக்கின் கடவுச்சொல் வெற்றிகரமாக மாற்றப்பட்டது."
 
-#: src/mod_register_web.erl:608
+#: src/mod_register_web.erl:627
 msgid "The password was not changed"
 msgstr "கடவுச்சொல் மாற்றப்படவில்லை"
 
-#: src/mod_register_web.erl:610
+#: src/mod_register_web.erl:629
 msgid "The passwords are different"
 msgstr "கடவுச்சொற்கள் வேறுபட்டவை"
 
@@ -2415,7 +2414,7 @@ msgstr "கடவுச்சொற்கள் வேறுபட்டவை"
 msgid "The presence states for which an entity wants to receive notifications"
 msgstr "ஒரு நிறுவனம் அறிவிப்புகளைப் பெற விரும்பும் இருப்பு நிலைகள்"
 
-#: src/mod_vcard.erl:241 src/mod_register.erl:204
+#: src/mod_vcard.erl:241 src/mod_register.erl:223
 msgid "The query is only allowed from local users"
 msgstr "வினவல் உள்ளக பயனர்களிடமிருந்து மட்டுமே அனுமதிக்கப்படுகிறது"
 
@@ -2423,8 +2422,8 @@ msgstr "வினவல் உள்ளக பயனர்களிடமிர�
 msgid "The query must not contain <item/> elements"
 msgstr "வினவலில் <item/>கூறுகள் இருக்கக் கூடாது"
 
-#: src/mod_muc_room.erl:5567 src/mod_muc_room.erl:5585
-#: src/mod_muc_room.erl:5603
+#: src/mod_muc_room.erl:5581 src/mod_muc_room.erl:5599
+#: src/mod_muc_room.erl:5617
 msgid "The role"
 msgstr "பாத்திரம்"
 
@@ -2457,7 +2456,7 @@ msgstr ""
 msgid "The subscription identifier associated with the subscription request"
 msgstr "சந்தா கோரிக்கையுடன் தொடர்புடைய சந்தா அடையாளங்காட்டி"
 
-#: src/mod_invites_register.erl:213
+#: src/mod_invites_register.erl:211
 msgid "The token provided is either invalid or expired."
 msgstr "வழங்கப்பட்ட கிள்ளாக்கு தவறானது அல்லது காலாவதியானது."
 
@@ -2487,7 +2486,7 @@ msgstr ""
 "சிட் (சாபர் ஐடி) படிவமாக இருக்கும்: பயனர்பெயர்@சேவையகம். புலங்களை சரியாக நிரப்ப "
 "வழிமுறைகளை கவனமாகப் படியுங்கள்."
 
-#: src/mod_register_web.erl:501
+#: src/mod_register_web.erl:520
 msgid "This page allows to unregister an XMPP account in this XMPP server."
 msgstr ""
 "இந்த எக்ச்எம்பி.பி சேவையகத்தில் எக்ச்எம்பி.பி கணக்கை பதிவு செய்ய இந்த பக்கம் அனுமதிக்கிறது."
@@ -2512,7 +2511,7 @@ msgstr "நேர நேரந்தவறுகை"
 msgid "Timed out waiting for stream resumption"
 msgstr "ச்ட்ரீம் மறுதொடக்கத்திற்காக காத்திருக்கும் நேரம்"
 
-#: src/mod_register.erl:265
+#: src/mod_register.erl:284
 msgid "To register, visit ~s"
 msgstr "பதிவு செய்ய, ~s பார்வையிடவும்"
 
@@ -2532,7 +2531,7 @@ msgstr ""
 "இந்த ஐபி முகவரியிலிருந்து (~p) பல (~s) தோல்வியுற்ற அங்கீகாரங்கள் ~s. முகவரி UTC இல் "
 "தடைசெய்யப்படும்"
 
-#: src/mod_muc_room.erl:3428 src/mod_muc_room.erl:4176
+#: src/mod_muc_room.erl:3442 src/mod_muc_room.erl:4190
 msgid "Too many <item/> elements"
 msgstr "பல <item/> கூறுகள்"
 
@@ -2540,8 +2539,8 @@ msgstr "பல <item/> கூறுகள்"
 msgid "Too many <list/> elements"
 msgstr "பல <list/> கூறுகள்"
 
-#: src/mod_block_strangers.erl:134 src/mod_muc_room.erl:2652
-#: src/mod_register.erl:295
+#: src/mod_block_strangers.erl:134 src/mod_muc_room.erl:2666
+#: src/mod_register.erl:314
 msgid "Too many CAPTCHA requests"
 msgstr "பல கேப்ட்சா கோரிக்கைகள்"
 
@@ -2549,7 +2548,7 @@ msgstr "பல கேப்ட்சா கோரிக்கைகள்"
 msgid "Too many active bytestreams"
 msgstr "பல செயலில் உள்ள பைட்டிரீம்கள்"
 
-#: src/gen_iq_handler.erl:91 src/mod_muc_room.erl:1404
+#: src/gen_iq_handler.erl:91 src/mod_muc_room.erl:1405
 msgid "Too many child elements"
 msgstr "பல குழந்தை கூறுகள்"
 
@@ -2561,11 +2560,11 @@ msgstr "அதிகமான ரிசீவர் புலங்கள் க
 msgid "Too many unacked stanzas"
 msgstr "பல அறியப்படாத சரணங்கள்"
 
-#: src/mod_muc_room.erl:2524
+#: src/mod_muc_room.erl:2538
 msgid "Too many users in this conference"
 msgstr "இந்த மாநாட்டில் அதிகமான பயனர்கள்"
 
-#: src/mod_muc_room.erl:422
+#: src/mod_muc_room.erl:423
 msgid "Traffic rate limit is exceeded"
 msgstr "போக்குவரத்து வீத வரம்பு மீறப்பட்டது"
 
@@ -2577,8 +2576,8 @@ msgstr "செவ்வாய்க்கிழமை"
 msgid "URL for Archived Discussion Logs"
 msgstr "காப்பகப்படுத்தப்பட்ட கலந்துரையாடல் பதிவுகளுக்கான முகவரி"
 
-#: src/mod_block_strangers.erl:138 src/mod_muc_room.erl:2661
-#: src/mod_register.erl:299
+#: src/mod_block_strangers.erl:138 src/mod_muc_room.erl:2675
+#: src/mod_register.erl:318
 msgid "Unable to generate a CAPTCHA"
 msgstr "கேப்ட்சாவை உருவாக்க முடியவில்லை"
 
@@ -2590,12 +2589,12 @@ msgstr "தற்போதுள்ள உள்ளக களத்தில் 
 msgid "Unauthorized"
 msgstr "அங்கீகரிக்கப்படாதது"
 
-#: src/mod_configure.erl:852 src/mod_configure.erl:1737
-#: src/mod_adhoc_api.erl:349 src/mod_announce.erl:538
+#: src/mod_adhoc_api.erl:349 src/mod_announce.erl:538 src/mod_configure.erl:852
+#: src/mod_configure.erl:1737
 msgid "Unexpected action"
 msgstr "எதிர்பாராத நடவடிக்கை"
 
-#: src/mod_register.erl:462
+#: src/mod_register.erl:481
 msgid "Unexpected error condition: ~p"
 msgstr "எதிர்பாராத பிழை நிலை: ~p"
 
@@ -2603,16 +2602,16 @@ msgstr "எதிர்பாராத பிழை நிலை: ~p"
 msgid "Uninstall"
 msgstr "நிறுவல் நீக்க"
 
-#: src/mod_register_web.erl:519
+#: src/mod_register_web.erl:538
 msgid "Unregister"
 msgstr "பதிவு செய்யப்படாதது"
 
-#: src/mod_register_web.erl:208 src/mod_register_web.erl:491
-#: src/mod_register_web.erl:499
+#: src/mod_register_web.erl:208 src/mod_register_web.erl:510
+#: src/mod_register_web.erl:518
 msgid "Unregister an XMPP account"
 msgstr "ஒரு எக்ச்எம்பிபி கணக்கை பதிவு செய்யவும்"
 
-#: src/mod_mam.erl:1020
+#: src/mod_mam.erl:1040
 msgid "Unsupported <index/> element"
 msgstr "ஆதரிக்கப்படாத <index/> உறுப்பு"
 
@@ -2646,8 +2645,8 @@ msgstr "VCARD ஐப் புதுப்பிப்பது VCARD சேம�
 msgid "Upgrade"
 msgstr "மேம்படுத்தல்"
 
-#: src/mod_vcard_mnesia.erl:99 src/mod_vcard_sql.erl:227
-#: src/mod_vcard_ldap.erl:332 src/mod_register.erl:274
+#: src/mod_vcard_sql.erl:227 src/mod_vcard_ldap.erl:332
+#: src/mod_vcard_mnesia.erl:99 src/mod_register.erl:293
 msgid "User"
 msgstr "பயனர்"
 
@@ -2664,7 +2663,7 @@ msgstr "பயனர் சிட்"
 msgid "User Management"
 msgstr "பயனர் மேலாண்மை"
 
-#: src/mod_invites.erl:1353 src/mod_register.erl:458
+#: src/mod_invites.erl:1355 src/mod_register.erl:477
 msgid "User already exists"
 msgstr "பயனர் ஏற்கனவே உள்ளது"
 
@@ -2705,16 +2704,16 @@ msgstr "பயனர்பெயரில் தவறான எழுத்த�
 msgid "Username exists already"
 msgstr "பயனர் பெயர் ஏற்கனவே உள்ளது"
 
-#: src/mod_invites.erl:1343
+#: src/mod_invites.erl:1345
 msgid "Username invalid"
 msgstr "பயனர்பெயர் தவறானது"
 
-#: src/mod_invites.erl:1351 src/mod_invites_http.erl:684
+#: src/mod_invites_http.erl:684 src/mod_invites.erl:1353
 msgid "Username is reserved"
 msgstr "பயனர் பெயர் ஒதுக்கப்பட்டுள்ளது"
 
-#: src/mod_register_web.erl:251 src/mod_register_web.erl:395
-#: src/mod_register_web.erl:507
+#: src/mod_register_web.erl:251 src/mod_register_web.erl:414
+#: src/mod_register_web.erl:526
 msgid "Username:"
 msgstr "பயனர்பெயர்:"
 
@@ -2727,28 +2726,27 @@ msgstr "பயனர்கள்"
 msgid "Users Last Activity"
 msgstr "பயனர்கள் கடைசி செயல்பாடு"
 
-#: src/mod_register.erl:450
+#: src/mod_register.erl:469
 msgid "Users are not allowed to register accounts so quickly"
 msgstr "பயனர்கள் கணக்குகளை விரைவாக பதிவு செய்ய அனுமதிக்கப்படுவதில்லை"
 
-#: src/mod_carboncopy.erl:100 src/ejabberd_captcha.erl:311
-#: src/mod_pubsub.erl:928 src/mod_push.erl:286 src/mod_muc_room.erl:5181
-#: src/mod_muc_room.erl:5360
+#: src/mod_carboncopy.erl:100 src/mod_push.erl:286 src/ejabberd_captcha.erl:311
+#: src/mod_muc_room.erl:5195 src/mod_muc_room.erl:5374 src/mod_pubsub.erl:1002
 msgid "Value 'get' of 'type' attribute is not allowed"
 msgstr "'வகை' பண்புக்கூறின் மதிப்பு 'பெறுதல்' அனுமதிக்கப்படவில்லை"
 
 #: src/mod_disco.erl:101 src/mod_disco.erl:117 src/mod_disco.erl:223
-#: src/mod_disco.erl:275 src/mod_jidprep.erl:114 src/mod_last.erl:91
-#: src/mod_last.erl:109 src/mod_matrix_gw.erl:938 src/mod_matrix_gw.erl:957
-#: src/mod_sic.erl:61 src/mod_sic.erl:73 src/mod_stats.erl:54
-#: src/mod_time.erl:53 src/mod_vcard.erl:215 src/mod_vcard.erl:258
-#: src/mod_version.erl:53 src/mod_muc.erl:702 src/mod_muc.erl:740
-#: src/mod_muc.erl:782 src/mod_muc.erl:802 src/mod_muc.erl:812
-#: src/mod_proxy65_service.erl:148 src/mod_proxy65_service.erl:165
-#: src/mod_proxy65_service.erl:172 src/mod_pubsub.erl:852
-#: src/mod_pubsub.erl:871 src/mod_pubsub.erl:910 src/mod_stun_disco.erl:479
-#: src/mod_muc_room.erl:4965 src/mod_muc_room.erl:5101 src/mod_mix.erl:157
-#: src/mod_mix.erl:205
+#: src/mod_disco.erl:275 src/mod_jidprep.erl:114 src/mod_sic.erl:61
+#: src/mod_sic.erl:73 src/mod_stats.erl:54 src/mod_time.erl:53
+#: src/mod_version.erl:53 src/mod_last.erl:91 src/mod_last.erl:109
+#: src/mod_matrix_gw.erl:938 src/mod_matrix_gw.erl:957 src/mod_mix.erl:157
+#: src/mod_mix.erl:205 src/mod_proxy65_service.erl:148
+#: src/mod_proxy65_service.erl:165 src/mod_proxy65_service.erl:172
+#: src/mod_stun_disco.erl:479 src/mod_vcard.erl:215 src/mod_vcard.erl:258
+#: src/mod_muc.erl:702 src/mod_muc.erl:740 src/mod_muc.erl:782
+#: src/mod_muc.erl:802 src/mod_muc.erl:812 src/mod_muc_room.erl:4979
+#: src/mod_muc_room.erl:5115 src/mod_pubsub.erl:926 src/mod_pubsub.erl:945
+#: src/mod_pubsub.erl:984
 msgid "Value 'set' of 'type' attribute is not allowed"
 msgstr "'வகை' பண்புக்கூறின் 'தொகுப்பு' மதிப்பு அனுமதிக்கப்படவில்லை"
 
@@ -2777,20 +2775,20 @@ msgstr "மெய்நிகர் ஓச்ட்கள்"
 msgid "Visitor"
 msgstr "பார்வையாளர்"
 
-#: src/mod_muc_room.erl:1492
+#: src/mod_muc_room.erl:1493
 msgid "Visitors are not allowed to change their nicknames in this room"
 msgstr "இந்த அறையில் பார்வையாளர்கள் தங்கள் புனைப்பெயர்களை மாற்ற அனுமதிக்கப்படுவதில்லை"
 
-#: src/mod_muc_room.erl:1169
+#: src/mod_muc_room.erl:1170
 msgid "Visitors are not allowed to send messages to all occupants"
 msgstr ""
 "பார்வையாளர்கள் அனைத்து குடியிருப்பாளர்களுக்கும் செய்திகளை அனுப்ப அனுமதிக்கப்படுவதில்லை"
 
-#: src/mod_muc_room.erl:5927
+#: src/mod_muc_room.erl:5941
 msgid "Voice request"
 msgstr "குரல் கோரிக்கை"
 
-#: src/mod_muc_room.erl:1353
+#: src/mod_muc_room.erl:1354
 msgid "Voice requests are disabled in this conference"
 msgstr "இந்த மாநாட்டில் குரல் கோரிக்கைகள் முடக்கப்பட்டுள்ளன"
 
@@ -2874,7 +2872,7 @@ msgstr "தனிப்பட்ட செய்திகளை யார் அ
 msgid "Who may associate leaf nodes with a collection"
 msgstr "இலை முனைகளை யார் சேகரிப்புடன் தொடர்புபடுத்தலாம்"
 
-#: src/mod_register_web.erl:612
+#: src/mod_register_web.erl:631
 msgid "Wrong parameters in the web formulary"
 msgstr "வலை சூத்திரத்தில் தவறான அளவுருக்கள்"
 
@@ -2911,7 +2909,7 @@ msgstr "XMPP XA இன் மதிப்பைக் காட்டுகி�
 msgid "XMPP URI of Associated Publish-Subscribe Node"
 msgstr "அசோசியேட்டட் பப்ளிச்-சப்ச்கிரிப்ட் முனையின் எக்ச்எம்பிபி யுஆர்ஐ"
 
-#: src/mod_muc_room.erl:1069
+#: src/mod_muc_room.erl:1070
 msgid "You are being removed from the room because of a system shutdown"
 msgstr "கணினி பணிநிறுத்தம் காரணமாக நீங்கள் அறையிலிருந்து அகற்றப்படுகிறீர்கள்"
 
@@ -2920,7 +2918,7 @@ msgstr "கணினி பணிநிறுத்தம் காரணமா�
 msgid "You are not allowed to do this operation"
 msgstr "தனிப்பட்ட செய்திகளை அனுப்ப உங்களுக்கு இசைவு இல்லை"
 
-#: src/mod_muc_room.erl:696 src/mod_muc_room.erl:707
+#: src/mod_muc_room.erl:697 src/mod_muc_room.erl:708
 msgid "You are not allowed to send private messages"
 msgstr "தனிப்பட்ட செய்திகளை அனுப்ப உங்களுக்கு இசைவு இல்லை"
 
@@ -2933,11 +2931,11 @@ msgid "You can later change your password using an XMPP client."
 msgstr "எக்ச்எம்பிபி கிளையண்டைப் பயன்படுத்தி உங்கள் கடவுச்சொல்லை பின்னர் மாற்றலாம்."
 
 #: src/mod_antispam_rtbl_muc.erl:78 src/mod_muc_rtbl.erl:194
-#: src/mod_muc_room.erl:2552
+#: src/mod_muc_room.erl:2566
 msgid "You have been banned from this room"
 msgstr "இந்த அறையிலிருந்து நீங்கள் தடை செய்யப்பட்டுள்ளீர்கள்"
 
-#: src/mod_muc_room.erl:2533
+#: src/mod_muc_room.erl:2547
 msgid "You have joined too many conferences"
 msgstr "நீங்கள் பல மாநாடுகளில் சேர்ந்துள்ளீர்கள்"
 
@@ -2945,7 +2943,7 @@ msgstr "நீங்கள் பல மாநாடுகளில் சேர
 msgid "You must fill in field \"Nickname\" in the form"
 msgstr "நீங்கள் வடிவத்தில் புலம் \"புனைப்பெயரை\" நிரப்ப வேண்டும்"
 
-#: src/mod_register.erl:271
+#: src/mod_register.erl:290
 msgid "You need a client that supports x:data and CAPTCHA to register"
 msgstr "எக்ச்: தரவு மற்றும் கேப்ட்சா பதிவு செய்ய உங்களுக்கு ஒரு வாங்கி தேவை"
 
@@ -2957,7 +2955,7 @@ msgstr "புனைப்பெயரை பதிவு செய்ய எக
 msgid "You need an x:data capable client to search"
 msgstr "தேட உங்களுக்கு ஒரு ஃச் தேவை: தேட தரவு திறன் கொண்ட வாங்கி"
 
-#: src/mod_pubsub.erl:1592
+#: src/mod_pubsub.erl:1666
 msgid "You're not allowed to create nodes"
 msgstr "முனைகளை உருவாக்க உங்களுக்கு இசைவு இல்லை"
 
@@ -3012,7 +3010,7 @@ msgstr "EJABBERD MUC தொகுதி"
 msgid "ejabberd Multicast service"
 msgstr "எசாபர்ட் மல்டிகாச்ட் பணி"
 
-#: src/mod_pubsub.erl:1136
+#: src/mod_pubsub.erl:1210
 msgid "ejabberd Publish-Subscribe module"
 msgstr "EJABBERD வெளியீட்டு-சந்தா தொகுதி"
 
@@ -3060,11 +3058,11 @@ msgstr "அறையில் இணைகிறது"
 msgid "leaves the room"
 msgstr "அறையை விட்டு வெளியேறுகிறது"
 
-#: src/mod_muc_room.erl:5415
+#: src/mod_muc_room.erl:5429
 msgid "private, "
 msgstr "தனிப்பட்ட, "
 
-#: src/mod_muc_room.erl:6003
+#: src/mod_muc_room.erl:6017
 msgid "the password is"
 msgstr "கடவுச்சொல்"
 
@@ -3072,11 +3070,11 @@ msgstr "கடவுச்சொல்"
 msgid "vCard User Search"
 msgstr "VCARD பயனர் தேடல்"
 
-#: src/mod_muc_room.erl:5996
+#: src/mod_muc_room.erl:6010
 msgid "~s invites you to the room ~s"
 msgstr "~s எச் உங்களை அறைக்கு அழைக்கிறது ~s கள்"
 
-#: src/mod_mam.erl:1925
+#: src/mod_mam.erl:1945
 msgid "~ts's MAM Archive"
 msgstr "~ts இன் மாம் காப்பகம்"
 

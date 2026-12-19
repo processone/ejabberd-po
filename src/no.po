@@ -49,7 +49,7 @@ msgstr "Et vennlig navn for noden"
 msgid "A friendly name for the node"
 msgstr "Et vennlig navn for noden"
 
-#: src/mod_muc_room.erl:2621
+#: src/mod_muc_room.erl:2635
 msgid "A password is required to enter this room"
 msgstr "Et passord kreves for tilgang til samtalerommet"
 
@@ -65,15 +65,15 @@ msgstr "Godta"
 #: src/ejabberd_s2s.erl:345 src/mod_legacy_auth.erl:146
 #: src/mod_s2s_dialback.erl:331 src/ejabberd_c2s.erl:554
 #: src/ejabberd_c2s.erl:843 src/ejabberd_service.erl:242
-#: src/mod_configure.erl:188 src/mod_configure.erl:329
-#: src/mod_configure.erl:456 src/mod_configure.erl:791
-#: src/mod_configure.erl:1719 src/mod_http_upload.erl:858 src/mod_muc.erl:242
-#: src/mod_muc.erl:733 src/mod_multicast.erl:304
+#: src/mod_announce.erl:282 src/mod_announce.erl:297 src/mod_announce.erl:350
+#: src/mod_announce.erl:467 src/mod_announce.erl:890 src/mod_configure.erl:188
+#: src/mod_configure.erl:329 src/mod_configure.erl:456
+#: src/mod_configure.erl:791 src/mod_configure.erl:1719
+#: src/mod_http_upload.erl:858 src/mod_multicast.erl:304
 #: src/mod_proxy65_service.erl:197 src/mod_proxy65_service.erl:246
-#: src/mod_stun_disco.erl:506 src/mod_announce.erl:282 src/mod_announce.erl:297
-#: src/mod_announce.erl:350 src/mod_announce.erl:467 src/mod_announce.erl:890
-#: src/mod_invites.erl:892 src/mod_roster.erl:168 src/mod_register.erl:162
-#: src/mod_register.erl:337 src/mod_register.erl:448
+#: src/mod_roster.erl:168 src/mod_stun_disco.erl:506 src/mod_muc.erl:242
+#: src/mod_muc.erl:733 src/mod_invites.erl:888 src/mod_register.erl:181
+#: src/mod_register.erl:356 src/mod_register.erl:467
 msgid "Access denied by service policy"
 msgstr "Tilgang nektes på grunn av en tjenesteregel"
 
@@ -82,12 +82,12 @@ msgstr "Tilgang nektes på grunn av en tjenesteregel"
 msgid "Access model"
 msgstr "Tilgangsregler"
 
-#: src/mod_register_web.erl:604
+#: src/mod_register_web.erl:623
 #, fuzzy
 msgid "Account doesn't exist"
 msgstr "Konferanserommet finnes ikke"
 
-#: src/mod_register.erl:322
+#: src/mod_register.erl:341
 msgid "Account must be authenticated with current password"
 msgstr ""
 
@@ -116,7 +116,7 @@ msgstr "Administrasjon"
 msgid "Administration of "
 msgstr "Administrasjon av "
 
-#: src/mod_muc_room.erl:3451
+#: src/mod_muc_room.erl:3465
 msgid "Administrator privileges required"
 msgstr "Administratorprivilegier kreves"
 
@@ -267,8 +267,8 @@ msgstr "april"
 msgid "Arguments"
 msgstr "Kunngjøringer"
 
-#: src/mod_muc_room.erl:5005 src/mod_muc_room.erl:5143
-#: src/mod_muc_room.erl:5577
+#: src/mod_muc_room.erl:5019 src/mod_muc_room.erl:5157
+#: src/mod_muc_room.erl:5591
 msgid "Assign a hat to a user"
 msgstr ""
 
@@ -281,12 +281,12 @@ msgstr ""
 msgid "Attribute 'id' is mandatory for MIX messages"
 msgstr "Attributten «id» kreves for MIX-meldinger"
 
-#: src/mod_pubsub.erl:1202
+#: src/mod_pubsub.erl:1276
 #, fuzzy
 msgid "Attribute 'jid' is not allowed here"
 msgstr "Attributten «jid» tillates ikke her"
 
-#: src/mod_pubsub.erl:1205
+#: src/mod_pubsub.erl:1279
 #, fuzzy
 msgid "Attribute 'node' is not allowed here"
 msgstr "Attributten «node» tillates ikke her"
@@ -299,7 +299,7 @@ msgstr ""
 msgid "August"
 msgstr "august"
 
-#: src/mod_pubsub.erl:1947
+#: src/mod_pubsub.erl:2021
 #, fuzzy
 msgid "Automatic node creation is not enabled"
 msgstr "Automatisk nodeopprettelse er ikke påskrudd"
@@ -328,9 +328,9 @@ msgstr "Sikkerhetskopier til fil på "
 msgid "Bad format"
 msgstr "Feilaktig format"
 
-#: src/mod_vcard_mnesia.erl:105 src/mod_vcard_mnesia.erl:119
 #: src/mod_vcard_sql.erl:233 src/mod_vcard_sql.erl:247
 #: src/mod_vcard_ldap.erl:338 src/mod_vcard_ldap.erl:351
+#: src/mod_vcard_mnesia.erl:105 src/mod_vcard_mnesia.erl:119
 msgid "Birthday"
 msgstr "Geburtsdag"
 
@@ -358,8 +358,8 @@ msgstr "Kan ikke fjerne forvalgt liste"
 msgid "Challenge ID"
 msgstr "Utfordrings-ID"
 
-#: src/mod_register_web.erl:205 src/mod_register_web.erl:382
-#: src/mod_register_web.erl:390 src/mod_register_web.erl:415
+#: src/mod_register_web.erl:205 src/mod_register_web.erl:401
+#: src/mod_register_web.erl:409 src/mod_register_web.erl:434
 msgid "Change Password"
 msgstr "Endre passord"
 
@@ -368,12 +368,12 @@ msgstr "Endre passord"
 msgid "Change User Password"
 msgstr "Endre brukerpassord"
 
-#: src/mod_register.erl:363
+#: src/mod_register.erl:382
 #, fuzzy
 msgid "Changing password is not allowed"
 msgstr "Ikke godtatte tegn:"
 
-#: src/mod_muc_room.erl:3803
+#: src/mod_muc_room.erl:3817
 #, fuzzy
 msgid "Changing role/affiliation is not allowed"
 msgstr "Ikke godtatte tegn:"
@@ -424,7 +424,7 @@ msgstr "Samtalerom stoppet"
 msgid "Chatrooms"
 msgstr "Samtalerom"
 
-#: src/mod_register.erl:260
+#: src/mod_register.erl:279
 msgid "Choose a username and password to register with this server"
 msgstr "Velg et brukernavn og passord for å registrere deg på denne tjeneren"
 
@@ -432,14 +432,14 @@ msgstr "Velg et brukernavn og passord for å registrere deg på denne tjeneren"
 msgid "Choose storage type of tables"
 msgstr "Velg lagringstype for tabeller"
 
-#: src/mod_pubsub.erl:1419
+#: src/mod_pubsub.erl:1493
 #, fuzzy
 msgid "Choose whether to approve this entity's subscription."
 msgstr "Velg om du vil godkjenne denne eksistensens abonement"
 
-#: src/mod_vcard_mnesia.erl:107 src/mod_vcard_mnesia.erl:121
 #: src/mod_vcard_sql.erl:235 src/mod_vcard_sql.erl:249
 #: src/mod_vcard_ldap.erl:340 src/mod_vcard_ldap.erl:353
+#: src/mod_vcard_mnesia.erl:107 src/mod_vcard_mnesia.erl:121
 msgid "City"
 msgstr "By"
 
@@ -452,12 +452,12 @@ msgid "Clustering"
 msgstr ""
 
 #: src/mod_adhoc.erl:78 src/mod_adhoc.erl:105 src/mod_adhoc.erl:121
-#: src/mod_adhoc.erl:137 src/mod_muc_room.erl:4986
+#: src/mod_adhoc.erl:137 src/mod_muc_room.erl:5000
 msgid "Commands"
 msgstr "Kommandoer"
 
-#: src/mod_muc.erl:651 src/mod_muc.erl:675 src/mod_muc_room.erl:286
-#: src/mod_muc_room.erl:297
+#: src/mod_muc.erl:651 src/mod_muc.erl:675 src/mod_muc_room.erl:287
+#: src/mod_muc_room.erl:298
 msgid "Conference room does not exist"
 msgstr "Konferanserommet finnes ikke"
 
@@ -466,7 +466,7 @@ msgstr "Konferanserommet finnes ikke"
 msgid "Configuration"
 msgstr "Oppsett"
 
-#: src/mod_muc_room.erl:4274
+#: src/mod_muc_room.erl:4288
 msgid "Configuration of room ~s"
 msgstr "Oppsett for rom ~s"
 
@@ -479,19 +479,19 @@ msgstr "Kontaktadresser (normalt romeiere eller eiere)"
 msgid "Contacts"
 msgstr ""
 
-#: src/mod_vcard_mnesia.erl:106 src/mod_vcard_mnesia.erl:120
 #: src/mod_vcard_sql.erl:234 src/mod_vcard_sql.erl:248
 #: src/mod_vcard_ldap.erl:339 src/mod_vcard_ldap.erl:352
+#: src/mod_vcard_mnesia.erl:106 src/mod_vcard_mnesia.erl:120
 msgid "Country"
 msgstr "Land"
 
-#: src/mod_invites.erl:660 src/mod_invites.erl:867
+#: src/mod_invites.erl:660 src/mod_invites.erl:863
 #: priv/mod_invites/client.html:2 priv/mod_invites/invite.html:2
 msgid "Create Account"
 msgstr ""
 
-#: src/mod_muc_room.erl:5002 src/mod_muc_room.erl:5131
-#: src/mod_muc_room.erl:5542
+#: src/mod_muc_room.erl:5016 src/mod_muc_room.erl:5145
+#: src/mod_muc_room.erl:5556
 msgid "Create a Hat"
 msgstr ""
 
@@ -507,20 +507,19 @@ msgstr "Database"
 msgid "Database Tables Configuration at "
 msgstr "Database-tabelloppsett på "
 
+#: src/mod_privacy.erl:165 src/mod_privacy.erl:183 src/mod_privacy.erl:277
+#: src/mod_privacy.erl:293 src/mod_privacy.erl:326 src/mod_privacy.erl:343
 #: src/mod_carboncopy.erl:93 src/mod_last.erl:185 src/mod_offline.erl:344
-#: src/mod_offline.erl:735 src/mod_privacy.erl:165 src/mod_privacy.erl:183
-#: src/mod_privacy.erl:277 src/mod_privacy.erl:293 src/mod_privacy.erl:326
-#: src/mod_privacy.erl:343 src/mod_private.erl:195 src/mod_private.erl:202
-#: src/mod_vcard.erl:248 src/node_flat_sql.erl:809
-#: src/nodetree_tree_sql.erl:100 src/nodetree_tree_sql.erl:130
-#: src/nodetree_tree_sql.erl:144 src/nodetree_tree_sql.erl:321
-#: src/gen_iq_handler.erl:119 src/mod_mix_pam.erl:379 src/mod_muc.erl:824
-#: src/mod_muc.erl:1204 src/mod_proxy65_service.erl:242 src/mod_pubsub.erl:3844
-#: src/mod_pubsub.erl:3888 src/mod_pubsub.erl:3910 src/mod_pubsub.erl:3996
-#: src/mod_pubsub.erl:4215 src/mod_push.erl:301 src/mod_push.erl:319
-#: src/mod_mam.erl:977 src/mod_mam.erl:995 src/mod_mam.erl:1008
-#: src/mod_mam.erl:1406 src/mod_roster.erl:453 src/mod_mix.erl:660
-#: src/mod_register.erl:460
+#: src/mod_offline.erl:735 src/gen_iq_handler.erl:119 src/mod_mix.erl:660
+#: src/mod_mix_pam.erl:379 src/mod_proxy65_service.erl:242 src/mod_push.erl:301
+#: src/mod_push.erl:319 src/mod_roster.erl:453 src/mod_vcard.erl:248
+#: src/node_flat_sql.erl:809 src/nodetree_tree_sql.erl:100
+#: src/nodetree_tree_sql.erl:130 src/nodetree_tree_sql.erl:144
+#: src/nodetree_tree_sql.erl:321 src/mod_muc.erl:824 src/mod_muc.erl:1204
+#: src/mod_mam.erl:997 src/mod_mam.erl:1015 src/mod_mam.erl:1028
+#: src/mod_mam.erl:1426 src/mod_private.erl:195 src/mod_private.erl:202
+#: src/mod_pubsub.erl:3918 src/mod_pubsub.erl:3962 src/mod_pubsub.erl:3984
+#: src/mod_pubsub.erl:4070 src/mod_pubsub.erl:4289 src/mod_register.erl:479
 #, fuzzy
 msgid "Database failure"
 msgstr "Database"
@@ -558,8 +557,8 @@ msgstr "Lever begivenhetskunngjøringer"
 msgid "Deliver payloads with event notifications"
 msgstr "Send innhold sammen med hendelsesmerknader"
 
-#: src/mod_muc_room.erl:5003 src/mod_muc_room.erl:5135
-#: src/mod_muc_room.erl:5563
+#: src/mod_muc_room.erl:5017 src/mod_muc_room.erl:5149
+#: src/mod_muc_room.erl:5577
 msgid "Destroy a Hat"
 msgstr ""
 
@@ -604,13 +603,13 @@ msgstr ""
 msgid "Edit Properties"
 msgstr "Rediger egenskaper"
 
-#: src/mod_muc_room.erl:5929
+#: src/mod_muc_room.erl:5943
 msgid "Either approve or decline the voice request."
 msgstr "Enten godkjenn eller forby lydforespørselen."
 
-#: src/mod_vcard_mnesia.erl:108 src/mod_vcard_mnesia.erl:122
 #: src/mod_vcard_sql.erl:236 src/mod_vcard_sql.erl:250
 #: src/mod_vcard_ldap.erl:341 src/mod_vcard_ldap.erl:354
+#: src/mod_vcard_mnesia.erl:108 src/mod_vcard_mnesia.erl:122
 msgid "Email"
 msgstr "E-post"
 
@@ -706,7 +705,7 @@ msgstr "O-S-S -oppføring"
 msgid "Failed to activate bytestream"
 msgstr ""
 
-#: src/mod_muc_room.erl:1378
+#: src/mod_muc_room.erl:1379
 #, fuzzy
 msgid "Failed to extract JID from your voice request approval"
 msgstr "Klarte ikke å hente ut JID fra din lydforespørselsgodkjenning"
@@ -720,13 +719,13 @@ msgstr ""
 msgid "Failed to parse HTTP response"
 msgstr "Kunne ikke tolke HTTP-svar"
 
-#: src/mod_muc_room.erl:4422
+#: src/mod_muc_room.erl:4436
 msgid "Failed to process option '~s'"
 msgstr ""
 
-#: src/mod_vcard_mnesia.erl:103 src/mod_vcard_mnesia.erl:117
 #: src/mod_vcard_sql.erl:231 src/mod_vcard_sql.erl:245
 #: src/mod_vcard_ldap.erl:336 src/mod_vcard_ldap.erl:349
+#: src/mod_vcard_mnesia.erl:103 src/mod_vcard_mnesia.erl:117
 #: _build/translations/lib/xmpp/src/muc_register.erl:522
 msgid "Family Name"
 msgstr "Etternavn"
@@ -761,9 +760,9 @@ msgstr "Full liste over romadministratorer"
 msgid "Full List of Room Owners"
 msgstr "Full liste over romeiere"
 
-#: src/mod_vcard_mnesia.erl:100 src/mod_vcard_mnesia.erl:114
 #: src/mod_vcard_sql.erl:228 src/mod_vcard_sql.erl:242
 #: src/mod_vcard_ldap.erl:333 src/mod_vcard_ldap.erl:346
+#: src/mod_vcard_mnesia.erl:100 src/mod_vcard_mnesia.erl:114
 msgid "Full Name"
 msgstr "Fullt navn"
 
@@ -815,7 +814,7 @@ msgstr "Vis antall tilkoblede brukere"
 msgid "Get Number of Registered Users"
 msgstr "Vis antall registrerte brukere"
 
-#: src/mod_pubsub.erl:1065
+#: src/mod_pubsub.erl:1139
 #, fuzzy
 msgid "Get Pending"
 msgstr "Ventende"
@@ -859,34 +858,34 @@ msgstr ""
 msgid "Hash of the vCard-temp avatar of this room"
 msgstr ""
 
-#: src/mod_muc_room.erl:5532 src/mod_muc_room.erl:5546
-#: src/mod_muc_room.erl:5631
+#: src/mod_muc_room.erl:5546 src/mod_muc_room.erl:5560
+#: src/mod_muc_room.erl:5645
 msgid "Hat URI"
 msgstr ""
 
-#: src/mod_muc_room.erl:5536 src/mod_muc_room.erl:5554
-#: src/mod_muc_room.erl:5635
+#: src/mod_muc_room.erl:5550 src/mod_muc_room.erl:5568
+#: src/mod_muc_room.erl:5649
 #, fuzzy
 msgid "Hat hue"
 msgstr "Rom-tittel"
 
-#: src/mod_muc_room.erl:5534 src/mod_muc_room.erl:5550
-#: src/mod_muc_room.erl:5633
+#: src/mod_muc_room.erl:5548 src/mod_muc_room.erl:5564
+#: src/mod_muc_room.erl:5647
 #, fuzzy
 msgid "Hat title"
 msgstr "Rom-tittel"
 
-#: src/mod_muc_room.erl:5691
+#: src/mod_muc_room.erl:5705
 #, fuzzy
 msgid "Hats limit exceeded"
 msgstr "Grense for tillatt trafikkmengde overskredet"
 
-#: src/mod_s2s_dialback.erl:333 src/mod_register_web.erl:602
-#: src/mod_invites.erl:1345
+#: src/mod_s2s_dialback.erl:333 src/mod_invites.erl:1347
+#: src/mod_register_web.erl:621
 msgid "Host unknown"
 msgstr "Ukjent vert"
 
-#: src/mod_invites.erl:1347
+#: src/mod_invites.erl:1349
 msgid "Hostname invalid"
 msgstr ""
 
@@ -894,7 +893,7 @@ msgstr ""
 msgid "IP addresses"
 msgstr "IP-adresser"
 
-#: src/ejabberd_s2s_out.erl:272
+#: src/ejabberd_s2s_out.erl:273
 #, fuzzy
 msgid "Idle connection"
 msgstr "Erstattet av en ny tilkobling"
@@ -942,29 +941,28 @@ msgstr "Importer data fra brukere til jabberd14-spoolfilsmappe:"
 msgid "Improper domain part of 'from' attribute"
 msgstr ""
 
-#: src/mod_muc_room.erl:509
+#: src/mod_muc_room.erl:510
 msgid "Improper message type"
 msgstr "Feilaktig meldingstype"
 
-#: src/ejabberd_captcha.erl:304 src/mod_invites_register.erl:308
-#: src/mod_muc_room.erl:5188 src/mod_register.erl:236
+#: src/ejabberd_captcha.erl:304 src/mod_invites_register.erl:306
+#: src/mod_muc_room.erl:5202 src/mod_register.erl:255
 #, fuzzy
 msgid "Incorrect CAPTCHA submit"
 msgstr "Feilaktig CAPTCHA-innsendelse"
 
-#: src/mod_vcard.erl:277 src/mod_muc.erl:1227 src/mod_pubsub.erl:1276
-#: src/mod_invites_register.erl:304 src/mod_muc_room.erl:4147
-#: src/mod_register.erl:232
+#: src/mod_vcard.erl:277 src/mod_muc.erl:1227 src/mod_invites_register.erl:302
+#: src/mod_muc_room.erl:4161 src/mod_pubsub.erl:1350 src/mod_register.erl:251
 #, fuzzy
 msgid "Incorrect data form"
 msgstr "Feil passord"
 
-#: src/mod_register_web.erl:600 src/mod_muc_room.erl:2671
-#: src/mod_register.erl:187
+#: src/mod_muc_room.erl:2685 src/mod_register.erl:206
+#: src/mod_register_web.erl:619
 msgid "Incorrect password"
 msgstr "Feil passord"
 
-#: src/mod_adhoc.erl:233 src/mod_muc_room.erl:5510
+#: src/mod_adhoc.erl:233 src/mod_muc_room.erl:5524
 msgid "Incorrect value of 'action' attribute"
 msgstr ""
 
@@ -1004,17 +1002,17 @@ msgstr "Ugyldig «fra»-attributt i videresendt melding"
 msgid "Invalid 'previd' value"
 msgstr "Ugyldig rolle: ~s"
 
-#: src/mod_muc_room.erl:5038
+#: src/mod_muc_room.erl:5052
 #, fuzzy
 msgid "Invalid node name"
 msgstr "Ugyldig rolle: ~s"
 
-#: src/mod_muc_room.erl:5974
+#: src/mod_muc_room.erl:5988
 #, fuzzy
 msgid "Invitations are not allowed in this conference"
 msgstr "Lyd forespørsler er blokkert i denne konferansen"
 
-#: src/mod_invites.erl:656 src/mod_invites.erl:869
+#: src/mod_invites.erl:656 src/mod_invites.erl:865
 #, fuzzy
 msgid "Invite User"
 msgstr "Tilkoblede brukere"
@@ -1025,23 +1023,23 @@ msgstr "Tilkoblede brukere"
 msgid "Invites"
 msgstr "Tilkoblede brukere"
 
-#: src/mod_muc_room.erl:482 src/mod_muc_room.erl:645 src/mod_muc_room.erl:1555
+#: src/mod_muc_room.erl:483 src/mod_muc_room.erl:646 src/mod_muc_room.erl:1556
 msgid ""
 "It is not allowed to send error messages to the room. The participant (~s) "
 "has sent an error message (~s) and got kicked from the room"
 msgstr ""
 
-#: src/mod_muc_room.erl:659
+#: src/mod_muc_room.erl:660
 #, fuzzy
 msgid "It is not allowed to send private messages of type \"groupchat\""
 msgstr ""
 "Det er ikke tillatt å sende private meldinger av typen «gruppesludring»"
 
-#: src/mod_muc_room.erl:493
+#: src/mod_muc_room.erl:494
 msgid "It is not allowed to send private messages to the conference"
 msgstr "Det er ikke tillatt å sende private meldinger til konferansen"
 
-#: src/mod_mam.erl:1402
+#: src/mod_mam.erl:1422
 #, fuzzy
 msgid "Item Not Found"
 msgstr "Finnes ikke"
@@ -1055,15 +1053,15 @@ msgstr "Oppretting av rom nektes av en tjenste regel"
 msgid "JID normalization failed"
 msgstr "JID-normalisering mislyktes"
 
-#: src/mod_vcard_mnesia.erl:113 src/mod_vcard_sql.erl:241
-#: src/mod_configure.erl:1071 src/mod_configure.erl:1088
-#: src/mod_configure.erl:1097 src/mod_configure.erl:1106
-#: src/mod_configure.erl:1116 src/mod_configure.erl:1126
-#: src/mod_configure.erl:1140 src/mod_configure.erl:1150
-#: src/mod_configure.erl:1159 src/mod_configure.erl:1575
-#: src/mod_configure.erl:1607 src/mod_configure.erl:1632
-#: src/mod_muc_admin.erl:1170 src/mod_muc_room.erl:5581
-#: src/mod_muc_room.erl:5599 src/mod_muc_room.erl:5629
+#: src/mod_vcard_sql.erl:241 src/mod_configure.erl:1071
+#: src/mod_configure.erl:1088 src/mod_configure.erl:1097
+#: src/mod_configure.erl:1106 src/mod_configure.erl:1116
+#: src/mod_configure.erl:1126 src/mod_configure.erl:1140
+#: src/mod_configure.erl:1150 src/mod_configure.erl:1159
+#: src/mod_configure.erl:1575 src/mod_configure.erl:1607
+#: src/mod_configure.erl:1632 src/mod_vcard_mnesia.erl:113
+#: src/mod_muc_admin.erl:1170 src/mod_muc_room.erl:5595
+#: src/mod_muc_room.erl:5613 src/mod_muc_room.erl:5643
 msgid "Jabber ID"
 msgstr "Jabber-ID"
 
@@ -1121,8 +1119,8 @@ msgstr ""
 "De minst viktige bit-ene av SHA-256-sjekksummen for tekst skal tilsvare "
 "heksadesimal etikett"
 
-#: src/mod_muc_room.erl:5004 src/mod_muc_room.erl:5139
-#: src/mod_muc_room.erl:5529
+#: src/mod_muc_room.erl:5018 src/mod_muc_room.erl:5153
+#: src/mod_muc_room.erl:5543
 #, fuzzy
 msgid "List of Hats"
 msgstr "Lyttende Porter"
@@ -1131,8 +1129,8 @@ msgstr "Lyttende Porter"
 msgid "List of stanza ids to retrieve"
 msgstr ""
 
-#: src/mod_muc_room.erl:5007 src/mod_muc_room.erl:5151
-#: src/mod_muc_room.erl:5626
+#: src/mod_muc_room.erl:5021 src/mod_muc_room.erl:5165
+#: src/mod_muc_room.erl:5640
 msgid "List users with hats"
 msgstr ""
 
@@ -1144,7 +1142,7 @@ msgstr ""
 msgid "Logging"
 msgstr "Loggføring"
 
-#: src/mod_mam.erl:981
+#: src/mod_mam.erl:1001
 #, fuzzy
 msgid "MAM preference modification denied by service policy"
 msgstr "Oppretting av rom nektes av en tjenste regel"
@@ -1186,7 +1184,7 @@ msgstr "Gjør rommet vedvarende"
 msgid "Make room public searchable"
 msgstr "Gjør rommet offentlig søkbart"
 
-#: src/mod_register.erl:446
+#: src/mod_register.erl:465
 #, fuzzy
 msgid "Malformed username"
 msgstr "IRC brukernavn"
@@ -1223,7 +1221,7 @@ msgstr "Maksimalt antall deltakere"
 msgid "Maximum file size"
 msgstr "Maksimal filstørrelse"
 
-#: src/mod_invites.erl:1349 src/mod_invites_http.erl:678
+#: src/mod_invites_http.erl:678 src/mod_invites.erl:1351
 #, fuzzy
 msgid "Maximum number of invites reached"
 msgstr "Høyeste # elementer som skal lagres"
@@ -1242,7 +1240,7 @@ msgstr "mai"
 msgid "Members are allowed to invite others"
 msgstr "Bare deltakere er tillatt å sende forespørsler til "
 
-#: src/mod_muc_room.erl:2555
+#: src/mod_muc_room.erl:2569
 msgid "Membership is required to enter this room"
 msgstr "Medlemskap kreves for tilgang til dette rommet"
 
@@ -1259,8 +1257,8 @@ msgstr ""
 msgid "Mere Availability in XMPP (No Show Value)"
 msgstr ""
 
-#: src/mod_configure.erl:1024 src/mod_configure.erl:1064
-#: src/mod_announce.erl:573
+#: src/mod_announce.erl:573 src/mod_configure.erl:1024
+#: src/mod_configure.erl:1064
 msgid "Message body"
 msgstr "Meldingskropp"
 
@@ -1282,9 +1280,9 @@ msgstr "Meldinger av typen overskrift"
 msgid "Messages of type normal"
 msgstr "Meldinger av normal type"
 
-#: src/mod_vcard_mnesia.erl:102 src/mod_vcard_mnesia.erl:116
 #: src/mod_vcard_sql.erl:230 src/mod_vcard_sql.erl:244
 #: src/mod_vcard_ldap.erl:335 src/mod_vcard_ldap.erl:348
+#: src/mod_vcard_mnesia.erl:102 src/mod_vcard_mnesia.erl:116
 msgid "Middle Name"
 msgstr "Mellomnavn"
 
@@ -1297,8 +1295,8 @@ msgstr "Minimumsintervall mellom lydforespørsler (i sekunder)"
 msgid "Moderator"
 msgstr "kun for redaktører"
 
-#: src/mod_muc_room.erl:3459 src/mod_muc_room.erl:5242
-#: src/mod_muc_room.erl:5298 src/mod_muc_room.erl:5356
+#: src/mod_muc_room.erl:3473 src/mod_muc_room.erl:5256
+#: src/mod_muc_room.erl:5312 src/mod_muc_room.erl:5370
 #, fuzzy
 msgid "Moderator privileges required"
 msgstr "Redaktørprivilegier kreves"
@@ -1333,8 +1331,8 @@ msgstr "Flere <item/>-elementer tillates ikke i RFC6121"
 msgid "NOT FOUND"
 msgstr ""
 
-#: src/mod_vcard_mnesia.erl:101 src/mod_vcard_mnesia.erl:115
 #: src/mod_vcard_sql.erl:229 src/mod_vcard_sql.erl:243
+#: src/mod_vcard_mnesia.erl:101 src/mod_vcard_mnesia.erl:115
 msgid "Name"
 msgstr "Navn"
 
@@ -1347,11 +1345,11 @@ msgstr ""
 msgid "Natural-Language Room Name"
 msgstr ""
 
-#: src/mod_muc_room.erl:3729
+#: src/mod_muc_room.erl:3743
 msgid "Neither 'jid' nor 'nick' attribute found"
 msgstr ""
 
-#: src/mod_muc_room.erl:3441 src/mod_muc_room.erl:3734
+#: src/mod_muc_room.erl:3455 src/mod_muc_room.erl:3748
 msgid "Neither 'role' nor 'affiliation' attribute found"
 msgstr ""
 
@@ -1361,13 +1359,13 @@ msgstr ""
 msgid "Never"
 msgstr "Aldri"
 
-#: src/mod_register_web.erl:406
+#: src/mod_register_web.erl:425
 msgid "New Password:"
 msgstr "Nytt passord:"
 
-#: src/mod_vcard_mnesia.erl:104 src/mod_vcard_mnesia.erl:118
 #: src/mod_vcard_sql.erl:232 src/mod_vcard_sql.erl:246
 #: src/mod_vcard_ldap.erl:337 src/mod_vcard_ldap.erl:350
+#: src/mod_vcard_mnesia.erl:104 src/mod_vcard_mnesia.erl:118
 #: _build/translations/lib/xmpp/src/muc_register.erl:536
 #: _build/translations/lib/xmpp/src/muc_request.erl:405
 msgid "Nickname"
@@ -1377,21 +1375,21 @@ msgstr "Kallenavn"
 msgid "Nickname Registration at "
 msgstr "Registrer kallenavn på "
 
-#: src/mod_muc_room.erl:1508 src/mod_muc_room.erl:2576
-#: src/mod_muc_room.erl:5265
+#: src/mod_muc_room.erl:1509 src/mod_muc_room.erl:2590
+#: src/mod_muc_room.erl:5279
 msgid "Nickname can't be empty"
 msgstr "Kallenavn kan ikke stå tomt"
 
-#: src/mod_muc_room.erl:3746
+#: src/mod_muc_room.erl:3760
 #, fuzzy
 msgid "Nickname ~s does not exist in the room"
 msgstr "Kallenavnet ~s finnes ikke i dette rommet"
 
-#: src/mod_muc_room.erl:4170
+#: src/mod_muc_room.erl:4184
 msgid "No 'affiliation' attribute found"
 msgstr ""
 
-#: src/mod_muc_room.erl:3423
+#: src/mod_muc_room.erl:3437
 #, fuzzy
 msgid "No 'item' element found"
 msgstr "Noden finnes ikke"
@@ -1400,7 +1398,7 @@ msgstr "Noden finnes ikke"
 msgid "No 'password' found in data form"
 msgstr ""
 
-#: src/mod_register.erl:192
+#: src/mod_register.erl:211
 msgid "No 'password' found in this query"
 msgstr ""
 
@@ -1410,7 +1408,7 @@ msgstr ""
 msgid "No 'path' found in data form"
 msgstr ""
 
-#: src/mod_muc_room.erl:5970
+#: src/mod_muc_room.erl:5984
 msgid "No 'to' attribute found in the invitation"
 msgstr ""
 
@@ -1440,17 +1438,17 @@ msgstr "Fant ingen tilgjengelig ressurs"
 msgid "No body provided for announce message"
 msgstr "Ingen meldingskropp angitt for kunngjøringsmelding"
 
-#: src/gen_iq_handler.erl:90 src/mod_muc_room.erl:1402
+#: src/gen_iq_handler.erl:90 src/mod_muc_room.erl:1403
 #, fuzzy
 msgid "No child elements found"
 msgstr "Noden finnes ikke"
 
-#: src/mod_pubsub.erl:1265
+#: src/mod_pubsub.erl:1339
 #, fuzzy
 msgid "No data form found"
 msgstr "Noden finnes ikke"
 
-#: src/mod_disco.erl:168 src/mod_vcard.erl:303 src/mod_mam.erl:718
+#: src/mod_disco.erl:168 src/mod_vcard.erl:303 src/mod_mam.erl:738
 msgid "No features available"
 msgstr "Ingen tilgjengelige funksjoner"
 
@@ -1466,26 +1464,27 @@ msgstr ""
 msgid "No items found in this query"
 msgstr ""
 
-#: src/mod_muc_room.erl:4292
+#: src/mod_muc_room.erl:4306
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1997
 msgid "No limit"
 msgstr "Ingen grense"
 
-#: src/mod_jidprep.erl:141 src/mod_matrix_gw.erl:952 src/mod_matrix_gw.erl:966
-#: src/mod_offline.erl:356 src/mod_privacy.erl:147 src/mod_privacy.erl:264
-#: src/ejabberd_captcha.erl:314 src/gen_iq_handler.erl:83
-#: src/mod_blocking.erl:93 src/mod_blocking.erl:111 src/mod_http_upload.erl:828
-#: src/mod_mix_pam.erl:374 src/mod_muc.erl:272 src/mod_muc.erl:705
+#: src/mod_jidprep.erl:141 src/mod_privacy.erl:147 src/mod_privacy.erl:264
+#: src/mod_offline.erl:356 src/gen_iq_handler.erl:83
+#: src/mod_http_upload.erl:828 src/mod_matrix_gw.erl:952
+#: src/mod_matrix_gw.erl:966 src/mod_mix.erl:680 src/mod_mix_pam.erl:374
+#: src/mod_roster.erl:188 src/mod_stun_disco.erl:482 src/mod_blocking.erl:93
+#: src/mod_blocking.erl:111 src/mod_muc.erl:272 src/mod_muc.erl:705
 #: src/mod_muc.erl:777 src/mod_muc.erl:797 src/mod_muc.erl:828
-#: src/mod_stun_disco.erl:482 src/mod_roster.erl:188 src/mod_mix.erl:680
+#: src/ejabberd_captcha.erl:314
 msgid "No module is handling this query"
 msgstr ""
 
-#: src/mod_pubsub.erl:1631
+#: src/mod_pubsub.erl:1705
 msgid "No node specified"
 msgstr ""
 
-#: src/mod_pubsub.erl:1508
+#: src/mod_pubsub.erl:1582
 msgid "No pending subscriptions found"
 msgstr ""
 
@@ -1539,12 +1538,12 @@ msgstr "Node finnes allerede"
 msgid "Node index not found"
 msgstr "Noden finnes ikke"
 
-#: src/mod_matrix_gw.erl:950 src/mod_matrix_gw.erl:964 src/nodetree_tree.erl:77
-#: src/nodetree_tree.erl:83 src/nodetree_tree_sql.erl:132
-#: src/nodetree_tree_sql.erl:146 src/mod_muc.erl:775 src/mod_muc.erl:1083
-#: src/ejabberd_web_admin.erl:644 src/mod_muc_room.erl:4988
-#: src/mod_muc_room.erl:5022 src/mod_muc_room.erl:5153
-#: src/mod_muc_room.erl:5171 src/mod_muc_room.erl:5175
+#: src/nodetree_tree.erl:77 src/nodetree_tree.erl:83 src/mod_matrix_gw.erl:950
+#: src/mod_matrix_gw.erl:964 src/nodetree_tree_sql.erl:132
+#: src/nodetree_tree_sql.erl:146 src/ejabberd_web_admin.erl:644
+#: src/mod_muc.erl:775 src/mod_muc.erl:1083 src/mod_muc_room.erl:5002
+#: src/mod_muc_room.erl:5036 src/mod_muc_room.erl:5167
+#: src/mod_muc_room.erl:5185 src/mod_muc_room.erl:5189
 msgid "Node not found"
 msgstr "Noden finnes ikke"
 
@@ -1569,7 +1568,7 @@ msgstr "Ingen"
 msgid "Not Found"
 msgstr "Finnes ikke"
 
-#: src/mod_register.erl:456
+#: src/mod_register.erl:475
 #, fuzzy
 msgid "Not allowed"
 msgstr "Finnes Ikke"
@@ -1661,7 +1660,7 @@ msgstr "Bare deltakere er tillatt å sende forespørsler til "
 msgid "October"
 msgstr "oktober"
 
-#: src/mod_register_web.erl:402
+#: src/mod_register_web.erl:421
 msgid "Old Password:"
 msgstr "Gammelt passord:"
 
@@ -1684,7 +1683,7 @@ msgstr "Kun <enable/> eller <disable/>-oppmerking tillates"
 msgid "Only <list/> element is allowed in this query"
 msgstr "Kun <list/>-elementet er tillatt i denne spørringen"
 
-#: src/mod_muc_room.erl:3569 src/mod_muc_room.erl:3815
+#: src/mod_muc_room.erl:3583 src/mod_muc_room.erl:3829
 msgid "Only a user, a component or a local service can be a room owner"
 msgstr ""
 
@@ -1699,38 +1698,38 @@ msgstr ""
 msgid "Only deliver notifications to available users"
 msgstr "Kun send kunngjøringer til tilgjengelige brukere"
 
-#: src/mod_mam.erl:666
+#: src/mod_mam.erl:686
 #, fuzzy
 msgid "Only members may query archives of this room"
 msgstr "Bare ordstyrer tillates å endre emnet i dette rommet"
 
-#: src/mod_muc_room.erl:1157
+#: src/mod_muc_room.erl:1158
 #, fuzzy
 msgid ""
 "Only moderators and participants are allowed to change the subject in this "
 "room"
 msgstr "Bare redaktører og deltakere kan endre dette rommets emne"
 
-#: src/mod_muc_room.erl:1162
+#: src/mod_muc_room.erl:1163
 #, fuzzy
 msgid "Only moderators are allowed to change the subject in this room"
 msgstr "Bare ordstyrer tillates å endre emnet i dette rommet"
 
-#: src/mod_muc_room.erl:5885
+#: src/mod_muc_room.erl:5899
 #, fuzzy
 msgid "Only moderators are allowed to retract messages"
 msgstr "Bare tjenesteadministratorer tillates å sende tjenestemeldinger"
 
-#: src/mod_muc_room.erl:1385
+#: src/mod_muc_room.erl:1386
 #, fuzzy
 msgid "Only moderators can approve voice requests"
 msgstr "Bare ordstyrer kan godkjenne lydforespørsler"
 
-#: src/mod_muc_room.erl:702 src/mod_muc_room.erl:1176 src/mod_muc_room.erl:6048
+#: src/mod_muc_room.erl:703 src/mod_muc_room.erl:1177 src/mod_muc_room.erl:6062
 msgid "Only occupants are allowed to send messages to the conference"
 msgstr "Bare deltakere får sende normale meldinger til konferansen"
 
-#: src/mod_muc_room.erl:752
+#: src/mod_muc_room.erl:753
 msgid "Only occupants are allowed to send queries to the conference"
 msgstr "Kun deltakere tillates å sende forespørsler til konferansen"
 
@@ -1763,15 +1762,15 @@ msgstr ""
 msgid "Only those on a whitelist may subscribe and retrieve items"
 msgstr ""
 
-#: src/mod_vcard_mnesia.erl:109 src/mod_vcard_mnesia.erl:123
 #: src/mod_vcard_sql.erl:237 src/mod_vcard_sql.erl:251
 #: src/mod_vcard_ldap.erl:342 src/mod_vcard_ldap.erl:355
+#: src/mod_vcard_mnesia.erl:109 src/mod_vcard_mnesia.erl:123
 msgid "Organization Name"
 msgstr "Organisasjonsnavn"
 
-#: src/mod_vcard_mnesia.erl:110 src/mod_vcard_mnesia.erl:124
 #: src/mod_vcard_sql.erl:238 src/mod_vcard_sql.erl:252
 #: src/mod_vcard_ldap.erl:343 src/mod_vcard_ldap.erl:356
+#: src/mod_vcard_mnesia.erl:110 src/mod_vcard_mnesia.erl:124
 msgid "Organization Unit"
 msgstr "Organisasjonsenhet"
 
@@ -1783,11 +1782,11 @@ msgstr ""
 msgid "Outgoing s2s Connections"
 msgstr "Utgående s2s-koblinger"
 
-#: src/mod_pubsub.erl:1384 src/mod_pubsub.erl:1479 src/mod_pubsub.erl:1653
-#: src/mod_pubsub.erl:2262 src/mod_pubsub.erl:2340 src/mod_pubsub.erl:2550
-#: src/mod_pubsub.erl:2644 src/mod_pubsub.erl:3363 src/mod_pubsub.erl:3530
-#: src/mod_muc_room.erl:4117 src/mod_muc_room.erl:4162
-#: src/mod_muc_room.erl:5218 src/mod_mix.erl:685
+#: src/mod_mix.erl:685 src/mod_muc_room.erl:4131 src/mod_muc_room.erl:4176
+#: src/mod_muc_room.erl:5232 src/mod_pubsub.erl:1458 src/mod_pubsub.erl:1553
+#: src/mod_pubsub.erl:1727 src/mod_pubsub.erl:2336 src/mod_pubsub.erl:2414
+#: src/mod_pubsub.erl:2624 src/mod_pubsub.erl:2718 src/mod_pubsub.erl:3437
+#: src/mod_pubsub.erl:3604
 msgid "Owner privileges required"
 msgstr "Eierprivilegier kreves"
 
@@ -1808,7 +1807,7 @@ msgstr "Deltager"
 
 #: src/mod_configure.erl:1075 src/mod_configure.erl:1130
 #: src/mod_configure.erl:1762 src/mod_muc_log.erl:855
-#: src/ejabberd_oauth.erl:556 src/mod_register.erl:278
+#: src/ejabberd_oauth.erl:556 src/mod_register.erl:297
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2227
 #: priv/mod_invites/index.html:66 priv/mod_invites/register.html:46
 #: priv/mod_invites/register_success.html:70
@@ -1822,7 +1821,7 @@ msgstr "Passord"
 msgid "Password Verification"
 msgstr "Passordbekreftelse"
 
-#: src/mod_register_web.erl:289 src/mod_register_web.erl:410
+#: src/mod_register_web.erl:289 src/mod_register_web.erl:429
 msgid "Password Verification:"
 msgstr "Passordbekreftelse:"
 
@@ -1831,7 +1830,7 @@ msgstr "Passordbekreftelse:"
 msgid "Password invalid"
 msgstr "Passord ~b"
 
-#: src/mod_register_web.erl:266 src/mod_register_web.erl:514
+#: src/mod_register_web.erl:266 src/mod_register_web.erl:533
 msgid "Password:"
 msgstr "Passord:"
 
@@ -1881,7 +1880,7 @@ msgstr ""
 "databasen. Dersom du bruker ODBC-modulen må du også ta sikkerhetskopi av din "
 "SQL-database."
 
-#: src/mod_muc_room.erl:1346
+#: src/mod_muc_room.erl:1347
 #, fuzzy
 msgid "Please, wait for a while before sending new voice request"
 msgstr "Vent en stund før du sender en ny stemmeforespørsel"
@@ -1922,7 +1921,7 @@ msgstr "Noden finnes ikke"
 msgid "Previous session timed out"
 msgstr "Tidsavbrudd for forrige økt"
 
-#: src/mod_pubsub.erl:1416
+#: src/mod_pubsub.erl:1490
 msgid "PubSub subscriber request"
 msgstr "PubSub-abonementsforespørsel"
 
@@ -1935,7 +1934,7 @@ msgstr "Offentlig"
 msgid "Publish model"
 msgstr "Angi publiserings modell"
 
-#: src/mod_pubsub.erl:4633
+#: src/mod_pubsub.erl:4708
 #, fuzzy
 msgid "Publish-Subscribe"
 msgstr "Publish-Subscribe"
@@ -1950,13 +1949,13 @@ msgstr "Rydd alle elementer når den aktuelle utgiveren logger av"
 msgid "Push record not found"
 msgstr "Noden finnes ikke"
 
-#: src/mod_muc_room.erl:757
+#: src/mod_muc_room.erl:758
 msgid "Queries to the conference members are not allowed in this room"
 msgstr "Forespørsler til konferansemedlemmerer tillates ikke i dette rommet"
 
-#: src/mod_disco.erl:269 src/mod_disco.erl:326 src/mod_offline.erl:323
-#: src/mod_privacy.erl:125 src/mod_private.erl:210 src/mod_sic.erl:70
-#: src/mod_blocking.erl:86 src/mod_mix_pam.erl:369 src/mod_roster.erl:137
+#: src/mod_disco.erl:269 src/mod_disco.erl:326 src/mod_privacy.erl:125
+#: src/mod_sic.erl:70 src/mod_offline.erl:323 src/mod_mix_pam.erl:369
+#: src/mod_roster.erl:137 src/mod_blocking.erl:86 src/mod_private.erl:210
 msgid "Query to another users is forbidden"
 msgstr "Spørringer til andre brukere er forbudt"
 
@@ -1994,7 +1993,7 @@ msgstr ""
 msgid "Receive notification of new nodes only"
 msgstr ""
 
-#: src/mod_muc_room.erl:666 src/mod_muc_room.erl:723
+#: src/mod_muc_room.erl:667 src/mod_muc_room.erl:724
 msgid "Recipient is not in the conference room"
 msgstr "Mottakeren er ikke i konferanserommet"
 
@@ -2017,8 +2016,8 @@ msgstr "Lagres ikke lokalt"
 msgid "Remove User"
 msgstr "Fjern bruker"
 
-#: src/mod_muc_room.erl:5006 src/mod_muc_room.erl:5147
-#: src/mod_muc_room.erl:5595
+#: src/mod_muc_room.erl:5020 src/mod_muc_room.erl:5161
+#: src/mod_muc_room.erl:5609
 msgid "Remove a hat from a user"
 msgstr ""
 
@@ -2026,12 +2025,12 @@ msgstr ""
 msgid "Replaced by new connection"
 msgstr "Erstattet av en ny tilkobling"
 
-#: src/mod_mix_pam.erl:350 src/mod_muc_room.erl:284 src/mod_muc_room.erl:293
-#: src/mod_muc_room.erl:1038
+#: src/mod_mix_pam.erl:350 src/mod_muc_room.erl:285 src/mod_muc_room.erl:294
+#: src/mod_muc_room.erl:1039
 msgid "Request has timed out"
 msgstr "Tidsavbrudd for forespørsel"
 
-#: src/mod_muc_room.erl:907 src/mod_muc_room.erl:922
+#: src/mod_muc_room.erl:908 src/mod_muc_room.erl:923
 msgid "Request is ignored"
 msgstr "Forespørsel ignorert"
 
@@ -2108,7 +2107,7 @@ msgstr "Oppretting av rom nektes av en tjensteregel"
 msgid "Room description"
 msgstr "Rom-beskrivelse"
 
-#: src/mod_muc_room.erl:1073
+#: src/mod_muc_room.erl:1074
 #, fuzzy
 msgid "Room terminates"
 msgstr "Romtittel"
@@ -2167,8 +2166,8 @@ msgstr "Søk etter brukere i "
 msgid "Send announcement to all online users"
 msgstr "Send kunngjøring alle tilkoblede brukere"
 
-#: src/mod_configure.erl:1017 src/mod_configure.erl:1057
-#: src/mod_announce.erl:660
+#: src/mod_announce.erl:660 src/mod_configure.erl:1017
+#: src/mod_configure.erl:1057
 msgid "Send announcement to all online users on all hosts"
 msgstr "Send kunngjøring til alle tilkoblede brukere på alle verter"
 
@@ -2184,8 +2183,8 @@ msgstr "Send kunngjøring til alle brukere på alle verter"
 msgid "September"
 msgstr "september"
 
-#: src/mod_register_web.erl:263 src/mod_register_web.erl:399
-#: src/mod_register_web.erl:511
+#: src/mod_register_web.erl:263 src/mod_register_web.erl:418
+#: src/mod_register_web.erl:530
 msgid "Server:"
 msgstr "Tjener:"
 
@@ -2261,7 +2260,7 @@ msgstr "Angi publiseringsmodell"
 msgid "Stanza ID"
 msgstr ""
 
-#: src/mod_muc_room.erl:5918
+#: src/mod_muc_room.erl:5932
 #, fuzzy
 msgid "Stanza id is not valid"
 msgstr "Brukernavnet er ikke gyldig"
@@ -2291,12 +2290,12 @@ msgstr ""
 msgid "Stream management is not enabled"
 msgstr ""
 
-#: src/mod_configure.erl:1021 src/mod_configure.erl:1061
-#: src/mod_announce.erl:569
+#: src/mod_announce.erl:569 src/mod_configure.erl:1021
+#: src/mod_configure.erl:1061
 msgid "Subject"
 msgstr "Emne"
 
-#: src/ejabberd_web_admin.erl:1034 src/ext_mod.erl:1139
+#: src/ext_mod.erl:1139 src/ejabberd_web_admin.erl:1034
 msgid "Submitted"
 msgstr "Innsendt"
 
@@ -2318,7 +2317,7 @@ msgid ""
 "items"
 msgstr ""
 
-#: src/mod_muc_room.erl:5229
+#: src/mod_muc_room.erl:5243
 msgid "Subscriptions are not allowed"
 msgstr "Abonnementer tillates ikke"
 
@@ -2342,13 +2341,13 @@ msgstr "Tekst tilknyttet en video"
 msgid "Text associated with speech"
 msgstr "Tekst tilknyttet tale"
 
-#: src/mod_muc_room.erl:1499 src/mod_muc_room.erl:2565
-#: src/mod_muc_room.erl:5255
+#: src/mod_muc_room.erl:1500 src/mod_muc_room.erl:2579
+#: src/mod_muc_room.erl:5269
 msgid "That nickname is already in use by another occupant"
 msgstr "Det kallenavnet er allerede i bruk av en annen deltaker"
 
-#: src/mod_muc.erl:1201 src/mod_muc_room.erl:1511 src/mod_muc_room.erl:2579
-#: src/mod_muc_room.erl:5269
+#: src/mod_muc.erl:1201 src/mod_muc_room.erl:1512 src/mod_muc_room.erl:2593
+#: src/mod_muc_room.erl:5283
 msgid "That nickname is registered by another person"
 msgstr "Det kallenavnet er registrert av en annen person"
 
@@ -2357,8 +2356,8 @@ msgid "The CAPTCHA is valid."
 msgstr "CAPTCHA-en er gyldig."
 
 #: src/mod_block_strangers.erl:157 src/ejabberd_captcha.erl:307
-#: src/mod_invites_register.erl:311 src/mod_muc_room.erl:1017
-#: src/mod_muc_room.erl:5191 src/mod_register.erl:239
+#: src/mod_invites_register.erl:309 src/mod_muc_room.erl:1018
+#: src/mod_muc_room.erl:5205 src/mod_register.erl:258
 msgid "The CAPTCHA verification has failed"
 msgstr "CAPTCHA-godkjenning mislyktes"
 
@@ -2403,11 +2402,11 @@ msgid ""
 "using a generic Data Forms rendering engine"
 msgstr ""
 
-#: src/mod_register_web.erl:598
+#: src/mod_register_web.erl:617
 msgid "The account already exists"
 msgstr "Kontoen finnes allerede"
 
-#: src/mod_register_web.erl:606
+#: src/mod_register_web.erl:625
 msgid "The account was not unregistered"
 msgstr "Kontoen ble ikke avregistrert"
 
@@ -2415,7 +2414,7 @@ msgstr "Kontoen ble ikke avregistrert"
 msgid "The body text of the last received message"
 msgstr "Brødteksten i sist mottatte melding"
 
-#: src/mod_register_web.erl:596
+#: src/mod_register_web.erl:615
 msgid "The captcha you entered is wrong"
 msgstr "CAPTCHA-en du skrev inn er feil"
 
@@ -2441,7 +2440,7 @@ msgstr ""
 msgid "The default language of the node"
 msgstr "Et vennlig navn for noden"
 
-#: src/mod_muc_room.erl:567 src/mod_muc_room.erl:572
+#: src/mod_muc_room.erl:568 src/mod_muc_room.erl:573
 msgid "The feature requested is not supported by the conference"
 msgstr ""
 
@@ -2515,11 +2514,11 @@ msgstr "Tillat denne Jabber ID å abonnere på denne pubsub "
 msgid "The number of unread or undelivered messages"
 msgstr "Antallet uleste eller uleverte meldinger"
 
-#: src/mod_register.erl:454
+#: src/mod_register.erl:473
 msgid "The password contains unacceptable characters"
 msgstr "Passordet inneholder ulovlige tegn"
 
-#: src/mod_register.erl:452
+#: src/mod_register.erl:471
 msgid "The password is too weak"
 msgstr "Passordet er for svakt"
 
@@ -2528,12 +2527,12 @@ msgstr "Passordet er for svakt"
 msgid "The password of your XMPP account was successfully changed."
 msgstr "Passordet for din XMPP konto ble endret."
 
-#: src/mod_register_web.erl:608
+#: src/mod_register_web.erl:627
 #, fuzzy
 msgid "The password was not changed"
 msgstr "Passordet er for svakt"
 
-#: src/mod_register_web.erl:610
+#: src/mod_register_web.erl:629
 #, fuzzy
 msgid "The passwords are different"
 msgstr "Passordet er for svakt"
@@ -2542,7 +2541,7 @@ msgstr "Passordet er for svakt"
 msgid "The presence states for which an entity wants to receive notifications"
 msgstr "Tilstedeværelsestilstandene en eksistens ønsker å motta merknader for"
 
-#: src/mod_vcard.erl:241 src/mod_register.erl:204
+#: src/mod_vcard.erl:241 src/mod_register.erl:223
 msgid "The query is only allowed from local users"
 msgstr "Spørringen tillates kun fra lokale brukere"
 
@@ -2550,8 +2549,8 @@ msgstr "Spørringen tillates kun fra lokale brukere"
 msgid "The query must not contain <item/> elements"
 msgstr "Spørringen kan ikke inneholde <item/>-elementer"
 
-#: src/mod_muc_room.erl:5567 src/mod_muc_room.erl:5585
-#: src/mod_muc_room.erl:5603
+#: src/mod_muc_room.erl:5581 src/mod_muc_room.erl:5599
+#: src/mod_muc_room.erl:5617
 msgid "The role"
 msgstr ""
 
@@ -2580,7 +2579,7 @@ msgstr ""
 msgid "The subscription identifier associated with the subscription request"
 msgstr ""
 
-#: src/mod_invites_register.erl:213
+#: src/mod_invites_register.erl:211
 msgid "The token provided is either invalid or expired."
 msgstr ""
 
@@ -2615,7 +2614,7 @@ msgstr ""
 "(Jabber ID) vil være i formatet: brukernavn@server. Vennligst les "
 "instruksjonene nøye slik at du fyller ut skjemaet riktig."
 
-#: src/mod_register_web.erl:501
+#: src/mod_register_web.erl:520
 #, fuzzy
 msgid "This page allows to unregister an XMPP account in this XMPP server."
 msgstr "Denne siden lar deg avregistrere en XMPP konto på denne XMPP serveren."
@@ -2640,7 +2639,7 @@ msgstr "Tidsforsinkelse"
 msgid "Timed out waiting for stream resumption"
 msgstr ""
 
-#: src/mod_register.erl:265
+#: src/mod_register.erl:284
 msgid "To register, visit ~s"
 msgstr "Besøk ~s for registrering"
 
@@ -2659,7 +2658,7 @@ msgid ""
 "will be unblocked at ~s UTC"
 msgstr ""
 
-#: src/mod_muc_room.erl:3428 src/mod_muc_room.erl:4176
+#: src/mod_muc_room.erl:3442 src/mod_muc_room.erl:4190
 msgid "Too many <item/> elements"
 msgstr "For mange <item/>-elementer"
 
@@ -2667,8 +2666,8 @@ msgstr "For mange <item/>-elementer"
 msgid "Too many <list/> elements"
 msgstr "For mange <list/>-elementer"
 
-#: src/mod_block_strangers.erl:134 src/mod_muc_room.erl:2652
-#: src/mod_register.erl:295
+#: src/mod_block_strangers.erl:134 src/mod_muc_room.erl:2666
+#: src/mod_register.erl:314
 msgid "Too many CAPTCHA requests"
 msgstr "For mange CAPTCHA-forespørsler"
 
@@ -2676,7 +2675,7 @@ msgstr "For mange CAPTCHA-forespørsler"
 msgid "Too many active bytestreams"
 msgstr ""
 
-#: src/gen_iq_handler.erl:91 src/mod_muc_room.erl:1404
+#: src/gen_iq_handler.erl:91 src/mod_muc_room.erl:1405
 msgid "Too many child elements"
 msgstr ""
 
@@ -2688,12 +2687,12 @@ msgstr ""
 msgid "Too many unacked stanzas"
 msgstr ""
 
-#: src/mod_muc_room.erl:2524
+#: src/mod_muc_room.erl:2538
 #, fuzzy
 msgid "Too many users in this conference"
 msgstr "Lyd forespørsler er blokkert i denne konferansen"
 
-#: src/mod_muc_room.erl:422
+#: src/mod_muc_room.erl:423
 msgid "Traffic rate limit is exceeded"
 msgstr "Grense for tillatt trafikkmengde overskredet"
 
@@ -2705,8 +2704,8 @@ msgstr "tirsdag"
 msgid "URL for Archived Discussion Logs"
 msgstr ""
 
-#: src/mod_block_strangers.erl:138 src/mod_muc_room.erl:2661
-#: src/mod_register.erl:299
+#: src/mod_block_strangers.erl:138 src/mod_muc_room.erl:2675
+#: src/mod_register.erl:318
 msgid "Unable to generate a CAPTCHA"
 msgstr "Kunne ikke generere CAPTCHA"
 
@@ -2718,12 +2717,12 @@ msgstr ""
 msgid "Unauthorized"
 msgstr "Uautorisert"
 
-#: src/mod_configure.erl:852 src/mod_configure.erl:1737
-#: src/mod_adhoc_api.erl:349 src/mod_announce.erl:538
+#: src/mod_adhoc_api.erl:349 src/mod_announce.erl:538 src/mod_configure.erl:852
+#: src/mod_configure.erl:1737
 msgid "Unexpected action"
 msgstr ""
 
-#: src/mod_register.erl:462
+#: src/mod_register.erl:481
 msgid "Unexpected error condition: ~p"
 msgstr ""
 
@@ -2731,17 +2730,17 @@ msgstr ""
 msgid "Uninstall"
 msgstr ""
 
-#: src/mod_register_web.erl:519
+#: src/mod_register_web.erl:538
 msgid "Unregister"
 msgstr "Avregistrer"
 
-#: src/mod_register_web.erl:208 src/mod_register_web.erl:491
-#: src/mod_register_web.erl:499
+#: src/mod_register_web.erl:208 src/mod_register_web.erl:510
+#: src/mod_register_web.erl:518
 #, fuzzy
 msgid "Unregister an XMPP account"
 msgstr "Avregistrer en XMPP konto"
 
-#: src/mod_mam.erl:1020
+#: src/mod_mam.erl:1040
 msgid "Unsupported <index/> element"
 msgstr "Ustøttet <index/>-element"
 
@@ -2774,8 +2773,8 @@ msgstr ""
 msgid "Upgrade"
 msgstr ""
 
-#: src/mod_vcard_mnesia.erl:99 src/mod_vcard_sql.erl:227
-#: src/mod_vcard_ldap.erl:332 src/mod_register.erl:274
+#: src/mod_vcard_sql.erl:227 src/mod_vcard_ldap.erl:332
+#: src/mod_vcard_mnesia.erl:99 src/mod_register.erl:293
 msgid "User"
 msgstr "Bruker"
 
@@ -2794,7 +2793,7 @@ msgstr "Bruker-JID"
 msgid "User Management"
 msgstr "Brukerhåndtering"
 
-#: src/mod_invites.erl:1353 src/mod_register.erl:458
+#: src/mod_invites.erl:1355 src/mod_register.erl:477
 msgid "User already exists"
 msgstr "Brukeren finnes allerede"
 
@@ -2839,18 +2838,18 @@ msgstr "Passordet inneholder ulovlige tegn"
 msgid "Username exists already"
 msgstr "Fjernet bruker"
 
-#: src/mod_invites.erl:1343
+#: src/mod_invites.erl:1345
 #, fuzzy
 msgid "Username invalid"
 msgstr "Brukernavn:"
 
-#: src/mod_invites.erl:1351 src/mod_invites_http.erl:684
+#: src/mod_invites_http.erl:684 src/mod_invites.erl:1353
 #, fuzzy
 msgid "Username is reserved"
 msgstr "Fjernet bruker"
 
-#: src/mod_register_web.erl:251 src/mod_register_web.erl:395
-#: src/mod_register_web.erl:507
+#: src/mod_register_web.erl:251 src/mod_register_web.erl:414
+#: src/mod_register_web.erl:526
 msgid "Username:"
 msgstr "Brukernavn:"
 
@@ -2863,28 +2862,27 @@ msgstr "Brukere"
 msgid "Users Last Activity"
 msgstr "Brukers siste aktivitet"
 
-#: src/mod_register.erl:450
+#: src/mod_register.erl:469
 msgid "Users are not allowed to register accounts so quickly"
 msgstr "Brukere har ikke lov til registrere kontoer så fort"
 
-#: src/mod_carboncopy.erl:100 src/ejabberd_captcha.erl:311
-#: src/mod_pubsub.erl:928 src/mod_push.erl:286 src/mod_muc_room.erl:5181
-#: src/mod_muc_room.erl:5360
+#: src/mod_carboncopy.erl:100 src/mod_push.erl:286 src/ejabberd_captcha.erl:311
+#: src/mod_muc_room.erl:5195 src/mod_muc_room.erl:5374 src/mod_pubsub.erl:1002
 msgid "Value 'get' of 'type' attribute is not allowed"
 msgstr ""
 
 #: src/mod_disco.erl:101 src/mod_disco.erl:117 src/mod_disco.erl:223
-#: src/mod_disco.erl:275 src/mod_jidprep.erl:114 src/mod_last.erl:91
-#: src/mod_last.erl:109 src/mod_matrix_gw.erl:938 src/mod_matrix_gw.erl:957
-#: src/mod_sic.erl:61 src/mod_sic.erl:73 src/mod_stats.erl:54
-#: src/mod_time.erl:53 src/mod_vcard.erl:215 src/mod_vcard.erl:258
-#: src/mod_version.erl:53 src/mod_muc.erl:702 src/mod_muc.erl:740
-#: src/mod_muc.erl:782 src/mod_muc.erl:802 src/mod_muc.erl:812
-#: src/mod_proxy65_service.erl:148 src/mod_proxy65_service.erl:165
-#: src/mod_proxy65_service.erl:172 src/mod_pubsub.erl:852
-#: src/mod_pubsub.erl:871 src/mod_pubsub.erl:910 src/mod_stun_disco.erl:479
-#: src/mod_muc_room.erl:4965 src/mod_muc_room.erl:5101 src/mod_mix.erl:157
-#: src/mod_mix.erl:205
+#: src/mod_disco.erl:275 src/mod_jidprep.erl:114 src/mod_sic.erl:61
+#: src/mod_sic.erl:73 src/mod_stats.erl:54 src/mod_time.erl:53
+#: src/mod_version.erl:53 src/mod_last.erl:91 src/mod_last.erl:109
+#: src/mod_matrix_gw.erl:938 src/mod_matrix_gw.erl:957 src/mod_mix.erl:157
+#: src/mod_mix.erl:205 src/mod_proxy65_service.erl:148
+#: src/mod_proxy65_service.erl:165 src/mod_proxy65_service.erl:172
+#: src/mod_stun_disco.erl:479 src/mod_vcard.erl:215 src/mod_vcard.erl:258
+#: src/mod_muc.erl:702 src/mod_muc.erl:740 src/mod_muc.erl:782
+#: src/mod_muc.erl:802 src/mod_muc.erl:812 src/mod_muc_room.erl:4979
+#: src/mod_muc_room.erl:5115 src/mod_pubsub.erl:926 src/mod_pubsub.erl:945
+#: src/mod_pubsub.erl:984
 msgid "Value 'set' of 'type' attribute is not allowed"
 msgstr ""
 
@@ -2914,19 +2912,19 @@ msgstr "Virtuelle maskiner"
 msgid "Visitor"
 msgstr "Besøker"
 
-#: src/mod_muc_room.erl:1492
+#: src/mod_muc_room.erl:1493
 msgid "Visitors are not allowed to change their nicknames in this room"
 msgstr "Besøkende får ikke lov å endre kallenavn i dette rommet"
 
-#: src/mod_muc_room.erl:1169
+#: src/mod_muc_room.erl:1170
 msgid "Visitors are not allowed to send messages to all occupants"
 msgstr "Besøkende får ikke sende meldinger til alle deltakere"
 
-#: src/mod_muc_room.erl:5927
+#: src/mod_muc_room.erl:5941
 msgid "Voice request"
 msgstr "Stemmeforespørsel"
 
-#: src/mod_muc_room.erl:1353
+#: src/mod_muc_room.erl:1354
 msgid "Voice requests are disabled in this conference"
 msgstr "Stemmeforespørsler er blokkert i denne konferansen"
 
@@ -3013,7 +3011,7 @@ msgstr "Tillat brukere å sende private meldinger"
 msgid "Who may associate leaf nodes with a collection"
 msgstr ""
 
-#: src/mod_register_web.erl:612
+#: src/mod_register_web.erl:631
 msgid "Wrong parameters in the web formulary"
 msgstr ""
 
@@ -3052,7 +3050,7 @@ msgstr ""
 msgid "XMPP URI of Associated Publish-Subscribe Node"
 msgstr "ejabberd Publish-Subscribe modul"
 
-#: src/mod_muc_room.erl:1069
+#: src/mod_muc_room.erl:1070
 #, fuzzy
 msgid "You are being removed from the room because of a system shutdown"
 msgstr "har blitt kastet ut på grunn av at systemet avslutter"
@@ -3062,7 +3060,7 @@ msgstr "har blitt kastet ut på grunn av at systemet avslutter"
 msgid "You are not allowed to do this operation"
 msgstr "Det er ikke tillatt å sende private meldinger"
 
-#: src/mod_muc_room.erl:696 src/mod_muc_room.erl:707
+#: src/mod_muc_room.erl:697 src/mod_muc_room.erl:708
 #, fuzzy
 msgid "You are not allowed to send private messages"
 msgstr "Det er ikke tillatt å sende private meldinger"
@@ -3078,11 +3076,11 @@ msgid "You can later change your password using an XMPP client."
 msgstr "Du kan når som helst endre passordet via en XMPP klient."
 
 #: src/mod_antispam_rtbl_muc.erl:78 src/mod_muc_rtbl.erl:194
-#: src/mod_muc_room.erl:2552
+#: src/mod_muc_room.erl:2566
 msgid "You have been banned from this room"
 msgstr "Du har blitt bannlyst fra dette rommet."
 
-#: src/mod_muc_room.erl:2533
+#: src/mod_muc_room.erl:2547
 msgid "You have joined too many conferences"
 msgstr "Du har tilknyttet deg for mange konferanser"
 
@@ -3090,7 +3088,7 @@ msgstr "Du har tilknyttet deg for mange konferanser"
 msgid "You must fill in field \"Nickname\" in the form"
 msgstr "Du må fylle inn feltet «Kallenavn» i skjemaet"
 
-#: src/mod_register.erl:271
+#: src/mod_register.erl:290
 msgid "You need a client that supports x:data and CAPTCHA to register"
 msgstr "Du trenger en klient som støtter x:data og CAPTCHA for registrering"
 
@@ -3102,7 +3100,7 @@ msgstr "Du trenger en klient som støtter x:data for å registrere kallenavnet"
 msgid "You need an x:data capable client to search"
 msgstr "Du trenger en klient som støtter x:data for å søke"
 
-#: src/mod_pubsub.erl:1592
+#: src/mod_pubsub.erl:1666
 #, fuzzy
 msgid "You're not allowed to create nodes"
 msgstr "Det er ikke tillatt å sende private meldinger"
@@ -3161,7 +3159,7 @@ msgstr "ejabberd-MUC-modul"
 msgid "ejabberd Multicast service"
 msgstr "ejabberd-multikastingstjeneste"
 
-#: src/mod_pubsub.erl:1136
+#: src/mod_pubsub.erl:1210
 msgid "ejabberd Publish-Subscribe module"
 msgstr "ejabberd-Publish-Subscribe-modul"
 
@@ -3214,11 +3212,11 @@ msgstr "tar del i rommet"
 msgid "leaves the room"
 msgstr "forlater rommet"
 
-#: src/mod_muc_room.erl:5415
+#: src/mod_muc_room.erl:5429
 msgid "private, "
 msgstr "privat, "
 
-#: src/mod_muc_room.erl:6003
+#: src/mod_muc_room.erl:6017
 msgid "the password is"
 msgstr "passordet er"
 
@@ -3226,12 +3224,12 @@ msgstr "passordet er"
 msgid "vCard User Search"
 msgstr "vCard-brukersøk"
 
-#: src/mod_muc_room.erl:5996
+#: src/mod_muc_room.erl:6010
 #, fuzzy
 msgid "~s invites you to the room ~s"
 msgstr "~s inviterer deg til rommet ~s"
 
-#: src/mod_mam.erl:1925
+#: src/mod_mam.erl:1945
 msgid "~ts's MAM Archive"
 msgstr ""
 

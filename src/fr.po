@@ -45,7 +45,7 @@ msgstr "Une description du nœud"
 msgid "A friendly name for the node"
 msgstr "Un nom convivial pour le nœud"
 
-#: src/mod_muc_room.erl:2621
+#: src/mod_muc_room.erl:2635
 msgid "A password is required to enter this room"
 msgstr "Un mot de passe est nécessaire pour accéder à ce salon"
 
@@ -60,15 +60,15 @@ msgstr "Accepter"
 #: src/ejabberd_s2s.erl:345 src/mod_legacy_auth.erl:146
 #: src/mod_s2s_dialback.erl:331 src/ejabberd_c2s.erl:554
 #: src/ejabberd_c2s.erl:843 src/ejabberd_service.erl:242
-#: src/mod_configure.erl:188 src/mod_configure.erl:329
-#: src/mod_configure.erl:456 src/mod_configure.erl:791
-#: src/mod_configure.erl:1719 src/mod_http_upload.erl:858 src/mod_muc.erl:242
-#: src/mod_muc.erl:733 src/mod_multicast.erl:304
+#: src/mod_announce.erl:282 src/mod_announce.erl:297 src/mod_announce.erl:350
+#: src/mod_announce.erl:467 src/mod_announce.erl:890 src/mod_configure.erl:188
+#: src/mod_configure.erl:329 src/mod_configure.erl:456
+#: src/mod_configure.erl:791 src/mod_configure.erl:1719
+#: src/mod_http_upload.erl:858 src/mod_multicast.erl:304
 #: src/mod_proxy65_service.erl:197 src/mod_proxy65_service.erl:246
-#: src/mod_stun_disco.erl:506 src/mod_announce.erl:282 src/mod_announce.erl:297
-#: src/mod_announce.erl:350 src/mod_announce.erl:467 src/mod_announce.erl:890
-#: src/mod_invites.erl:892 src/mod_roster.erl:168 src/mod_register.erl:162
-#: src/mod_register.erl:337 src/mod_register.erl:448
+#: src/mod_roster.erl:168 src/mod_stun_disco.erl:506 src/mod_muc.erl:242
+#: src/mod_muc.erl:733 src/mod_invites.erl:888 src/mod_register.erl:181
+#: src/mod_register.erl:356 src/mod_register.erl:467
 msgid "Access denied by service policy"
 msgstr "L'accès au service est refusé"
 
@@ -76,11 +76,11 @@ msgstr "L'accès au service est refusé"
 msgid "Access model"
 msgstr "Modèle d’accès"
 
-#: src/mod_register_web.erl:604
+#: src/mod_register_web.erl:623
 msgid "Account doesn't exist"
 msgstr "Le compte n’existe pas"
 
-#: src/mod_register.erl:322
+#: src/mod_register.erl:341
 msgid "Account must be authenticated with current password"
 msgstr ""
 
@@ -109,7 +109,7 @@ msgstr "Administration"
 msgid "Administration of "
 msgstr "Administration de "
 
-#: src/mod_muc_room.erl:3451
+#: src/mod_muc_room.erl:3465
 msgid "Administrator privileges required"
 msgstr "Les droits d'administrateur sont nécessaires"
 
@@ -258,8 +258,8 @@ msgstr "Avril"
 msgid "Arguments"
 msgstr "Paramètres"
 
-#: src/mod_muc_room.erl:5005 src/mod_muc_room.erl:5143
-#: src/mod_muc_room.erl:5577
+#: src/mod_muc_room.erl:5019 src/mod_muc_room.erl:5157
+#: src/mod_muc_room.erl:5591
 msgid "Assign a hat to a user"
 msgstr "Attribuer un badge à un utilisateur"
 
@@ -271,11 +271,11 @@ msgstr "L’attribut « channel » est requis pour la requête"
 msgid "Attribute 'id' is mandatory for MIX messages"
 msgstr "L’attribut « id » est obligatoire pour les messages MIX"
 
-#: src/mod_pubsub.erl:1202
+#: src/mod_pubsub.erl:1276
 msgid "Attribute 'jid' is not allowed here"
 msgstr "L’attribut « jid » n’est pas autorisé ici"
 
-#: src/mod_pubsub.erl:1205
+#: src/mod_pubsub.erl:1279
 msgid "Attribute 'node' is not allowed here"
 msgstr "L’attribut « node » n’est pas autorisé ici"
 
@@ -287,7 +287,7 @@ msgstr "L’attribut « to » de la strophe qui a déclenché le défi"
 msgid "August"
 msgstr "Août"
 
-#: src/mod_pubsub.erl:1947
+#: src/mod_pubsub.erl:2021
 msgid "Automatic node creation is not enabled"
 msgstr "La creation implicite de nœud n'est pas disponible"
 
@@ -315,9 +315,9 @@ msgstr "Sauvegarde fichier sur "
 msgid "Bad format"
 msgstr "Mauvais format"
 
-#: src/mod_vcard_mnesia.erl:105 src/mod_vcard_mnesia.erl:119
 #: src/mod_vcard_sql.erl:233 src/mod_vcard_sql.erl:247
 #: src/mod_vcard_ldap.erl:338 src/mod_vcard_ldap.erl:351
+#: src/mod_vcard_mnesia.erl:105 src/mod_vcard_mnesia.erl:119
 msgid "Birthday"
 msgstr "Date d'anniversaire"
 
@@ -345,8 +345,8 @@ msgstr "La liste par défaut ne peut être supprimée"
 msgid "Challenge ID"
 msgstr "Identifiant du défi"
 
-#: src/mod_register_web.erl:205 src/mod_register_web.erl:382
-#: src/mod_register_web.erl:390 src/mod_register_web.erl:415
+#: src/mod_register_web.erl:205 src/mod_register_web.erl:401
+#: src/mod_register_web.erl:409 src/mod_register_web.erl:434
 msgid "Change Password"
 msgstr "Modifier le mot de passe"
 
@@ -355,11 +355,11 @@ msgstr "Modifier le mot de passe"
 msgid "Change User Password"
 msgstr "Changer le mot de passe de l'utilisateur"
 
-#: src/mod_register.erl:363
+#: src/mod_register.erl:382
 msgid "Changing password is not allowed"
 msgstr "La modification du mot de passe n'est pas autorisée"
 
-#: src/mod_muc_room.erl:3803
+#: src/mod_muc_room.erl:3817
 msgid "Changing role/affiliation is not allowed"
 msgstr "La modification role/affiliation n'est pas autorisée"
 
@@ -407,7 +407,7 @@ msgstr "Le salon de discussion est stoppé"
 msgid "Chatrooms"
 msgstr "Salons de discussion"
 
-#: src/mod_register.erl:260
+#: src/mod_register.erl:279
 msgid "Choose a username and password to register with this server"
 msgstr "Choisissez un nom d'utilisateur et un mot de passe pour ce serveur"
 
@@ -415,13 +415,13 @@ msgstr "Choisissez un nom d'utilisateur et un mot de passe pour ce serveur"
 msgid "Choose storage type of tables"
 msgstr "Choisissez un type de stockage pour les tables"
 
-#: src/mod_pubsub.erl:1419
+#: src/mod_pubsub.erl:1493
 msgid "Choose whether to approve this entity's subscription."
 msgstr "Choisissez d'approuver ou non l'abonnement de cette entité."
 
-#: src/mod_vcard_mnesia.erl:107 src/mod_vcard_mnesia.erl:121
 #: src/mod_vcard_sql.erl:235 src/mod_vcard_sql.erl:249
 #: src/mod_vcard_ldap.erl:340 src/mod_vcard_ldap.erl:353
+#: src/mod_vcard_mnesia.erl:107 src/mod_vcard_mnesia.erl:121
 msgid "City"
 msgstr "Ville"
 
@@ -436,12 +436,12 @@ msgid "Clustering"
 msgstr "Clustering"
 
 #: src/mod_adhoc.erl:78 src/mod_adhoc.erl:105 src/mod_adhoc.erl:121
-#: src/mod_adhoc.erl:137 src/mod_muc_room.erl:4986
+#: src/mod_adhoc.erl:137 src/mod_muc_room.erl:5000
 msgid "Commands"
 msgstr "Commandes"
 
-#: src/mod_muc.erl:651 src/mod_muc.erl:675 src/mod_muc_room.erl:286
-#: src/mod_muc_room.erl:297
+#: src/mod_muc.erl:651 src/mod_muc.erl:675 src/mod_muc_room.erl:287
+#: src/mod_muc_room.erl:298
 msgid "Conference room does not exist"
 msgstr "Le salon de discussion n'existe pas"
 
@@ -450,7 +450,7 @@ msgstr "Le salon de discussion n'existe pas"
 msgid "Configuration"
 msgstr "Configuration"
 
-#: src/mod_muc_room.erl:4274
+#: src/mod_muc_room.erl:4288
 msgid "Configuration of room ~s"
 msgstr "Configuration pour le salon ~s"
 
@@ -462,19 +462,19 @@ msgstr "Adresses de contact (normalement les administrateurs du salon)"
 msgid "Contacts"
 msgstr "Contacts"
 
-#: src/mod_vcard_mnesia.erl:106 src/mod_vcard_mnesia.erl:120
 #: src/mod_vcard_sql.erl:234 src/mod_vcard_sql.erl:248
 #: src/mod_vcard_ldap.erl:339 src/mod_vcard_ldap.erl:352
+#: src/mod_vcard_mnesia.erl:106 src/mod_vcard_mnesia.erl:120
 msgid "Country"
 msgstr "Pays"
 
-#: src/mod_invites.erl:660 src/mod_invites.erl:867
+#: src/mod_invites.erl:660 src/mod_invites.erl:863
 #: priv/mod_invites/client.html:2 priv/mod_invites/invite.html:2
 msgid "Create Account"
 msgstr "Créer un Compte"
 
-#: src/mod_muc_room.erl:5002 src/mod_muc_room.erl:5131
-#: src/mod_muc_room.erl:5542
+#: src/mod_muc_room.erl:5016 src/mod_muc_room.erl:5145
+#: src/mod_muc_room.erl:5556
 msgid "Create a Hat"
 msgstr "Créer un badge"
 
@@ -490,20 +490,19 @@ msgstr "Base de données"
 msgid "Database Tables Configuration at "
 msgstr "Configuration des tables de base de données sur "
 
+#: src/mod_privacy.erl:165 src/mod_privacy.erl:183 src/mod_privacy.erl:277
+#: src/mod_privacy.erl:293 src/mod_privacy.erl:326 src/mod_privacy.erl:343
 #: src/mod_carboncopy.erl:93 src/mod_last.erl:185 src/mod_offline.erl:344
-#: src/mod_offline.erl:735 src/mod_privacy.erl:165 src/mod_privacy.erl:183
-#: src/mod_privacy.erl:277 src/mod_privacy.erl:293 src/mod_privacy.erl:326
-#: src/mod_privacy.erl:343 src/mod_private.erl:195 src/mod_private.erl:202
-#: src/mod_vcard.erl:248 src/node_flat_sql.erl:809
-#: src/nodetree_tree_sql.erl:100 src/nodetree_tree_sql.erl:130
-#: src/nodetree_tree_sql.erl:144 src/nodetree_tree_sql.erl:321
-#: src/gen_iq_handler.erl:119 src/mod_mix_pam.erl:379 src/mod_muc.erl:824
-#: src/mod_muc.erl:1204 src/mod_proxy65_service.erl:242 src/mod_pubsub.erl:3844
-#: src/mod_pubsub.erl:3888 src/mod_pubsub.erl:3910 src/mod_pubsub.erl:3996
-#: src/mod_pubsub.erl:4215 src/mod_push.erl:301 src/mod_push.erl:319
-#: src/mod_mam.erl:977 src/mod_mam.erl:995 src/mod_mam.erl:1008
-#: src/mod_mam.erl:1406 src/mod_roster.erl:453 src/mod_mix.erl:660
-#: src/mod_register.erl:460
+#: src/mod_offline.erl:735 src/gen_iq_handler.erl:119 src/mod_mix.erl:660
+#: src/mod_mix_pam.erl:379 src/mod_proxy65_service.erl:242 src/mod_push.erl:301
+#: src/mod_push.erl:319 src/mod_roster.erl:453 src/mod_vcard.erl:248
+#: src/node_flat_sql.erl:809 src/nodetree_tree_sql.erl:100
+#: src/nodetree_tree_sql.erl:130 src/nodetree_tree_sql.erl:144
+#: src/nodetree_tree_sql.erl:321 src/mod_muc.erl:824 src/mod_muc.erl:1204
+#: src/mod_mam.erl:997 src/mod_mam.erl:1015 src/mod_mam.erl:1028
+#: src/mod_mam.erl:1426 src/mod_private.erl:195 src/mod_private.erl:202
+#: src/mod_pubsub.erl:3918 src/mod_pubsub.erl:3962 src/mod_pubsub.erl:3984
+#: src/mod_pubsub.erl:4070 src/mod_pubsub.erl:4289 src/mod_register.erl:479
 msgid "Database failure"
 msgstr "Échec sur la base de données"
 
@@ -539,8 +538,8 @@ msgstr "Envoyer les notifications d'événement"
 msgid "Deliver payloads with event notifications"
 msgstr "Inclure le contenu du message avec la notification"
 
-#: src/mod_muc_room.erl:5003 src/mod_muc_room.erl:5135
-#: src/mod_muc_room.erl:5563
+#: src/mod_muc_room.erl:5017 src/mod_muc_room.erl:5149
+#: src/mod_muc_room.erl:5577
 msgid "Destroy a Hat"
 msgstr "Détruire un badge"
 
@@ -582,13 +581,13 @@ msgstr "Spécifie dynamiquement un « réponse à » de l’item de l’édi
 msgid "Edit Properties"
 msgstr "Modifier les propriétés"
 
-#: src/mod_muc_room.erl:5929
+#: src/mod_muc_room.erl:5943
 msgid "Either approve or decline the voice request."
 msgstr "Accepter ou refuser la demande de voix."
 
-#: src/mod_vcard_mnesia.erl:108 src/mod_vcard_mnesia.erl:122
 #: src/mod_vcard_sql.erl:236 src/mod_vcard_sql.erl:250
 #: src/mod_vcard_ldap.erl:341 src/mod_vcard_ldap.erl:354
+#: src/mod_vcard_mnesia.erl:108 src/mod_vcard_mnesia.erl:122
 msgid "Email"
 msgstr "Courriel"
 
@@ -683,7 +682,7 @@ msgstr "Entrée FAQ"
 msgid "Failed to activate bytestream"
 msgstr "Échec d'activation de bytestream"
 
-#: src/mod_muc_room.erl:1378
+#: src/mod_muc_room.erl:1379
 msgid "Failed to extract JID from your voice request approval"
 msgstr "Échec d'extraction du JID dans la requête de voix"
 
@@ -695,13 +694,13 @@ msgstr "Échec d'association d'espace de nom vers un composant externe"
 msgid "Failed to parse HTTP response"
 msgstr "Échec de lecture de la réponse HTTP"
 
-#: src/mod_muc_room.erl:4422
+#: src/mod_muc_room.erl:4436
 msgid "Failed to process option '~s'"
 msgstr "Échec de traitement de l'option '~s'"
 
-#: src/mod_vcard_mnesia.erl:103 src/mod_vcard_mnesia.erl:117
 #: src/mod_vcard_sql.erl:231 src/mod_vcard_sql.erl:245
 #: src/mod_vcard_ldap.erl:336 src/mod_vcard_ldap.erl:349
+#: src/mod_vcard_mnesia.erl:103 src/mod_vcard_mnesia.erl:117
 #: _build/translations/lib/xmpp/src/muc_register.erl:522
 msgid "Family Name"
 msgstr "Nom de famille"
@@ -735,9 +734,9 @@ msgstr "Liste complète des administrateurs des salons"
 msgid "Full List of Room Owners"
 msgstr "Liste complète des propriétaires des salons"
 
-#: src/mod_vcard_mnesia.erl:100 src/mod_vcard_mnesia.erl:114
 #: src/mod_vcard_sql.erl:228 src/mod_vcard_sql.erl:242
 #: src/mod_vcard_ldap.erl:333 src/mod_vcard_ldap.erl:346
+#: src/mod_vcard_mnesia.erl:100 src/mod_vcard_mnesia.erl:114
 msgid "Full Name"
 msgstr "Nom complet"
 
@@ -781,7 +780,7 @@ msgstr "Récupérer le nombre d'utilisateurs en ligne"
 msgid "Get Number of Registered Users"
 msgstr "Récupérer le nombre d'utilisateurs enregistrés"
 
-#: src/mod_pubsub.erl:1065
+#: src/mod_pubsub.erl:1139
 msgid "Get Pending"
 msgstr "En attente"
 
@@ -821,31 +820,31 @@ msgstr "Hash calculé à partir de la liste des badges disponibles dans le salon
 msgid "Hash of the vCard-temp avatar of this room"
 msgstr ""
 
-#: src/mod_muc_room.erl:5532 src/mod_muc_room.erl:5546
-#: src/mod_muc_room.erl:5631
+#: src/mod_muc_room.erl:5546 src/mod_muc_room.erl:5560
+#: src/mod_muc_room.erl:5645
 msgid "Hat URI"
 msgstr ""
 
-#: src/mod_muc_room.erl:5536 src/mod_muc_room.erl:5554
-#: src/mod_muc_room.erl:5635
+#: src/mod_muc_room.erl:5550 src/mod_muc_room.erl:5568
+#: src/mod_muc_room.erl:5649
 msgid "Hat hue"
 msgstr ""
 
-#: src/mod_muc_room.erl:5534 src/mod_muc_room.erl:5550
-#: src/mod_muc_room.erl:5633
+#: src/mod_muc_room.erl:5548 src/mod_muc_room.erl:5564
+#: src/mod_muc_room.erl:5647
 msgid "Hat title"
 msgstr "Titre du badge"
 
-#: src/mod_muc_room.erl:5691
+#: src/mod_muc_room.erl:5705
 msgid "Hats limit exceeded"
 msgstr "La limite a été dépassée"
 
-#: src/mod_s2s_dialback.erl:333 src/mod_register_web.erl:602
-#: src/mod_invites.erl:1345
+#: src/mod_s2s_dialback.erl:333 src/mod_invites.erl:1347
+#: src/mod_register_web.erl:621
 msgid "Host unknown"
 msgstr "Serveur inconnu"
 
-#: src/mod_invites.erl:1347
+#: src/mod_invites.erl:1349
 msgid "Hostname invalid"
 msgstr ""
 
@@ -853,7 +852,7 @@ msgstr ""
 msgid "IP addresses"
 msgstr "Adresses IP"
 
-#: src/ejabberd_s2s_out.erl:272
+#: src/ejabberd_s2s_out.erl:273
 msgid "Idle connection"
 msgstr "Connexion inactive"
 
@@ -898,27 +897,26 @@ msgstr "Importer des utilisateurs depuis un fichier spool Jabberd 1.4 :"
 msgid "Improper domain part of 'from' attribute"
 msgstr "Le domaine de l'attribut 'from' est incorrect"
 
-#: src/mod_muc_room.erl:509
+#: src/mod_muc_room.erl:510
 msgid "Improper message type"
 msgstr "Mauvais type de message"
 
-#: src/ejabberd_captcha.erl:304 src/mod_invites_register.erl:308
-#: src/mod_muc_room.erl:5188 src/mod_register.erl:236
+#: src/ejabberd_captcha.erl:304 src/mod_invites_register.erl:306
+#: src/mod_muc_room.erl:5202 src/mod_register.erl:255
 msgid "Incorrect CAPTCHA submit"
 msgstr "Entrée CAPTCHA incorrecte"
 
-#: src/mod_vcard.erl:277 src/mod_muc.erl:1227 src/mod_pubsub.erl:1276
-#: src/mod_invites_register.erl:304 src/mod_muc_room.erl:4147
-#: src/mod_register.erl:232
+#: src/mod_vcard.erl:277 src/mod_muc.erl:1227 src/mod_invites_register.erl:302
+#: src/mod_muc_room.erl:4161 src/mod_pubsub.erl:1350 src/mod_register.erl:251
 msgid "Incorrect data form"
 msgstr "Formulaire incorrect"
 
-#: src/mod_register_web.erl:600 src/mod_muc_room.erl:2671
-#: src/mod_register.erl:187
+#: src/mod_muc_room.erl:2685 src/mod_register.erl:206
+#: src/mod_register_web.erl:619
 msgid "Incorrect password"
 msgstr "Mot de passe incorrect"
 
-#: src/mod_adhoc.erl:233 src/mod_muc_room.erl:5510
+#: src/mod_adhoc.erl:233 src/mod_muc_room.erl:5524
 msgid "Incorrect value of 'action' attribute"
 msgstr "Valeur de l'attribut 'action' incorrecte"
 
@@ -956,15 +954,15 @@ msgstr "L'attribut 'from' du message transféré est incorrect"
 msgid "Invalid 'previd' value"
 msgstr "Valeur 'previd' invalide"
 
-#: src/mod_muc_room.erl:5038
+#: src/mod_muc_room.erl:5052
 msgid "Invalid node name"
 msgstr "Nom de nœud invalide"
 
-#: src/mod_muc_room.erl:5974
+#: src/mod_muc_room.erl:5988
 msgid "Invitations are not allowed in this conference"
 msgstr "Les invitations ne sont pas autorisées dans ce salon"
 
-#: src/mod_invites.erl:656 src/mod_invites.erl:869
+#: src/mod_invites.erl:656 src/mod_invites.erl:865
 msgid "Invite User"
 msgstr "Inviter un Utilisateur"
 
@@ -974,7 +972,7 @@ msgstr "Inviter un Utilisateur"
 msgid "Invites"
 msgstr "Inviter un Utilisateur"
 
-#: src/mod_muc_room.erl:482 src/mod_muc_room.erl:645 src/mod_muc_room.erl:1555
+#: src/mod_muc_room.erl:483 src/mod_muc_room.erl:646 src/mod_muc_room.erl:1556
 msgid ""
 "It is not allowed to send error messages to the room. The participant (~s) "
 "has sent an error message (~s) and got kicked from the room"
@@ -982,16 +980,16 @@ msgstr ""
 "L'envoyer de messages d'erreur au salon n'est pas autorisé. Le participant "
 "(~s) à envoyé un message d'erreur (~s) et à été expulsé du salon"
 
-#: src/mod_muc_room.erl:659
+#: src/mod_muc_room.erl:660
 msgid "It is not allowed to send private messages of type \"groupchat\""
 msgstr ""
 "Il n'est pas permis d'envoyer des messages privés de type \"groupchat\""
 
-#: src/mod_muc_room.erl:493
+#: src/mod_muc_room.erl:494
 msgid "It is not allowed to send private messages to the conference"
 msgstr "Il n'est pas permis d'envoyer des messages privés à la conférence"
 
-#: src/mod_mam.erl:1402
+#: src/mod_mam.erl:1422
 #, fuzzy
 msgid "Item Not Found"
 msgstr "Nœud non trouvé"
@@ -1004,15 +1002,15 @@ msgstr ""
 msgid "JID normalization failed"
 msgstr "Échec de la normalisation JID"
 
-#: src/mod_vcard_mnesia.erl:113 src/mod_vcard_sql.erl:241
-#: src/mod_configure.erl:1071 src/mod_configure.erl:1088
-#: src/mod_configure.erl:1097 src/mod_configure.erl:1106
-#: src/mod_configure.erl:1116 src/mod_configure.erl:1126
-#: src/mod_configure.erl:1140 src/mod_configure.erl:1150
-#: src/mod_configure.erl:1159 src/mod_configure.erl:1575
-#: src/mod_configure.erl:1607 src/mod_configure.erl:1632
-#: src/mod_muc_admin.erl:1170 src/mod_muc_room.erl:5581
-#: src/mod_muc_room.erl:5599 src/mod_muc_room.erl:5629
+#: src/mod_vcard_sql.erl:241 src/mod_configure.erl:1071
+#: src/mod_configure.erl:1088 src/mod_configure.erl:1097
+#: src/mod_configure.erl:1106 src/mod_configure.erl:1116
+#: src/mod_configure.erl:1126 src/mod_configure.erl:1140
+#: src/mod_configure.erl:1150 src/mod_configure.erl:1159
+#: src/mod_configure.erl:1575 src/mod_configure.erl:1607
+#: src/mod_configure.erl:1632 src/mod_vcard_mnesia.erl:113
+#: src/mod_muc_admin.erl:1170 src/mod_muc_room.erl:5595
+#: src/mod_muc_room.erl:5613 src/mod_muc_room.erl:5643
 msgid "Jabber ID"
 msgstr "Jabber ID"
 
@@ -1065,8 +1063,8 @@ msgid ""
 "Least significant bits of SHA-256 hash of text should equal hexadecimal label"
 msgstr ""
 
-#: src/mod_muc_room.erl:5004 src/mod_muc_room.erl:5139
-#: src/mod_muc_room.erl:5529
+#: src/mod_muc_room.erl:5018 src/mod_muc_room.erl:5153
+#: src/mod_muc_room.erl:5543
 msgid "List of Hats"
 msgstr "Liste des badges"
 
@@ -1074,8 +1072,8 @@ msgstr "Liste des badges"
 msgid "List of stanza ids to retrieve"
 msgstr ""
 
-#: src/mod_muc_room.erl:5007 src/mod_muc_room.erl:5151
-#: src/mod_muc_room.erl:5626
+#: src/mod_muc_room.erl:5021 src/mod_muc_room.erl:5165
+#: src/mod_muc_room.erl:5640
 msgid "List users with hats"
 msgstr "Liste des utilisateurs avec des chapeaux"
 
@@ -1087,7 +1085,7 @@ msgstr "Déconnecté"
 msgid "Logging"
 msgstr ""
 
-#: src/mod_mam.erl:981
+#: src/mod_mam.erl:1001
 msgid "MAM preference modification denied by service policy"
 msgstr "Modification des préférences MAM refusée par la politique de service"
 
@@ -1126,7 +1124,7 @@ msgstr "Rendre le salon persistant"
 msgid "Make room public searchable"
 msgstr "Rendre le salon public"
 
-#: src/mod_register.erl:446
+#: src/mod_register.erl:465
 msgid "Malformed username"
 msgstr "Nom d'utilisateur invalide"
 
@@ -1160,7 +1158,7 @@ msgstr "Nombre maximal d'occupants"
 msgid "Maximum file size"
 msgstr "Taille maximale du fichier"
 
-#: src/mod_invites.erl:1349 src/mod_invites_http.erl:678
+#: src/mod_invites_http.erl:678 src/mod_invites.erl:1351
 msgid "Maximum number of invites reached"
 msgstr "Nombre maximal d'invitations atteint"
 
@@ -1176,7 +1174,7 @@ msgstr "Mai"
 msgid "Members are allowed to invite others"
 msgstr "Les membres sont autorisés à inviter d'autres personnes."
 
-#: src/mod_muc_room.erl:2555
+#: src/mod_muc_room.erl:2569
 msgid "Membership is required to enter this room"
 msgstr "Vous devez être membre pour accèder à ce salon"
 
@@ -1193,8 +1191,8 @@ msgstr ""
 msgid "Mere Availability in XMPP (No Show Value)"
 msgstr "Disponible sur XMPP (sans valeur affichée)"
 
-#: src/mod_configure.erl:1024 src/mod_configure.erl:1064
-#: src/mod_announce.erl:573
+#: src/mod_announce.erl:573 src/mod_configure.erl:1024
+#: src/mod_configure.erl:1064
 msgid "Message body"
 msgstr "Corps du message"
 
@@ -1216,9 +1214,9 @@ msgstr "Messages de type titre"
 msgid "Messages of type normal"
 msgstr "Messages de type normal"
 
-#: src/mod_vcard_mnesia.erl:102 src/mod_vcard_mnesia.erl:116
 #: src/mod_vcard_sql.erl:230 src/mod_vcard_sql.erl:244
 #: src/mod_vcard_ldap.erl:335 src/mod_vcard_ldap.erl:348
+#: src/mod_vcard_mnesia.erl:102 src/mod_vcard_mnesia.erl:116
 msgid "Middle Name"
 msgstr "Autre nom"
 
@@ -1230,8 +1228,8 @@ msgstr "Intervalle minimum entre les demandes de 'voice' (en secondes)"
 msgid "Moderator"
 msgstr "Modérateur"
 
-#: src/mod_muc_room.erl:3459 src/mod_muc_room.erl:5242
-#: src/mod_muc_room.erl:5298 src/mod_muc_room.erl:5356
+#: src/mod_muc_room.erl:3473 src/mod_muc_room.erl:5256
+#: src/mod_muc_room.erl:5312 src/mod_muc_room.erl:5370
 msgid "Moderator privileges required"
 msgstr "Les droits de modérateur sont nécessaires"
 
@@ -1263,8 +1261,8 @@ msgstr "Les multiples éléments <item/> ne sont pas autorisés avec RFC6121"
 msgid "NOT FOUND"
 msgstr "NON TROUVÉ"
 
-#: src/mod_vcard_mnesia.erl:101 src/mod_vcard_mnesia.erl:115
 #: src/mod_vcard_sql.erl:229 src/mod_vcard_sql.erl:243
+#: src/mod_vcard_mnesia.erl:101 src/mod_vcard_mnesia.erl:115
 msgid "Name"
 msgstr "Nom"
 
@@ -1277,11 +1275,11 @@ msgstr "Langue naturelle pour les discussions en salle"
 msgid "Natural-Language Room Name"
 msgstr "Nom de la salle en langue naturelle"
 
-#: src/mod_muc_room.erl:3729
+#: src/mod_muc_room.erl:3743
 msgid "Neither 'jid' nor 'nick' attribute found"
 msgstr "Attribut 'jid' ou 'nick' absent"
 
-#: src/mod_muc_room.erl:3441 src/mod_muc_room.erl:3734
+#: src/mod_muc_room.erl:3455 src/mod_muc_room.erl:3748
 msgid "Neither 'role' nor 'affiliation' attribute found"
 msgstr "Attribut 'role' ou 'affiliation' absent"
 
@@ -1291,13 +1289,13 @@ msgstr "Attribut 'role' ou 'affiliation' absent"
 msgid "Never"
 msgstr "Jamais"
 
-#: src/mod_register_web.erl:406
+#: src/mod_register_web.erl:425
 msgid "New Password:"
 msgstr "Nouveau mot de passe :"
 
-#: src/mod_vcard_mnesia.erl:104 src/mod_vcard_mnesia.erl:118
 #: src/mod_vcard_sql.erl:232 src/mod_vcard_sql.erl:246
 #: src/mod_vcard_ldap.erl:337 src/mod_vcard_ldap.erl:350
+#: src/mod_vcard_mnesia.erl:104 src/mod_vcard_mnesia.erl:118
 #: _build/translations/lib/xmpp/src/muc_register.erl:536
 #: _build/translations/lib/xmpp/src/muc_request.erl:405
 msgid "Nickname"
@@ -1307,20 +1305,20 @@ msgstr "Pseudo"
 msgid "Nickname Registration at "
 msgstr "Enregistrement d'un pseudo sur "
 
-#: src/mod_muc_room.erl:1508 src/mod_muc_room.erl:2576
-#: src/mod_muc_room.erl:5265
+#: src/mod_muc_room.erl:1509 src/mod_muc_room.erl:2590
+#: src/mod_muc_room.erl:5279
 msgid "Nickname can't be empty"
 msgstr "Le pseudonyme ne peut être laissé vide"
 
-#: src/mod_muc_room.erl:3746
+#: src/mod_muc_room.erl:3760
 msgid "Nickname ~s does not exist in the room"
 msgstr "Le pseudo ~s n'existe pas dans ce salon"
 
-#: src/mod_muc_room.erl:4170
+#: src/mod_muc_room.erl:4184
 msgid "No 'affiliation' attribute found"
 msgstr "Attribut 'affiliation' absent"
 
-#: src/mod_muc_room.erl:3423
+#: src/mod_muc_room.erl:3437
 msgid "No 'item' element found"
 msgstr "Aucun élément 'item' trouvé"
 
@@ -1328,7 +1326,7 @@ msgstr "Aucun élément 'item' trouvé"
 msgid "No 'password' found in data form"
 msgstr "Entrée 'password' absente du formulaire"
 
-#: src/mod_register.erl:192
+#: src/mod_register.erl:211
 msgid "No 'password' found in this query"
 msgstr "L'élément 'password' est absent de la requête"
 
@@ -1338,7 +1336,7 @@ msgstr "L'élément 'password' est absent de la requête"
 msgid "No 'path' found in data form"
 msgstr "Entrée 'path' absente du formulaire"
 
-#: src/mod_muc_room.erl:5970
+#: src/mod_muc_room.erl:5984
 msgid "No 'to' attribute found in the invitation"
 msgstr "L'élément 'to' est absent de l'invitation"
 
@@ -1366,15 +1364,15 @@ msgstr "Aucune ressource disponible"
 msgid "No body provided for announce message"
 msgstr "Pas de corps de message pour l'annonce"
 
-#: src/gen_iq_handler.erl:90 src/mod_muc_room.erl:1402
+#: src/gen_iq_handler.erl:90 src/mod_muc_room.erl:1403
 msgid "No child elements found"
 msgstr "Aucun élément enfant trouvé"
 
-#: src/mod_pubsub.erl:1265
+#: src/mod_pubsub.erl:1339
 msgid "No data form found"
 msgstr "Formulaire non trouvé"
 
-#: src/mod_disco.erl:168 src/mod_vcard.erl:303 src/mod_mam.erl:718
+#: src/mod_disco.erl:168 src/mod_vcard.erl:303 src/mod_mam.erl:738
 msgid "No features available"
 msgstr "Aucune fonctionalité disponible"
 
@@ -1390,26 +1388,27 @@ msgstr "Aucune activité précédente trouvée"
 msgid "No items found in this query"
 msgstr "Aucun item trouvé dans cette requête"
 
-#: src/mod_muc_room.erl:4292
+#: src/mod_muc_room.erl:4306
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1997
 msgid "No limit"
 msgstr "Pas de limite"
 
-#: src/mod_jidprep.erl:141 src/mod_matrix_gw.erl:952 src/mod_matrix_gw.erl:966
-#: src/mod_offline.erl:356 src/mod_privacy.erl:147 src/mod_privacy.erl:264
-#: src/ejabberd_captcha.erl:314 src/gen_iq_handler.erl:83
-#: src/mod_blocking.erl:93 src/mod_blocking.erl:111 src/mod_http_upload.erl:828
-#: src/mod_mix_pam.erl:374 src/mod_muc.erl:272 src/mod_muc.erl:705
+#: src/mod_jidprep.erl:141 src/mod_privacy.erl:147 src/mod_privacy.erl:264
+#: src/mod_offline.erl:356 src/gen_iq_handler.erl:83
+#: src/mod_http_upload.erl:828 src/mod_matrix_gw.erl:952
+#: src/mod_matrix_gw.erl:966 src/mod_mix.erl:680 src/mod_mix_pam.erl:374
+#: src/mod_roster.erl:188 src/mod_stun_disco.erl:482 src/mod_blocking.erl:93
+#: src/mod_blocking.erl:111 src/mod_muc.erl:272 src/mod_muc.erl:705
 #: src/mod_muc.erl:777 src/mod_muc.erl:797 src/mod_muc.erl:828
-#: src/mod_stun_disco.erl:482 src/mod_roster.erl:188 src/mod_mix.erl:680
+#: src/ejabberd_captcha.erl:314
 msgid "No module is handling this query"
 msgstr "Aucun module ne supporte cette requête"
 
-#: src/mod_pubsub.erl:1631
+#: src/mod_pubsub.erl:1705
 msgid "No node specified"
 msgstr "Nœud non spécifié"
 
-#: src/mod_pubsub.erl:1508
+#: src/mod_pubsub.erl:1582
 msgid "No pending subscriptions found"
 msgstr "Aucune demande d'abonnement trouvée"
 
@@ -1459,12 +1458,12 @@ msgstr "Ce nœud existe déjà"
 msgid "Node index not found"
 msgstr "Index de nœud non trouvé"
 
-#: src/mod_matrix_gw.erl:950 src/mod_matrix_gw.erl:964 src/nodetree_tree.erl:77
-#: src/nodetree_tree.erl:83 src/nodetree_tree_sql.erl:132
-#: src/nodetree_tree_sql.erl:146 src/mod_muc.erl:775 src/mod_muc.erl:1083
-#: src/ejabberd_web_admin.erl:644 src/mod_muc_room.erl:4988
-#: src/mod_muc_room.erl:5022 src/mod_muc_room.erl:5153
-#: src/mod_muc_room.erl:5171 src/mod_muc_room.erl:5175
+#: src/nodetree_tree.erl:77 src/nodetree_tree.erl:83 src/mod_matrix_gw.erl:950
+#: src/mod_matrix_gw.erl:964 src/nodetree_tree_sql.erl:132
+#: src/nodetree_tree_sql.erl:146 src/ejabberd_web_admin.erl:644
+#: src/mod_muc.erl:775 src/mod_muc.erl:1083 src/mod_muc_room.erl:5002
+#: src/mod_muc_room.erl:5036 src/mod_muc_room.erl:5167
+#: src/mod_muc_room.erl:5185 src/mod_muc_room.erl:5189
 msgid "Node not found"
 msgstr "Nœud non trouvé"
 
@@ -1488,7 +1487,7 @@ msgstr "Aucun"
 msgid "Not Found"
 msgstr "Nœud non trouvé"
 
-#: src/mod_register.erl:456
+#: src/mod_register.erl:475
 msgid "Not allowed"
 msgstr "Non autorisé"
 
@@ -1571,7 +1570,7 @@ msgstr "Les occupants peuvent consulter les informations des autres"
 msgid "October"
 msgstr "Octobre"
 
-#: src/mod_register_web.erl:402
+#: src/mod_register_web.erl:421
 msgid "Old Password:"
 msgstr "Ancien mot de passe :"
 
@@ -1592,7 +1591,7 @@ msgstr "Seul le tag <enable/> ou <disable/> est autorisé"
 msgid "Only <list/> element is allowed in this query"
 msgstr "Seul l'élément <list/> est autorisé dans cette requête"
 
-#: src/mod_muc_room.erl:3569 src/mod_muc_room.erl:3815
+#: src/mod_muc_room.erl:3583 src/mod_muc_room.erl:3829
 msgid "Only a user, a component or a local service can be a room owner"
 msgstr ""
 
@@ -1607,11 +1606,11 @@ msgstr ""
 msgid "Only deliver notifications to available users"
 msgstr "Envoyer les notifications uniquement aux utilisateurs disponibles"
 
-#: src/mod_mam.erl:666
+#: src/mod_mam.erl:686
 msgid "Only members may query archives of this room"
 msgstr "Seuls les membres peuvent accéder aux archives de ce salon"
 
-#: src/mod_muc_room.erl:1157
+#: src/mod_muc_room.erl:1158
 msgid ""
 "Only moderators and participants are allowed to change the subject in this "
 "room"
@@ -1619,23 +1618,23 @@ msgstr ""
 "Seuls les modérateurs et les participants peuvent changer le sujet dans ce "
 "salon"
 
-#: src/mod_muc_room.erl:1162
+#: src/mod_muc_room.erl:1163
 msgid "Only moderators are allowed to change the subject in this room"
 msgstr "Seuls les modérateurs peuvent changer le sujet dans ce salon"
 
-#: src/mod_muc_room.erl:5885
+#: src/mod_muc_room.erl:5899
 msgid "Only moderators are allowed to retract messages"
 msgstr "Seuls les modérateurs peuvent rétracter des messages"
 
-#: src/mod_muc_room.erl:1385
+#: src/mod_muc_room.erl:1386
 msgid "Only moderators can approve voice requests"
 msgstr "Seuls les modérateurs peuvent accépter les requêtes voix"
 
-#: src/mod_muc_room.erl:702 src/mod_muc_room.erl:1176 src/mod_muc_room.erl:6048
+#: src/mod_muc_room.erl:703 src/mod_muc_room.erl:1177 src/mod_muc_room.erl:6062
 msgid "Only occupants are allowed to send messages to the conference"
 msgstr "Seuls les occupants peuvent envoyer des messages à la conférence"
 
-#: src/mod_muc_room.erl:752
+#: src/mod_muc_room.erl:753
 msgid "Only occupants are allowed to send queries to the conference"
 msgstr ""
 "Seuls les occupants sont autorisés à envoyer des requêtes à la conférence"
@@ -1671,15 +1670,15 @@ msgstr ""
 msgid "Only those on a whitelist may subscribe and retrieve items"
 msgstr ""
 
-#: src/mod_vcard_mnesia.erl:109 src/mod_vcard_mnesia.erl:123
 #: src/mod_vcard_sql.erl:237 src/mod_vcard_sql.erl:251
 #: src/mod_vcard_ldap.erl:342 src/mod_vcard_ldap.erl:355
+#: src/mod_vcard_mnesia.erl:109 src/mod_vcard_mnesia.erl:123
 msgid "Organization Name"
 msgstr "Nom de l'organisation"
 
-#: src/mod_vcard_mnesia.erl:110 src/mod_vcard_mnesia.erl:124
 #: src/mod_vcard_sql.erl:238 src/mod_vcard_sql.erl:252
 #: src/mod_vcard_ldap.erl:343 src/mod_vcard_ldap.erl:356
+#: src/mod_vcard_mnesia.erl:110 src/mod_vcard_mnesia.erl:124
 msgid "Organization Unit"
 msgstr "Unité de l'organisation"
 
@@ -1691,11 +1690,11 @@ msgstr "Autres modules disponibles :"
 msgid "Outgoing s2s Connections"
 msgstr "Connexions s2s sortantes"
 
-#: src/mod_pubsub.erl:1384 src/mod_pubsub.erl:1479 src/mod_pubsub.erl:1653
-#: src/mod_pubsub.erl:2262 src/mod_pubsub.erl:2340 src/mod_pubsub.erl:2550
-#: src/mod_pubsub.erl:2644 src/mod_pubsub.erl:3363 src/mod_pubsub.erl:3530
-#: src/mod_muc_room.erl:4117 src/mod_muc_room.erl:4162
-#: src/mod_muc_room.erl:5218 src/mod_mix.erl:685
+#: src/mod_mix.erl:685 src/mod_muc_room.erl:4131 src/mod_muc_room.erl:4176
+#: src/mod_muc_room.erl:5232 src/mod_pubsub.erl:1458 src/mod_pubsub.erl:1553
+#: src/mod_pubsub.erl:1727 src/mod_pubsub.erl:2336 src/mod_pubsub.erl:2414
+#: src/mod_pubsub.erl:2624 src/mod_pubsub.erl:2718 src/mod_pubsub.erl:3437
+#: src/mod_pubsub.erl:3604
 msgid "Owner privileges required"
 msgstr "Les droits de propriétaire sont nécessaires"
 
@@ -1715,7 +1714,7 @@ msgstr "ID du participant"
 
 #: src/mod_configure.erl:1075 src/mod_configure.erl:1130
 #: src/mod_configure.erl:1762 src/mod_muc_log.erl:855
-#: src/ejabberd_oauth.erl:556 src/mod_register.erl:278
+#: src/ejabberd_oauth.erl:556 src/mod_register.erl:297
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2227
 #: priv/mod_invites/index.html:66 priv/mod_invites/register.html:46
 #: priv/mod_invites/register_success.html:70
@@ -1729,7 +1728,7 @@ msgstr "Mot de passe"
 msgid "Password Verification"
 msgstr "Vérification du mot de passe"
 
-#: src/mod_register_web.erl:289 src/mod_register_web.erl:410
+#: src/mod_register_web.erl:289 src/mod_register_web.erl:429
 msgid "Password Verification:"
 msgstr "Vérification du mot de passe :"
 
@@ -1738,7 +1737,7 @@ msgstr "Vérification du mot de passe :"
 msgid "Password invalid"
 msgstr "Mot de passe ~b"
 
-#: src/mod_register_web.erl:266 src/mod_register_web.erl:514
+#: src/mod_register_web.erl:266 src/mod_register_web.erl:533
 msgid "Password:"
 msgstr "Mot de passe :"
 
@@ -1785,7 +1784,7 @@ msgstr ""
 "Ces options sauvegardent uniquement la base de données interne Mnesia. Si "
 "vous utilisez le module ODBC vous devez sauvegarde votre base SQL séparément."
 
-#: src/mod_muc_room.erl:1346
+#: src/mod_muc_room.erl:1347
 msgid "Please, wait for a while before sending new voice request"
 msgstr "Attendez un moment avant de re-lancer une requête de voix"
 
@@ -1821,7 +1820,7 @@ msgstr "Session précédente introuvable"
 msgid "Previous session timed out"
 msgstr "La session précédente a expiré"
 
-#: src/mod_pubsub.erl:1416
+#: src/mod_pubsub.erl:1490
 msgid "PubSub subscriber request"
 msgstr "Demande d'abonnement PubSub"
 
@@ -1833,7 +1832,7 @@ msgstr "Public"
 msgid "Publish model"
 msgstr "Modèle de publication"
 
-#: src/mod_pubsub.erl:4633
+#: src/mod_pubsub.erl:4708
 msgid "Publish-Subscribe"
 msgstr "Publication-Abonnement"
 
@@ -1846,15 +1845,15 @@ msgstr "Purger tous les items lorsque publieur est hors-ligne"
 msgid "Push record not found"
 msgstr "Enregistrement non trouvé"
 
-#: src/mod_muc_room.erl:757
+#: src/mod_muc_room.erl:758
 msgid "Queries to the conference members are not allowed in this room"
 msgstr ""
 "Les requêtes sur les membres de la conférence ne sont pas autorisé dans ce "
 "salon"
 
-#: src/mod_disco.erl:269 src/mod_disco.erl:326 src/mod_offline.erl:323
-#: src/mod_privacy.erl:125 src/mod_private.erl:210 src/mod_sic.erl:70
-#: src/mod_blocking.erl:86 src/mod_mix_pam.erl:369 src/mod_roster.erl:137
+#: src/mod_disco.erl:269 src/mod_disco.erl:326 src/mod_privacy.erl:125
+#: src/mod_sic.erl:70 src/mod_offline.erl:323 src/mod_mix_pam.erl:369
+#: src/mod_roster.erl:137 src/mod_blocking.erl:86 src/mod_private.erl:210
 msgid "Query to another users is forbidden"
 msgstr "Requête vers un autre utilisateur interdite"
 
@@ -1891,7 +1890,7 @@ msgstr "Recevoir les notifications des nouveaux éléments uniquement"
 msgid "Receive notification of new nodes only"
 msgstr "Recevoir les notifications de tous les nouveaux nœuds descendants"
 
-#: src/mod_muc_room.erl:666 src/mod_muc_room.erl:723
+#: src/mod_muc_room.erl:667 src/mod_muc_room.erl:724
 msgid "Recipient is not in the conference room"
 msgstr "Le destinataire n'est pas dans la conférence"
 
@@ -1912,8 +1911,8 @@ msgstr "Copie distante"
 msgid "Remove User"
 msgstr "Supprimer l'utilisateur"
 
-#: src/mod_muc_room.erl:5006 src/mod_muc_room.erl:5147
-#: src/mod_muc_room.erl:5595
+#: src/mod_muc_room.erl:5020 src/mod_muc_room.erl:5161
+#: src/mod_muc_room.erl:5609
 msgid "Remove a hat from a user"
 msgstr "Retirer un chapeau d'un utilisateur"
 
@@ -1921,12 +1920,12 @@ msgstr "Retirer un chapeau d'un utilisateur"
 msgid "Replaced by new connection"
 msgstr "Remplacé par une nouvelle connexion"
 
-#: src/mod_mix_pam.erl:350 src/mod_muc_room.erl:284 src/mod_muc_room.erl:293
-#: src/mod_muc_room.erl:1038
+#: src/mod_mix_pam.erl:350 src/mod_muc_room.erl:285 src/mod_muc_room.erl:294
+#: src/mod_muc_room.erl:1039
 msgid "Request has timed out"
 msgstr "La demande a expiré"
 
-#: src/mod_muc_room.erl:907 src/mod_muc_room.erl:922
+#: src/mod_muc_room.erl:908 src/mod_muc_room.erl:923
 msgid "Request is ignored"
 msgstr "La demande est ignorée"
 
@@ -2002,7 +2001,7 @@ msgstr "La création de salons est interdite par le service"
 msgid "Room description"
 msgstr "Description du salon"
 
-#: src/mod_muc_room.erl:1073
+#: src/mod_muc_room.erl:1074
 msgid "Room terminates"
 msgstr "Fermeture du salon"
 
@@ -2057,8 +2056,8 @@ msgstr "Rechercher des utilisateurs "
 msgid "Send announcement to all online users"
 msgstr "Envoyer l'annonce à tous les utilisateurs en ligne"
 
-#: src/mod_configure.erl:1017 src/mod_configure.erl:1057
-#: src/mod_announce.erl:660
+#: src/mod_announce.erl:660 src/mod_configure.erl:1017
+#: src/mod_configure.erl:1057
 msgid "Send announcement to all online users on all hosts"
 msgstr ""
 "Envoyer l'annonce à tous les utilisateurs en ligne sur tous les serveurs"
@@ -2075,8 +2074,8 @@ msgstr "Envoyer une annonce à tous les utilisateurs de tous les domaines"
 msgid "September"
 msgstr "Septembre"
 
-#: src/mod_register_web.erl:263 src/mod_register_web.erl:399
-#: src/mod_register_web.erl:511
+#: src/mod_register_web.erl:263 src/mod_register_web.erl:418
+#: src/mod_register_web.erl:530
 msgid "Server:"
 msgstr "Serveur :"
 
@@ -2152,7 +2151,7 @@ msgstr "Définir le modèle de publication"
 msgid "Stanza ID"
 msgstr "Identifiant Stanza"
 
-#: src/mod_muc_room.erl:5918
+#: src/mod_muc_room.erl:5932
 msgid "Stanza id is not valid"
 msgstr "L'identifiant de Stanza n'est pas valide."
 
@@ -2182,12 +2181,12 @@ msgstr "La gestion des flux est déjà activée"
 msgid "Stream management is not enabled"
 msgstr ""
 
-#: src/mod_configure.erl:1021 src/mod_configure.erl:1061
-#: src/mod_announce.erl:569
+#: src/mod_announce.erl:569 src/mod_configure.erl:1021
+#: src/mod_configure.erl:1061
 msgid "Subject"
 msgstr "Sujet"
 
-#: src/ejabberd_web_admin.erl:1034 src/ext_mod.erl:1139
+#: src/ext_mod.erl:1139 src/ejabberd_web_admin.erl:1034
 msgid "Submitted"
 msgstr "Soumis"
 
@@ -2209,7 +2208,7 @@ msgid ""
 "items"
 msgstr ""
 
-#: src/mod_muc_room.erl:5229
+#: src/mod_muc_room.erl:5243
 msgid "Subscriptions are not allowed"
 msgstr "Les abonnement ne sont pas autorisés"
 
@@ -2233,13 +2232,13 @@ msgstr "Texte associé à une vidéo"
 msgid "Text associated with speech"
 msgstr "Texte associé au discours"
 
-#: src/mod_muc_room.erl:1499 src/mod_muc_room.erl:2565
-#: src/mod_muc_room.erl:5255
+#: src/mod_muc_room.erl:1500 src/mod_muc_room.erl:2579
+#: src/mod_muc_room.erl:5269
 msgid "That nickname is already in use by another occupant"
 msgstr "Le pseudo est déjà utilisé par un autre occupant"
 
-#: src/mod_muc.erl:1201 src/mod_muc_room.erl:1511 src/mod_muc_room.erl:2579
-#: src/mod_muc_room.erl:5269
+#: src/mod_muc.erl:1201 src/mod_muc_room.erl:1512 src/mod_muc_room.erl:2593
+#: src/mod_muc_room.erl:5283
 msgid "That nickname is registered by another person"
 msgstr "Le pseudo est enregistré par une autre personne"
 
@@ -2248,8 +2247,8 @@ msgid "The CAPTCHA is valid."
 msgstr "Le CAPTCHA est valide."
 
 #: src/mod_block_strangers.erl:157 src/ejabberd_captcha.erl:307
-#: src/mod_invites_register.erl:311 src/mod_muc_room.erl:1017
-#: src/mod_muc_room.erl:5191 src/mod_register.erl:239
+#: src/mod_invites_register.erl:309 src/mod_muc_room.erl:1018
+#: src/mod_muc_room.erl:5205 src/mod_register.erl:258
 msgid "The CAPTCHA verification has failed"
 msgstr "La vérification du CAPTCHA a échoué"
 
@@ -2294,11 +2293,11 @@ msgid ""
 "using a generic Data Forms rendering engine"
 msgstr ""
 
-#: src/mod_register_web.erl:598
+#: src/mod_register_web.erl:617
 msgid "The account already exists"
 msgstr "Le compte existe déjà"
 
-#: src/mod_register_web.erl:606
+#: src/mod_register_web.erl:625
 msgid "The account was not unregistered"
 msgstr "Le compte n’a pas été désinscrit"
 
@@ -2306,7 +2305,7 @@ msgstr "Le compte n’a pas été désinscrit"
 msgid "The body text of the last received message"
 msgstr "Le corps du texte du dernier message reçu"
 
-#: src/mod_register_web.erl:596
+#: src/mod_register_web.erl:615
 msgid "The captcha you entered is wrong"
 msgstr "Le captcha que vous avez saisi est erroné"
 
@@ -2330,7 +2329,7 @@ msgstr "La date à laquelle le nœud a été créé"
 msgid "The default language of the node"
 msgstr "La langue par défaut du nœud"
 
-#: src/mod_muc_room.erl:567 src/mod_muc_room.erl:572
+#: src/mod_muc_room.erl:568 src/mod_muc_room.erl:573
 msgid "The feature requested is not supported by the conference"
 msgstr "La demande de fonctionalité n'est pas supportée par la conférence"
 
@@ -2401,11 +2400,11 @@ msgstr "Le nombre d’enregistrés au nœud"
 msgid "The number of unread or undelivered messages"
 msgstr "Le nombre de messages non lus ou non remis"
 
-#: src/mod_register.erl:454
+#: src/mod_register.erl:473
 msgid "The password contains unacceptable characters"
 msgstr "Le mot de passe contient des caractères non-acceptables"
 
-#: src/mod_register.erl:452
+#: src/mod_register.erl:471
 msgid "The password is too weak"
 msgstr "Le mot de passe est trop faible"
 
@@ -2413,11 +2412,11 @@ msgstr "Le mot de passe est trop faible"
 msgid "The password of your XMPP account was successfully changed."
 msgstr "Le mot de passe de votre compte XMPP a été modifié avec succès."
 
-#: src/mod_register_web.erl:608
+#: src/mod_register_web.erl:627
 msgid "The password was not changed"
 msgstr "Le mot de passe n’a pas été modifié"
 
-#: src/mod_register_web.erl:610
+#: src/mod_register_web.erl:629
 msgid "The passwords are different"
 msgstr "Les mots de passe sont différents"
 
@@ -2425,7 +2424,7 @@ msgstr "Les mots de passe sont différents"
 msgid "The presence states for which an entity wants to receive notifications"
 msgstr ""
 
-#: src/mod_vcard.erl:241 src/mod_register.erl:204
+#: src/mod_vcard.erl:241 src/mod_register.erl:223
 msgid "The query is only allowed from local users"
 msgstr "La requête n'est autorisé qu'aux utilisateurs locaux"
 
@@ -2433,8 +2432,8 @@ msgstr "La requête n'est autorisé qu'aux utilisateurs locaux"
 msgid "The query must not contain <item/> elements"
 msgstr "La requête ne doit pas contenir d'élément <item/>"
 
-#: src/mod_muc_room.erl:5567 src/mod_muc_room.erl:5585
-#: src/mod_muc_room.erl:5603
+#: src/mod_muc_room.erl:5581 src/mod_muc_room.erl:5599
+#: src/mod_muc_room.erl:5617
 msgid "The role"
 msgstr ""
 
@@ -2463,7 +2462,7 @@ msgstr ""
 msgid "The subscription identifier associated with the subscription request"
 msgstr "L’identificateur d’abonnement associé à la demande d’abonnement"
 
-#: src/mod_invites_register.erl:213
+#: src/mod_invites_register.erl:211
 msgid "The token provided is either invalid or expired."
 msgstr ""
 
@@ -2495,7 +2494,7 @@ msgstr ""
 "Prière de lire avec attention les instructions pour remplir correctement ces "
 "champs."
 
-#: src/mod_register_web.erl:501
+#: src/mod_register_web.erl:520
 msgid "This page allows to unregister an XMPP account in this XMPP server."
 msgstr ""
 "Cette page permet de désenregistrer un compte XMPP sur ce serveur XMPP."
@@ -2520,7 +2519,7 @@ msgstr "Délais"
 msgid "Timed out waiting for stream resumption"
 msgstr "Expiration du délai d’attente pour la reprise du flux"
 
-#: src/mod_register.erl:265
+#: src/mod_register.erl:284
 msgid "To register, visit ~s"
 msgstr "Pour vous enregistrer, visitez ~s"
 
@@ -2540,7 +2539,7 @@ msgstr ""
 "Trop (~p) d'authentification ont échoué pour cette adresse IP (~s). "
 "L'adresse sera débloquée à ~s UTC"
 
-#: src/mod_muc_room.erl:3428 src/mod_muc_room.erl:4176
+#: src/mod_muc_room.erl:3442 src/mod_muc_room.erl:4190
 msgid "Too many <item/> elements"
 msgstr "Trop d'éléments <item/>"
 
@@ -2548,8 +2547,8 @@ msgstr "Trop d'éléments <item/>"
 msgid "Too many <list/> elements"
 msgstr "Trop d'éléments <list/>"
 
-#: src/mod_block_strangers.erl:134 src/mod_muc_room.erl:2652
-#: src/mod_register.erl:295
+#: src/mod_block_strangers.erl:134 src/mod_muc_room.erl:2666
+#: src/mod_register.erl:314
 msgid "Too many CAPTCHA requests"
 msgstr "Trop de requêtes CAPTCHA"
 
@@ -2557,7 +2556,7 @@ msgstr "Trop de requêtes CAPTCHA"
 msgid "Too many active bytestreams"
 msgstr "Trop de flux SOCKS5 actifs"
 
-#: src/gen_iq_handler.erl:91 src/mod_muc_room.erl:1404
+#: src/gen_iq_handler.erl:91 src/mod_muc_room.erl:1405
 #, fuzzy
 msgid "Too many child elements"
 msgstr "Trop d'éléments <item/>"
@@ -2570,11 +2569,11 @@ msgstr "Trop de champs de récepteurs ont été spécifiés"
 msgid "Too many unacked stanzas"
 msgstr "Trop de stanzas sans accusé de réception (ack)"
 
-#: src/mod_muc_room.erl:2524
+#: src/mod_muc_room.erl:2538
 msgid "Too many users in this conference"
 msgstr "Trop d'utilisateurs dans cette conférence"
 
-#: src/mod_muc_room.erl:422
+#: src/mod_muc_room.erl:423
 msgid "Traffic rate limit is exceeded"
 msgstr "La limite de trafic a été dépassée"
 
@@ -2586,8 +2585,8 @@ msgstr "Mardi"
 msgid "URL for Archived Discussion Logs"
 msgstr "URL des journaux de discussion archivés"
 
-#: src/mod_block_strangers.erl:138 src/mod_muc_room.erl:2661
-#: src/mod_register.erl:299
+#: src/mod_block_strangers.erl:138 src/mod_muc_room.erl:2675
+#: src/mod_register.erl:318
 msgid "Unable to generate a CAPTCHA"
 msgstr "Impossible de générer le CAPTCHA"
 
@@ -2599,12 +2598,12 @@ msgstr "Impossible d'enregistrer la route sur un domaine locale existant"
 msgid "Unauthorized"
 msgstr "Non autorisé"
 
-#: src/mod_configure.erl:852 src/mod_configure.erl:1737
-#: src/mod_adhoc_api.erl:349 src/mod_announce.erl:538
+#: src/mod_adhoc_api.erl:349 src/mod_announce.erl:538 src/mod_configure.erl:852
+#: src/mod_configure.erl:1737
 msgid "Unexpected action"
 msgstr "Action inattendu"
 
-#: src/mod_register.erl:462
+#: src/mod_register.erl:481
 msgid "Unexpected error condition: ~p"
 msgstr "Condition d’erreur inattendue : ~p"
 
@@ -2612,16 +2611,16 @@ msgstr "Condition d’erreur inattendue : ~p"
 msgid "Uninstall"
 msgstr "Désinstaller"
 
-#: src/mod_register_web.erl:519
+#: src/mod_register_web.erl:538
 msgid "Unregister"
 msgstr "Désinscrire"
 
-#: src/mod_register_web.erl:208 src/mod_register_web.erl:491
-#: src/mod_register_web.erl:499
+#: src/mod_register_web.erl:208 src/mod_register_web.erl:510
+#: src/mod_register_web.erl:518
 msgid "Unregister an XMPP account"
 msgstr "Annuler l’enregistrement d’un compte XMPP"
 
-#: src/mod_mam.erl:1020
+#: src/mod_mam.erl:1040
 msgid "Unsupported <index/> element"
 msgstr "Elément <index/> non supporté"
 
@@ -2655,8 +2654,8 @@ msgstr "La demande de fonctionalité n'est pas supportée par la conférence"
 msgid "Upgrade"
 msgstr "Mise à niveau"
 
-#: src/mod_vcard_mnesia.erl:99 src/mod_vcard_sql.erl:227
-#: src/mod_vcard_ldap.erl:332 src/mod_register.erl:274
+#: src/mod_vcard_sql.erl:227 src/mod_vcard_ldap.erl:332
+#: src/mod_vcard_mnesia.erl:99 src/mod_register.erl:293
 msgid "User"
 msgstr "Utilisateur"
 
@@ -2673,7 +2672,7 @@ msgstr "JID de l'utilisateur"
 msgid "User Management"
 msgstr "Gestion des utilisateurs"
 
-#: src/mod_invites.erl:1353 src/mod_register.erl:458
+#: src/mod_invites.erl:1355 src/mod_register.erl:477
 msgid "User already exists"
 msgstr "L'utilisateur existe déjà"
 
@@ -2717,18 +2716,18 @@ msgstr "Le mot de passe contient des caractères non-acceptables"
 msgid "Username exists already"
 msgstr "Utilisateur supprimé"
 
-#: src/mod_invites.erl:1343
+#: src/mod_invites.erl:1345
 #, fuzzy
 msgid "Username invalid"
 msgstr "Nom d'utilisateur :"
 
-#: src/mod_invites.erl:1351 src/mod_invites_http.erl:684
+#: src/mod_invites_http.erl:684 src/mod_invites.erl:1353
 #, fuzzy
 msgid "Username is reserved"
 msgstr "Utilisateur supprimé"
 
-#: src/mod_register_web.erl:251 src/mod_register_web.erl:395
-#: src/mod_register_web.erl:507
+#: src/mod_register_web.erl:251 src/mod_register_web.erl:414
+#: src/mod_register_web.erl:526
 msgid "Username:"
 msgstr "Nom d'utilisateur :"
 
@@ -2741,30 +2740,29 @@ msgstr "Utilisateurs"
 msgid "Users Last Activity"
 msgstr "Dernière activité des utilisateurs"
 
-#: src/mod_register.erl:450
+#: src/mod_register.erl:469
 msgid "Users are not allowed to register accounts so quickly"
 msgstr ""
 "Les utilisateurs ne sont pas autorisés à enregistrer des comptes si "
 "rapidement"
 
-#: src/mod_carboncopy.erl:100 src/ejabberd_captcha.erl:311
-#: src/mod_pubsub.erl:928 src/mod_push.erl:286 src/mod_muc_room.erl:5181
-#: src/mod_muc_room.erl:5360
+#: src/mod_carboncopy.erl:100 src/mod_push.erl:286 src/ejabberd_captcha.erl:311
+#: src/mod_muc_room.erl:5195 src/mod_muc_room.erl:5374 src/mod_pubsub.erl:1002
 msgid "Value 'get' of 'type' attribute is not allowed"
 msgstr "La valeur de l'attribut 'type' ne peut être 'get'"
 
 #: src/mod_disco.erl:101 src/mod_disco.erl:117 src/mod_disco.erl:223
-#: src/mod_disco.erl:275 src/mod_jidprep.erl:114 src/mod_last.erl:91
-#: src/mod_last.erl:109 src/mod_matrix_gw.erl:938 src/mod_matrix_gw.erl:957
-#: src/mod_sic.erl:61 src/mod_sic.erl:73 src/mod_stats.erl:54
-#: src/mod_time.erl:53 src/mod_vcard.erl:215 src/mod_vcard.erl:258
-#: src/mod_version.erl:53 src/mod_muc.erl:702 src/mod_muc.erl:740
-#: src/mod_muc.erl:782 src/mod_muc.erl:802 src/mod_muc.erl:812
-#: src/mod_proxy65_service.erl:148 src/mod_proxy65_service.erl:165
-#: src/mod_proxy65_service.erl:172 src/mod_pubsub.erl:852
-#: src/mod_pubsub.erl:871 src/mod_pubsub.erl:910 src/mod_stun_disco.erl:479
-#: src/mod_muc_room.erl:4965 src/mod_muc_room.erl:5101 src/mod_mix.erl:157
-#: src/mod_mix.erl:205
+#: src/mod_disco.erl:275 src/mod_jidprep.erl:114 src/mod_sic.erl:61
+#: src/mod_sic.erl:73 src/mod_stats.erl:54 src/mod_time.erl:53
+#: src/mod_version.erl:53 src/mod_last.erl:91 src/mod_last.erl:109
+#: src/mod_matrix_gw.erl:938 src/mod_matrix_gw.erl:957 src/mod_mix.erl:157
+#: src/mod_mix.erl:205 src/mod_proxy65_service.erl:148
+#: src/mod_proxy65_service.erl:165 src/mod_proxy65_service.erl:172
+#: src/mod_stun_disco.erl:479 src/mod_vcard.erl:215 src/mod_vcard.erl:258
+#: src/mod_muc.erl:702 src/mod_muc.erl:740 src/mod_muc.erl:782
+#: src/mod_muc.erl:802 src/mod_muc.erl:812 src/mod_muc_room.erl:4979
+#: src/mod_muc_room.erl:5115 src/mod_pubsub.erl:926 src/mod_pubsub.erl:945
+#: src/mod_pubsub.erl:984
 msgid "Value 'set' of 'type' attribute is not allowed"
 msgstr "La valeur de l'attribut 'type' ne peut être 'set'"
 
@@ -2793,21 +2791,21 @@ msgstr "Serveurs virtuels"
 msgid "Visitor"
 msgstr "Visiteur"
 
-#: src/mod_muc_room.erl:1492
+#: src/mod_muc_room.erl:1493
 msgid "Visitors are not allowed to change their nicknames in this room"
 msgstr "Les visiteurs ne sont pas autorisés à changer de pseudo dans ce salon"
 
-#: src/mod_muc_room.erl:1169
+#: src/mod_muc_room.erl:1170
 msgid "Visitors are not allowed to send messages to all occupants"
 msgstr ""
 "Les visiteurs ne sont pas autorisés à envoyer des messages à tout les "
 "occupants"
 
-#: src/mod_muc_room.erl:5927
+#: src/mod_muc_room.erl:5941
 msgid "Voice request"
 msgstr "Demande de voix"
 
-#: src/mod_muc_room.erl:1353
+#: src/mod_muc_room.erl:1354
 msgid "Voice requests are disabled in this conference"
 msgstr "Les demandes de voix sont désactivées dans cette conférence"
 
@@ -2890,7 +2888,7 @@ msgstr "Qui peut envoyer des messages privés"
 msgid "Who may associate leaf nodes with a collection"
 msgstr ""
 
-#: src/mod_register_web.erl:612
+#: src/mod_register_web.erl:631
 msgid "Wrong parameters in the web formulary"
 msgstr "Paramètres erronés dans le formulaire Web"
 
@@ -2928,7 +2926,7 @@ msgstr ""
 msgid "XMPP URI of Associated Publish-Subscribe Node"
 msgstr "Module Publish-Subscribe d'ejabberd"
 
-#: src/mod_muc_room.erl:1069
+#: src/mod_muc_room.erl:1070
 msgid "You are being removed from the room because of a system shutdown"
 msgstr ""
 "Vous avez été éjecté du salon de discussion en raison de l'arrêt du système"
@@ -2938,7 +2936,7 @@ msgstr ""
 msgid "You are not allowed to do this operation"
 msgstr "Vous n'êtes pas autorisé à envoyer des messages privés"
 
-#: src/mod_muc_room.erl:696 src/mod_muc_room.erl:707
+#: src/mod_muc_room.erl:697 src/mod_muc_room.erl:708
 msgid "You are not allowed to send private messages"
 msgstr "Vous n'êtes pas autorisé à envoyer des messages privés"
 
@@ -2953,11 +2951,11 @@ msgstr ""
 "XMPP."
 
 #: src/mod_antispam_rtbl_muc.erl:78 src/mod_muc_rtbl.erl:194
-#: src/mod_muc_room.erl:2552
+#: src/mod_muc_room.erl:2566
 msgid "You have been banned from this room"
 msgstr "Vous avez été exclus de ce salon"
 
-#: src/mod_muc_room.erl:2533
+#: src/mod_muc_room.erl:2547
 msgid "You have joined too many conferences"
 msgstr "Vous avec rejoint trop de conférences"
 
@@ -2965,7 +2963,7 @@ msgstr "Vous avec rejoint trop de conférences"
 msgid "You must fill in field \"Nickname\" in the form"
 msgstr "Vous devez préciser le champ \"pseudo\" dans le formulaire"
 
-#: src/mod_register.erl:271
+#: src/mod_register.erl:290
 msgid "You need a client that supports x:data and CAPTCHA to register"
 msgstr ""
 "Vous avez besoin d'un client prenant en charge x:data et CAPTCHA pour "
@@ -2982,7 +2980,7 @@ msgid "You need an x:data capable client to search"
 msgstr ""
 "Vous avez besoin d'un client supportant x:data pour faire une recherche"
 
-#: src/mod_pubsub.erl:1592
+#: src/mod_pubsub.erl:1666
 msgid "You're not allowed to create nodes"
 msgstr "Vous n'êtes pas autorisé à créer des nœuds"
 
@@ -3037,7 +3035,7 @@ msgstr "Module MUC ejabberd"
 msgid "ejabberd Multicast service"
 msgstr "Service de Multidiffusion d'ejabberd"
 
-#: src/mod_pubsub.erl:1136
+#: src/mod_pubsub.erl:1210
 msgid "ejabberd Publish-Subscribe module"
 msgstr "Module Publish-Subscribe d'ejabberd"
 
@@ -3085,11 +3083,11 @@ msgstr "rejoint le salon"
 msgid "leaves the room"
 msgstr "quitte le salon"
 
-#: src/mod_muc_room.erl:5415
+#: src/mod_muc_room.erl:5429
 msgid "private, "
 msgstr "privé, "
 
-#: src/mod_muc_room.erl:6003
+#: src/mod_muc_room.erl:6017
 msgid "the password is"
 msgstr "le mot de passe est"
 
@@ -3097,11 +3095,11 @@ msgstr "le mot de passe est"
 msgid "vCard User Search"
 msgstr "Recherche dans l'annnuaire"
 
-#: src/mod_muc_room.erl:5996
+#: src/mod_muc_room.erl:6010
 msgid "~s invites you to the room ~s"
 msgstr "~s vous a invité dans le salon de discussion ~s"
 
-#: src/mod_mam.erl:1925
+#: src/mod_mam.erl:1945
 msgid "~ts's MAM Archive"
 msgstr ""
 

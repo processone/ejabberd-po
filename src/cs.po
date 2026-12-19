@@ -49,7 +49,7 @@ msgstr "Popis uzlu"
 msgid "A friendly name for the node"
 msgstr "Přívětivé jméno pro uzel"
 
-#: src/mod_muc_room.erl:2621
+#: src/mod_muc_room.erl:2635
 msgid "A password is required to enter this room"
 msgstr "Pro vstup do místnosti musíte zadat heslo"
 
@@ -64,15 +64,15 @@ msgstr "Přijmout"
 #: src/ejabberd_s2s.erl:345 src/mod_legacy_auth.erl:146
 #: src/mod_s2s_dialback.erl:331 src/ejabberd_c2s.erl:554
 #: src/ejabberd_c2s.erl:843 src/ejabberd_service.erl:242
-#: src/mod_configure.erl:188 src/mod_configure.erl:329
-#: src/mod_configure.erl:456 src/mod_configure.erl:791
-#: src/mod_configure.erl:1719 src/mod_http_upload.erl:858 src/mod_muc.erl:242
-#: src/mod_muc.erl:733 src/mod_multicast.erl:304
+#: src/mod_announce.erl:282 src/mod_announce.erl:297 src/mod_announce.erl:350
+#: src/mod_announce.erl:467 src/mod_announce.erl:890 src/mod_configure.erl:188
+#: src/mod_configure.erl:329 src/mod_configure.erl:456
+#: src/mod_configure.erl:791 src/mod_configure.erl:1719
+#: src/mod_http_upload.erl:858 src/mod_multicast.erl:304
 #: src/mod_proxy65_service.erl:197 src/mod_proxy65_service.erl:246
-#: src/mod_stun_disco.erl:506 src/mod_announce.erl:282 src/mod_announce.erl:297
-#: src/mod_announce.erl:350 src/mod_announce.erl:467 src/mod_announce.erl:890
-#: src/mod_invites.erl:892 src/mod_roster.erl:168 src/mod_register.erl:162
-#: src/mod_register.erl:337 src/mod_register.erl:448
+#: src/mod_roster.erl:168 src/mod_stun_disco.erl:506 src/mod_muc.erl:242
+#: src/mod_muc.erl:733 src/mod_invites.erl:888 src/mod_register.erl:181
+#: src/mod_register.erl:356 src/mod_register.erl:467
 msgid "Access denied by service policy"
 msgstr "Přístup byl zamítnut nastavením služby"
 
@@ -81,12 +81,12 @@ msgstr "Přístup byl zamítnut nastavením služby"
 msgid "Access model"
 msgstr "Pravidla přístupů"
 
-#: src/mod_register_web.erl:604
+#: src/mod_register_web.erl:623
 #, fuzzy
 msgid "Account doesn't exist"
 msgstr "Místnost neexistuje"
 
-#: src/mod_register.erl:322
+#: src/mod_register.erl:341
 msgid "Account must be authenticated with current password"
 msgstr ""
 
@@ -115,7 +115,7 @@ msgstr "Administrace"
 msgid "Administration of "
 msgstr "Administrace "
 
-#: src/mod_muc_room.erl:3451
+#: src/mod_muc_room.erl:3465
 msgid "Administrator privileges required"
 msgstr "Potřebujete práva administrátora"
 
@@ -259,8 +259,8 @@ msgstr ". dubna"
 msgid "Arguments"
 msgstr "Oznámení"
 
-#: src/mod_muc_room.erl:5005 src/mod_muc_room.erl:5143
-#: src/mod_muc_room.erl:5577
+#: src/mod_muc_room.erl:5019 src/mod_muc_room.erl:5157
+#: src/mod_muc_room.erl:5591
 msgid "Assign a hat to a user"
 msgstr ""
 
@@ -272,11 +272,11 @@ msgstr ""
 msgid "Attribute 'id' is mandatory for MIX messages"
 msgstr ""
 
-#: src/mod_pubsub.erl:1202
+#: src/mod_pubsub.erl:1276
 msgid "Attribute 'jid' is not allowed here"
 msgstr ""
 
-#: src/mod_pubsub.erl:1205
+#: src/mod_pubsub.erl:1279
 msgid "Attribute 'node' is not allowed here"
 msgstr ""
 
@@ -288,7 +288,7 @@ msgstr ""
 msgid "August"
 msgstr ". srpna"
 
-#: src/mod_pubsub.erl:1947
+#: src/mod_pubsub.erl:2021
 msgid "Automatic node creation is not enabled"
 msgstr "Automatické vytváření uzlů není povoleno"
 
@@ -316,9 +316,9 @@ msgstr "Záloha do souboru na "
 msgid "Bad format"
 msgstr "Nesprávný formát"
 
-#: src/mod_vcard_mnesia.erl:105 src/mod_vcard_mnesia.erl:119
 #: src/mod_vcard_sql.erl:233 src/mod_vcard_sql.erl:247
 #: src/mod_vcard_ldap.erl:338 src/mod_vcard_ldap.erl:351
+#: src/mod_vcard_mnesia.erl:105 src/mod_vcard_mnesia.erl:119
 msgid "Birthday"
 msgstr "Datum narození"
 
@@ -346,8 +346,8 @@ msgstr "Výchozí seznam nelze odebrat"
 msgid "Challenge ID"
 msgstr ""
 
-#: src/mod_register_web.erl:205 src/mod_register_web.erl:382
-#: src/mod_register_web.erl:390 src/mod_register_web.erl:415
+#: src/mod_register_web.erl:205 src/mod_register_web.erl:401
+#: src/mod_register_web.erl:409 src/mod_register_web.erl:434
 msgid "Change Password"
 msgstr "Změnit heslo"
 
@@ -356,11 +356,11 @@ msgstr "Změnit heslo"
 msgid "Change User Password"
 msgstr "Změnit heslo uživatele"
 
-#: src/mod_register.erl:363
+#: src/mod_register.erl:382
 msgid "Changing password is not allowed"
 msgstr "Změna hesla není povolena"
 
-#: src/mod_muc_room.erl:3803
+#: src/mod_muc_room.erl:3817
 msgid "Changing role/affiliation is not allowed"
 msgstr "Změna role/příslušnosti není povolena"
 
@@ -410,7 +410,7 @@ msgstr "Místnost zastavena"
 msgid "Chatrooms"
 msgstr "Místnosti"
 
-#: src/mod_register.erl:260
+#: src/mod_register.erl:279
 msgid "Choose a username and password to register with this server"
 msgstr "Zadejte jméno uživatele a heslo pro registraci na tomto serveru"
 
@@ -418,13 +418,13 @@ msgstr "Zadejte jméno uživatele a heslo pro registraci na tomto serveru"
 msgid "Choose storage type of tables"
 msgstr "Vyberte typ úložiště pro tabulky"
 
-#: src/mod_pubsub.erl:1419
+#: src/mod_pubsub.erl:1493
 msgid "Choose whether to approve this entity's subscription."
 msgstr "Zvolte, zda chcete schválit odebírání touto entitou."
 
-#: src/mod_vcard_mnesia.erl:107 src/mod_vcard_mnesia.erl:121
 #: src/mod_vcard_sql.erl:235 src/mod_vcard_sql.erl:249
 #: src/mod_vcard_ldap.erl:340 src/mod_vcard_ldap.erl:353
+#: src/mod_vcard_mnesia.erl:107 src/mod_vcard_mnesia.erl:121
 msgid "City"
 msgstr "Město"
 
@@ -437,12 +437,12 @@ msgid "Clustering"
 msgstr ""
 
 #: src/mod_adhoc.erl:78 src/mod_adhoc.erl:105 src/mod_adhoc.erl:121
-#: src/mod_adhoc.erl:137 src/mod_muc_room.erl:4986
+#: src/mod_adhoc.erl:137 src/mod_muc_room.erl:5000
 msgid "Commands"
 msgstr "Příkazy"
 
-#: src/mod_muc.erl:651 src/mod_muc.erl:675 src/mod_muc_room.erl:286
-#: src/mod_muc_room.erl:297
+#: src/mod_muc.erl:651 src/mod_muc.erl:675 src/mod_muc_room.erl:287
+#: src/mod_muc_room.erl:298
 msgid "Conference room does not exist"
 msgstr "Místnost neexistuje"
 
@@ -451,7 +451,7 @@ msgstr "Místnost neexistuje"
 msgid "Configuration"
 msgstr "Konfigurace"
 
-#: src/mod_muc_room.erl:4274
+#: src/mod_muc_room.erl:4288
 msgid "Configuration of room ~s"
 msgstr "Konfigurace místnosti ~s"
 
@@ -463,19 +463,19 @@ msgstr ""
 msgid "Contacts"
 msgstr ""
 
-#: src/mod_vcard_mnesia.erl:106 src/mod_vcard_mnesia.erl:120
 #: src/mod_vcard_sql.erl:234 src/mod_vcard_sql.erl:248
 #: src/mod_vcard_ldap.erl:339 src/mod_vcard_ldap.erl:352
+#: src/mod_vcard_mnesia.erl:106 src/mod_vcard_mnesia.erl:120
 msgid "Country"
 msgstr "Země"
 
-#: src/mod_invites.erl:660 src/mod_invites.erl:867
+#: src/mod_invites.erl:660 src/mod_invites.erl:863
 #: priv/mod_invites/client.html:2 priv/mod_invites/invite.html:2
 msgid "Create Account"
 msgstr ""
 
-#: src/mod_muc_room.erl:5002 src/mod_muc_room.erl:5131
-#: src/mod_muc_room.erl:5542
+#: src/mod_muc_room.erl:5016 src/mod_muc_room.erl:5145
+#: src/mod_muc_room.erl:5556
 msgid "Create a Hat"
 msgstr ""
 
@@ -491,20 +491,19 @@ msgstr "Databáze"
 msgid "Database Tables Configuration at "
 msgstr "Konfigurace databázových tabulek "
 
+#: src/mod_privacy.erl:165 src/mod_privacy.erl:183 src/mod_privacy.erl:277
+#: src/mod_privacy.erl:293 src/mod_privacy.erl:326 src/mod_privacy.erl:343
 #: src/mod_carboncopy.erl:93 src/mod_last.erl:185 src/mod_offline.erl:344
-#: src/mod_offline.erl:735 src/mod_privacy.erl:165 src/mod_privacy.erl:183
-#: src/mod_privacy.erl:277 src/mod_privacy.erl:293 src/mod_privacy.erl:326
-#: src/mod_privacy.erl:343 src/mod_private.erl:195 src/mod_private.erl:202
-#: src/mod_vcard.erl:248 src/node_flat_sql.erl:809
-#: src/nodetree_tree_sql.erl:100 src/nodetree_tree_sql.erl:130
-#: src/nodetree_tree_sql.erl:144 src/nodetree_tree_sql.erl:321
-#: src/gen_iq_handler.erl:119 src/mod_mix_pam.erl:379 src/mod_muc.erl:824
-#: src/mod_muc.erl:1204 src/mod_proxy65_service.erl:242 src/mod_pubsub.erl:3844
-#: src/mod_pubsub.erl:3888 src/mod_pubsub.erl:3910 src/mod_pubsub.erl:3996
-#: src/mod_pubsub.erl:4215 src/mod_push.erl:301 src/mod_push.erl:319
-#: src/mod_mam.erl:977 src/mod_mam.erl:995 src/mod_mam.erl:1008
-#: src/mod_mam.erl:1406 src/mod_roster.erl:453 src/mod_mix.erl:660
-#: src/mod_register.erl:460
+#: src/mod_offline.erl:735 src/gen_iq_handler.erl:119 src/mod_mix.erl:660
+#: src/mod_mix_pam.erl:379 src/mod_proxy65_service.erl:242 src/mod_push.erl:301
+#: src/mod_push.erl:319 src/mod_roster.erl:453 src/mod_vcard.erl:248
+#: src/node_flat_sql.erl:809 src/nodetree_tree_sql.erl:100
+#: src/nodetree_tree_sql.erl:130 src/nodetree_tree_sql.erl:144
+#: src/nodetree_tree_sql.erl:321 src/mod_muc.erl:824 src/mod_muc.erl:1204
+#: src/mod_mam.erl:997 src/mod_mam.erl:1015 src/mod_mam.erl:1028
+#: src/mod_mam.erl:1426 src/mod_private.erl:195 src/mod_private.erl:202
+#: src/mod_pubsub.erl:3918 src/mod_pubsub.erl:3962 src/mod_pubsub.erl:3984
+#: src/mod_pubsub.erl:4070 src/mod_pubsub.erl:4289 src/mod_register.erl:479
 msgid "Database failure"
 msgstr "Chyba databáze"
 
@@ -540,8 +539,8 @@ msgstr "Doručovat upozornění na události"
 msgid "Deliver payloads with event notifications"
 msgstr "Doručovat náklad s upozorněním na událost"
 
-#: src/mod_muc_room.erl:5003 src/mod_muc_room.erl:5135
-#: src/mod_muc_room.erl:5563
+#: src/mod_muc_room.erl:5017 src/mod_muc_room.erl:5149
+#: src/mod_muc_room.erl:5577
 msgid "Destroy a Hat"
 msgstr ""
 
@@ -584,13 +583,13 @@ msgstr ""
 msgid "Edit Properties"
 msgstr "Upravit vlastnosti"
 
-#: src/mod_muc_room.erl:5929
+#: src/mod_muc_room.erl:5943
 msgid "Either approve or decline the voice request."
 msgstr "Povolit nebo odmítnout voice žádost."
 
-#: src/mod_vcard_mnesia.erl:108 src/mod_vcard_mnesia.erl:122
 #: src/mod_vcard_sql.erl:236 src/mod_vcard_sql.erl:250
 #: src/mod_vcard_ldap.erl:341 src/mod_vcard_ldap.erl:354
+#: src/mod_vcard_mnesia.erl:108 src/mod_vcard_mnesia.erl:122
 msgid "Email"
 msgstr "E-mail"
 
@@ -683,7 +682,7 @@ msgstr ""
 msgid "Failed to activate bytestream"
 msgstr "Chyba při aktivaci bytestreamu"
 
-#: src/mod_muc_room.erl:1378
+#: src/mod_muc_room.erl:1379
 msgid "Failed to extract JID from your voice request approval"
 msgstr "Došlo k chybě při získávání Jabber ID z vaší žádosti o voice práva"
 
@@ -695,13 +694,13 @@ msgstr "Chyba při mapování namespace pro externí komponentu"
 msgid "Failed to parse HTTP response"
 msgstr "Chyba parsování HTTP odpovědi"
 
-#: src/mod_muc_room.erl:4422
+#: src/mod_muc_room.erl:4436
 msgid "Failed to process option '~s'"
 msgstr "Chyba při zpracování možnosti '~s'"
 
-#: src/mod_vcard_mnesia.erl:103 src/mod_vcard_mnesia.erl:117
 #: src/mod_vcard_sql.erl:231 src/mod_vcard_sql.erl:245
 #: src/mod_vcard_ldap.erl:336 src/mod_vcard_ldap.erl:349
+#: src/mod_vcard_mnesia.erl:103 src/mod_vcard_mnesia.erl:117
 #: _build/translations/lib/xmpp/src/muc_register.erl:522
 msgid "Family Name"
 msgstr "Příjmení"
@@ -737,9 +736,9 @@ msgstr "Seznam místností"
 msgid "Full List of Room Owners"
 msgstr "Seznam místností"
 
-#: src/mod_vcard_mnesia.erl:100 src/mod_vcard_mnesia.erl:114
 #: src/mod_vcard_sql.erl:228 src/mod_vcard_sql.erl:242
 #: src/mod_vcard_ldap.erl:333 src/mod_vcard_ldap.erl:346
+#: src/mod_vcard_mnesia.erl:100 src/mod_vcard_mnesia.erl:114
 msgid "Full Name"
 msgstr "Celé jméno"
 
@@ -791,7 +790,7 @@ msgstr "Získat počet online uživatelů"
 msgid "Get Number of Registered Users"
 msgstr "Získat počet registrovaných uživatelů"
 
-#: src/mod_pubsub.erl:1065
+#: src/mod_pubsub.erl:1139
 #, fuzzy
 msgid "Get Pending"
 msgstr "Čekající"
@@ -833,34 +832,34 @@ msgstr ""
 msgid "Hash of the vCard-temp avatar of this room"
 msgstr ""
 
-#: src/mod_muc_room.erl:5532 src/mod_muc_room.erl:5546
-#: src/mod_muc_room.erl:5631
+#: src/mod_muc_room.erl:5546 src/mod_muc_room.erl:5560
+#: src/mod_muc_room.erl:5645
 msgid "Hat URI"
 msgstr ""
 
-#: src/mod_muc_room.erl:5536 src/mod_muc_room.erl:5554
-#: src/mod_muc_room.erl:5635
+#: src/mod_muc_room.erl:5550 src/mod_muc_room.erl:5568
+#: src/mod_muc_room.erl:5649
 #, fuzzy
 msgid "Hat hue"
 msgstr "Název místnosti"
 
-#: src/mod_muc_room.erl:5534 src/mod_muc_room.erl:5550
-#: src/mod_muc_room.erl:5633
+#: src/mod_muc_room.erl:5548 src/mod_muc_room.erl:5564
+#: src/mod_muc_room.erl:5647
 #, fuzzy
 msgid "Hat title"
 msgstr "Název místnosti"
 
-#: src/mod_muc_room.erl:5691
+#: src/mod_muc_room.erl:5705
 #, fuzzy
 msgid "Hats limit exceeded"
 msgstr "Byl překročen limit"
 
-#: src/mod_s2s_dialback.erl:333 src/mod_register_web.erl:602
-#: src/mod_invites.erl:1345
+#: src/mod_s2s_dialback.erl:333 src/mod_invites.erl:1347
+#: src/mod_register_web.erl:621
 msgid "Host unknown"
 msgstr "Neznámý hostitel"
 
-#: src/mod_invites.erl:1347
+#: src/mod_invites.erl:1349
 msgid "Hostname invalid"
 msgstr ""
 
@@ -868,7 +867,7 @@ msgstr ""
 msgid "IP addresses"
 msgstr "IP adresy"
 
-#: src/ejabberd_s2s_out.erl:272
+#: src/ejabberd_s2s_out.erl:273
 #, fuzzy
 msgid "Idle connection"
 msgstr "Nahrazeno novým spojením"
@@ -913,27 +912,26 @@ msgstr "Importovat uživatele z jabberd14 spool souborů:"
 msgid "Improper domain part of 'from' attribute"
 msgstr "Nesprávná část s doménou atributu 'from'"
 
-#: src/mod_muc_room.erl:509
+#: src/mod_muc_room.erl:510
 msgid "Improper message type"
 msgstr "Nesprávný typ zprávy"
 
-#: src/ejabberd_captcha.erl:304 src/mod_invites_register.erl:308
-#: src/mod_muc_room.erl:5188 src/mod_register.erl:236
+#: src/ejabberd_captcha.erl:304 src/mod_invites_register.erl:306
+#: src/mod_muc_room.erl:5202 src/mod_register.erl:255
 msgid "Incorrect CAPTCHA submit"
 msgstr "Nesprávné odeslání CAPTCHA"
 
-#: src/mod_vcard.erl:277 src/mod_muc.erl:1227 src/mod_pubsub.erl:1276
-#: src/mod_invites_register.erl:304 src/mod_muc_room.erl:4147
-#: src/mod_register.erl:232
+#: src/mod_vcard.erl:277 src/mod_muc.erl:1227 src/mod_invites_register.erl:302
+#: src/mod_muc_room.erl:4161 src/mod_pubsub.erl:1350 src/mod_register.erl:251
 msgid "Incorrect data form"
 msgstr "Nesprávný datový formulář"
 
-#: src/mod_register_web.erl:600 src/mod_muc_room.erl:2671
-#: src/mod_register.erl:187
+#: src/mod_muc_room.erl:2685 src/mod_register.erl:206
+#: src/mod_register_web.erl:619
 msgid "Incorrect password"
 msgstr "Nesprávné heslo"
 
-#: src/mod_adhoc.erl:233 src/mod_muc_room.erl:5510
+#: src/mod_adhoc.erl:233 src/mod_muc_room.erl:5524
 msgid "Incorrect value of 'action' attribute"
 msgstr "Nesprávná hodnota atributu 'action'"
 
@@ -972,16 +970,16 @@ msgstr "Nesprávný atribut 'from' v přeposlané zprávě"
 msgid "Invalid 'previd' value"
 msgstr "Neplatná role: ~s"
 
-#: src/mod_muc_room.erl:5038
+#: src/mod_muc_room.erl:5052
 #, fuzzy
 msgid "Invalid node name"
 msgstr "Neplatná role: ~s"
 
-#: src/mod_muc_room.erl:5974
+#: src/mod_muc_room.erl:5988
 msgid "Invitations are not allowed in this conference"
 msgstr "Pozvánky nejsou povoleny v této místnosti"
 
-#: src/mod_invites.erl:656 src/mod_invites.erl:869
+#: src/mod_invites.erl:656 src/mod_invites.erl:865
 #, fuzzy
 msgid "Invite User"
 msgstr "Připojení uživatelé"
@@ -992,7 +990,7 @@ msgstr "Připojení uživatelé"
 msgid "Invites"
 msgstr "Připojení uživatelé"
 
-#: src/mod_muc_room.erl:482 src/mod_muc_room.erl:645 src/mod_muc_room.erl:1555
+#: src/mod_muc_room.erl:483 src/mod_muc_room.erl:646 src/mod_muc_room.erl:1556
 msgid ""
 "It is not allowed to send error messages to the room. The participant (~s) "
 "has sent an error message (~s) and got kicked from the room"
@@ -1000,15 +998,15 @@ msgstr ""
 "Není povoleno posílat chybové zprávy do místnosti. Účastník (~s) odeslal "
 "chybovou zprávu (~s) a byl vyhozen z místnosti"
 
-#: src/mod_muc_room.erl:659
+#: src/mod_muc_room.erl:660
 msgid "It is not allowed to send private messages of type \"groupchat\""
 msgstr "Není dovoleno odeslání soukromých zpráv typu \"skupinová zpráva\""
 
-#: src/mod_muc_room.erl:493
+#: src/mod_muc_room.erl:494
 msgid "It is not allowed to send private messages to the conference"
 msgstr "Není povoleno odesílat soukromé zprávy v této místnosti"
 
-#: src/mod_mam.erl:1402
+#: src/mod_mam.erl:1422
 #, fuzzy
 msgid "Item Not Found"
 msgstr "Nenalezeno"
@@ -1022,15 +1020,15 @@ msgstr "Pravidla služby nepovolují vytvořit místnost"
 msgid "JID normalization failed"
 msgstr ""
 
-#: src/mod_vcard_mnesia.erl:113 src/mod_vcard_sql.erl:241
-#: src/mod_configure.erl:1071 src/mod_configure.erl:1088
-#: src/mod_configure.erl:1097 src/mod_configure.erl:1106
-#: src/mod_configure.erl:1116 src/mod_configure.erl:1126
-#: src/mod_configure.erl:1140 src/mod_configure.erl:1150
-#: src/mod_configure.erl:1159 src/mod_configure.erl:1575
-#: src/mod_configure.erl:1607 src/mod_configure.erl:1632
-#: src/mod_muc_admin.erl:1170 src/mod_muc_room.erl:5581
-#: src/mod_muc_room.erl:5599 src/mod_muc_room.erl:5629
+#: src/mod_vcard_sql.erl:241 src/mod_configure.erl:1071
+#: src/mod_configure.erl:1088 src/mod_configure.erl:1097
+#: src/mod_configure.erl:1106 src/mod_configure.erl:1116
+#: src/mod_configure.erl:1126 src/mod_configure.erl:1140
+#: src/mod_configure.erl:1150 src/mod_configure.erl:1159
+#: src/mod_configure.erl:1575 src/mod_configure.erl:1607
+#: src/mod_configure.erl:1632 src/mod_vcard_mnesia.erl:113
+#: src/mod_muc_admin.erl:1170 src/mod_muc_room.erl:5595
+#: src/mod_muc_room.erl:5613 src/mod_muc_room.erl:5643
 msgid "Jabber ID"
 msgstr "Jabber ID"
 
@@ -1084,8 +1082,8 @@ msgid ""
 "Least significant bits of SHA-256 hash of text should equal hexadecimal label"
 msgstr ""
 
-#: src/mod_muc_room.erl:5004 src/mod_muc_room.erl:5139
-#: src/mod_muc_room.erl:5529
+#: src/mod_muc_room.erl:5018 src/mod_muc_room.erl:5153
+#: src/mod_muc_room.erl:5543
 #, fuzzy
 msgid "List of Hats"
 msgstr "Seznam hatů"
@@ -1094,8 +1092,8 @@ msgstr "Seznam hatů"
 msgid "List of stanza ids to retrieve"
 msgstr ""
 
-#: src/mod_muc_room.erl:5007 src/mod_muc_room.erl:5151
-#: src/mod_muc_room.erl:5626
+#: src/mod_muc_room.erl:5021 src/mod_muc_room.erl:5165
+#: src/mod_muc_room.erl:5640
 #, fuzzy
 msgid "List users with hats"
 msgstr "Procházet uživatele s haty"
@@ -1109,7 +1107,7 @@ msgstr "Odhlášen"
 msgid "Logging"
 msgstr "Logování"
 
-#: src/mod_mam.erl:981
+#: src/mod_mam.erl:1001
 #, fuzzy
 msgid "MAM preference modification denied by service policy"
 msgstr "Úprava preferencí MAM byla zakázána zásadami služby"
@@ -1150,7 +1148,7 @@ msgstr "Nastavit místnost jako stálou"
 msgid "Make room public searchable"
 msgstr "Nastavit místnost jako veřejně vyhledatelnou"
 
-#: src/mod_register.erl:446
+#: src/mod_register.erl:465
 msgid "Malformed username"
 msgstr "Chybně formátováné jméno uživatele"
 
@@ -1189,7 +1187,7 @@ msgstr "Maximální počet účastníků"
 msgid "Maximum file size"
 msgstr "Maximální velikost souboru"
 
-#: src/mod_invites.erl:1349 src/mod_invites_http.erl:678
+#: src/mod_invites_http.erl:678 src/mod_invites.erl:1351
 #, fuzzy
 msgid "Maximum number of invites reached"
 msgstr "Dosažen maximální počet pozvánek"
@@ -1208,7 +1206,7 @@ msgstr ". května"
 msgid "Members are allowed to invite others"
 msgstr "Členové mohou zvát ostatní"
 
-#: src/mod_muc_room.erl:2555
+#: src/mod_muc_room.erl:2569
 msgid "Membership is required to enter this room"
 msgstr "Pro vstup do místnosti musíte být členem"
 
@@ -1226,8 +1224,8 @@ msgstr ""
 msgid "Mere Availability in XMPP (No Show Value)"
 msgstr "Pouhá dostupnost v XMPP (bez zobrazované hodnoty)"
 
-#: src/mod_configure.erl:1024 src/mod_configure.erl:1064
-#: src/mod_announce.erl:573
+#: src/mod_announce.erl:573 src/mod_configure.erl:1024
+#: src/mod_configure.erl:1064
 msgid "Message body"
 msgstr "Tělo zprávy"
 
@@ -1252,9 +1250,9 @@ msgstr "Zprávy typu \"nadpis\""
 msgid "Messages of type normal"
 msgstr "Zprávy typu \"normální\""
 
-#: src/mod_vcard_mnesia.erl:102 src/mod_vcard_mnesia.erl:116
 #: src/mod_vcard_sql.erl:230 src/mod_vcard_sql.erl:244
 #: src/mod_vcard_ldap.erl:335 src/mod_vcard_ldap.erl:348
+#: src/mod_vcard_mnesia.erl:102 src/mod_vcard_mnesia.erl:116
 msgid "Middle Name"
 msgstr "Druhé jméno"
 
@@ -1266,8 +1264,8 @@ msgstr "Minimální interval mezi žádostmi o voice práva (v sekundách)"
 msgid "Moderator"
 msgstr "Moderátor"
 
-#: src/mod_muc_room.erl:3459 src/mod_muc_room.erl:5242
-#: src/mod_muc_room.erl:5298 src/mod_muc_room.erl:5356
+#: src/mod_muc_room.erl:3473 src/mod_muc_room.erl:5256
+#: src/mod_muc_room.erl:5312 src/mod_muc_room.erl:5370
 msgid "Moderator privileges required"
 msgstr "Potřebujete práva moderátora"
 
@@ -1302,8 +1300,8 @@ msgstr "Vícenásobný element <item/> není povolen dle RFC6121"
 msgid "NOT FOUND"
 msgstr "NENALAZEN"
 
-#: src/mod_vcard_mnesia.erl:101 src/mod_vcard_mnesia.erl:115
 #: src/mod_vcard_sql.erl:229 src/mod_vcard_sql.erl:243
+#: src/mod_vcard_mnesia.erl:101 src/mod_vcard_mnesia.erl:115
 msgid "Name"
 msgstr "Jméno"
 
@@ -1318,11 +1316,11 @@ msgstr "Výchozí jazyk pro diskuze v místnosti"
 msgid "Natural-Language Room Name"
 msgstr "Název místnosti v přirozeném jazyce"
 
-#: src/mod_muc_room.erl:3729
+#: src/mod_muc_room.erl:3743
 msgid "Neither 'jid' nor 'nick' attribute found"
 msgstr "Nebyl nalezen atribut 'jid' ani 'nick'"
 
-#: src/mod_muc_room.erl:3441 src/mod_muc_room.erl:3734
+#: src/mod_muc_room.erl:3455 src/mod_muc_room.erl:3748
 msgid "Neither 'role' nor 'affiliation' attribute found"
 msgstr "Nebyl nalezen atribut 'role' ani 'affiliation'"
 
@@ -1332,13 +1330,13 @@ msgstr "Nebyl nalezen atribut 'role' ani 'affiliation'"
 msgid "Never"
 msgstr "Nikdy"
 
-#: src/mod_register_web.erl:406
+#: src/mod_register_web.erl:425
 msgid "New Password:"
 msgstr "Nové heslo:"
 
-#: src/mod_vcard_mnesia.erl:104 src/mod_vcard_mnesia.erl:118
 #: src/mod_vcard_sql.erl:232 src/mod_vcard_sql.erl:246
 #: src/mod_vcard_ldap.erl:337 src/mod_vcard_ldap.erl:350
+#: src/mod_vcard_mnesia.erl:104 src/mod_vcard_mnesia.erl:118
 #: _build/translations/lib/xmpp/src/muc_register.erl:536
 #: _build/translations/lib/xmpp/src/muc_request.erl:405
 msgid "Nickname"
@@ -1348,21 +1346,21 @@ msgstr "Přezdívka"
 msgid "Nickname Registration at "
 msgstr "Registrace přezdívky na "
 
-#: src/mod_muc_room.erl:1508 src/mod_muc_room.erl:2576
-#: src/mod_muc_room.erl:5265
+#: src/mod_muc_room.erl:1509 src/mod_muc_room.erl:2590
+#: src/mod_muc_room.erl:5279
 #, fuzzy
 msgid "Nickname can't be empty"
 msgstr "Pole přezdívky nesmí být prázdné"
 
-#: src/mod_muc_room.erl:3746
+#: src/mod_muc_room.erl:3760
 msgid "Nickname ~s does not exist in the room"
 msgstr "Přezdívka ~s v místnosti neexistuje"
 
-#: src/mod_muc_room.erl:4170
+#: src/mod_muc_room.erl:4184
 msgid "No 'affiliation' attribute found"
 msgstr "Chybějící atribut 'affiliation'"
 
-#: src/mod_muc_room.erl:3423
+#: src/mod_muc_room.erl:3437
 msgid "No 'item' element found"
 msgstr "Element 'item' nebyl nalezen"
 
@@ -1370,7 +1368,7 @@ msgstr "Element 'item' nebyl nalezen"
 msgid "No 'password' found in data form"
 msgstr "Chybějící atribut 'password' v datovém formuláři"
 
-#: src/mod_register.erl:192
+#: src/mod_register.erl:211
 msgid "No 'password' found in this query"
 msgstr "Chybějící atribut 'password' v tomto dotazu"
 
@@ -1380,7 +1378,7 @@ msgstr "Chybějící atribut 'password' v tomto dotazu"
 msgid "No 'path' found in data form"
 msgstr "Chybějící atribut 'path' v datovém formuláři"
 
-#: src/mod_muc_room.erl:5970
+#: src/mod_muc_room.erl:5984
 msgid "No 'to' attribute found in the invitation"
 msgstr "Chybějící atribut 'to' v pozvánce"
 
@@ -1411,16 +1409,16 @@ msgstr "Nebyl nalezen žádný dostupný zdroj"
 msgid "No body provided for announce message"
 msgstr "Zpráva neobsahuje text"
 
-#: src/gen_iq_handler.erl:90 src/mod_muc_room.erl:1402
+#: src/gen_iq_handler.erl:90 src/mod_muc_room.erl:1403
 #, fuzzy
 msgid "No child elements found"
 msgstr "Žádné podřízené elementy nebyly nalezeny"
 
-#: src/mod_pubsub.erl:1265
+#: src/mod_pubsub.erl:1339
 msgid "No data form found"
 msgstr "Nebyl nalezen datový formulář"
 
-#: src/mod_disco.erl:168 src/mod_vcard.erl:303 src/mod_mam.erl:718
+#: src/mod_disco.erl:168 src/mod_vcard.erl:303 src/mod_mam.erl:738
 msgid "No features available"
 msgstr "Žádné funkce nejsou dostupné"
 
@@ -1436,26 +1434,27 @@ msgstr "Nebyla žádná informace o poslední aktivitě"
 msgid "No items found in this query"
 msgstr "Žádné položky nebyly nalezeny v tomto dotazu"
 
-#: src/mod_muc_room.erl:4292
+#: src/mod_muc_room.erl:4306
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1997
 msgid "No limit"
 msgstr "Bez limitu"
 
-#: src/mod_jidprep.erl:141 src/mod_matrix_gw.erl:952 src/mod_matrix_gw.erl:966
-#: src/mod_offline.erl:356 src/mod_privacy.erl:147 src/mod_privacy.erl:264
-#: src/ejabberd_captcha.erl:314 src/gen_iq_handler.erl:83
-#: src/mod_blocking.erl:93 src/mod_blocking.erl:111 src/mod_http_upload.erl:828
-#: src/mod_mix_pam.erl:374 src/mod_muc.erl:272 src/mod_muc.erl:705
+#: src/mod_jidprep.erl:141 src/mod_privacy.erl:147 src/mod_privacy.erl:264
+#: src/mod_offline.erl:356 src/gen_iq_handler.erl:83
+#: src/mod_http_upload.erl:828 src/mod_matrix_gw.erl:952
+#: src/mod_matrix_gw.erl:966 src/mod_mix.erl:680 src/mod_mix_pam.erl:374
+#: src/mod_roster.erl:188 src/mod_stun_disco.erl:482 src/mod_blocking.erl:93
+#: src/mod_blocking.erl:111 src/mod_muc.erl:272 src/mod_muc.erl:705
 #: src/mod_muc.erl:777 src/mod_muc.erl:797 src/mod_muc.erl:828
-#: src/mod_stun_disco.erl:482 src/mod_roster.erl:188 src/mod_mix.erl:680
+#: src/ejabberd_captcha.erl:314
 msgid "No module is handling this query"
 msgstr "Žádný modul neobsluhuje tento dotaz"
 
-#: src/mod_pubsub.erl:1631
+#: src/mod_pubsub.erl:1705
 msgid "No node specified"
 msgstr "Žádný uzel nebyl specifikován"
 
-#: src/mod_pubsub.erl:1508
+#: src/mod_pubsub.erl:1582
 msgid "No pending subscriptions found"
 msgstr "Žádné čekající předplatné nebylo nalezeno"
 
@@ -1507,12 +1506,12 @@ msgstr "Uzel již existuje"
 msgid "Node index not found"
 msgstr "Index uzlu nebyl nalezen"
 
-#: src/mod_matrix_gw.erl:950 src/mod_matrix_gw.erl:964 src/nodetree_tree.erl:77
-#: src/nodetree_tree.erl:83 src/nodetree_tree_sql.erl:132
-#: src/nodetree_tree_sql.erl:146 src/mod_muc.erl:775 src/mod_muc.erl:1083
-#: src/ejabberd_web_admin.erl:644 src/mod_muc_room.erl:4988
-#: src/mod_muc_room.erl:5022 src/mod_muc_room.erl:5153
-#: src/mod_muc_room.erl:5171 src/mod_muc_room.erl:5175
+#: src/nodetree_tree.erl:77 src/nodetree_tree.erl:83 src/mod_matrix_gw.erl:950
+#: src/mod_matrix_gw.erl:964 src/nodetree_tree_sql.erl:132
+#: src/nodetree_tree_sql.erl:146 src/ejabberd_web_admin.erl:644
+#: src/mod_muc.erl:775 src/mod_muc.erl:1083 src/mod_muc_room.erl:5002
+#: src/mod_muc_room.erl:5036 src/mod_muc_room.erl:5167
+#: src/mod_muc_room.erl:5185 src/mod_muc_room.erl:5189
 msgid "Node not found"
 msgstr "Uzel nenalezen"
 
@@ -1536,7 +1535,7 @@ msgstr "Nic"
 msgid "Not Found"
 msgstr "Nenalezeno"
 
-#: src/mod_register.erl:456
+#: src/mod_register.erl:475
 msgid "Not allowed"
 msgstr "Nepovoleno"
 
@@ -1628,7 +1627,7 @@ msgstr "Jen členové mohou odesílat požadavky (query) do místnosti"
 msgid "October"
 msgstr ". října"
 
-#: src/mod_register_web.erl:402
+#: src/mod_register_web.erl:421
 msgid "Old Password:"
 msgstr "Současné heslo:"
 
@@ -1649,7 +1648,7 @@ msgstr "Pouze značky <enable/> nebo <disable/>jsou povoleny"
 msgid "Only <list/> element is allowed in this query"
 msgstr "Pouze element <list/> je povolen v tomto dotazu"
 
-#: src/mod_muc_room.erl:3569 src/mod_muc_room.erl:3815
+#: src/mod_muc_room.erl:3583 src/mod_muc_room.erl:3829
 msgid "Only a user, a component or a local service can be a room owner"
 msgstr ""
 
@@ -1664,35 +1663,35 @@ msgstr ""
 msgid "Only deliver notifications to available users"
 msgstr "Doručovat upozornění jen právě přihlášeným uživatelům"
 
-#: src/mod_mam.erl:666
+#: src/mod_mam.erl:686
 #, fuzzy
 msgid "Only members may query archives of this room"
 msgstr "Pouze členové mají přístup k archivu místnosti"
 
-#: src/mod_muc_room.erl:1157
+#: src/mod_muc_room.erl:1158
 msgid ""
 "Only moderators and participants are allowed to change the subject in this "
 "room"
 msgstr "Jen moderátoři a účastníci mají povoleno měnit téma této místnosti"
 
-#: src/mod_muc_room.erl:1162
+#: src/mod_muc_room.erl:1163
 msgid "Only moderators are allowed to change the subject in this room"
 msgstr "Jen moderátoři mají povoleno měnit téma místnosti"
 
-#: src/mod_muc_room.erl:5885
+#: src/mod_muc_room.erl:5899
 #, fuzzy
 msgid "Only moderators are allowed to retract messages"
 msgstr "Pouze moderátoři smí mazat zprávy"
 
-#: src/mod_muc_room.erl:1385
+#: src/mod_muc_room.erl:1386
 msgid "Only moderators can approve voice requests"
 msgstr "Pouze moderátoři mohou schválit žádosti o voice práva"
 
-#: src/mod_muc_room.erl:702 src/mod_muc_room.erl:1176 src/mod_muc_room.erl:6048
+#: src/mod_muc_room.erl:703 src/mod_muc_room.erl:1177 src/mod_muc_room.erl:6062
 msgid "Only occupants are allowed to send messages to the conference"
 msgstr "Pouze členové mají povolené zasílat zprávy do místnosti"
 
-#: src/mod_muc_room.erl:752
+#: src/mod_muc_room.erl:753
 msgid "Only occupants are allowed to send queries to the conference"
 msgstr "Pouze členové mohou odesílat požadavky (query) do místnosti"
 
@@ -1725,15 +1724,15 @@ msgstr ""
 msgid "Only those on a whitelist may subscribe and retrieve items"
 msgstr ""
 
-#: src/mod_vcard_mnesia.erl:109 src/mod_vcard_mnesia.erl:123
 #: src/mod_vcard_sql.erl:237 src/mod_vcard_sql.erl:251
 #: src/mod_vcard_ldap.erl:342 src/mod_vcard_ldap.erl:355
+#: src/mod_vcard_mnesia.erl:109 src/mod_vcard_mnesia.erl:123
 msgid "Organization Name"
 msgstr "Název organizace"
 
-#: src/mod_vcard_mnesia.erl:110 src/mod_vcard_mnesia.erl:124
 #: src/mod_vcard_sql.erl:238 src/mod_vcard_sql.erl:252
 #: src/mod_vcard_ldap.erl:343 src/mod_vcard_ldap.erl:356
+#: src/mod_vcard_mnesia.erl:110 src/mod_vcard_mnesia.erl:124
 msgid "Organization Unit"
 msgstr "Oddělení"
 
@@ -1745,11 +1744,11 @@ msgstr "Ostatní dostupné moduly:"
 msgid "Outgoing s2s Connections"
 msgstr "Odchozí s2s spojení"
 
-#: src/mod_pubsub.erl:1384 src/mod_pubsub.erl:1479 src/mod_pubsub.erl:1653
-#: src/mod_pubsub.erl:2262 src/mod_pubsub.erl:2340 src/mod_pubsub.erl:2550
-#: src/mod_pubsub.erl:2644 src/mod_pubsub.erl:3363 src/mod_pubsub.erl:3530
-#: src/mod_muc_room.erl:4117 src/mod_muc_room.erl:4162
-#: src/mod_muc_room.erl:5218 src/mod_mix.erl:685
+#: src/mod_mix.erl:685 src/mod_muc_room.erl:4131 src/mod_muc_room.erl:4176
+#: src/mod_muc_room.erl:5232 src/mod_pubsub.erl:1458 src/mod_pubsub.erl:1553
+#: src/mod_pubsub.erl:1727 src/mod_pubsub.erl:2336 src/mod_pubsub.erl:2414
+#: src/mod_pubsub.erl:2624 src/mod_pubsub.erl:2718 src/mod_pubsub.erl:3437
+#: src/mod_pubsub.erl:3604
 msgid "Owner privileges required"
 msgstr "Jsou vyžadována práva vlastníka"
 
@@ -1770,7 +1769,7 @@ msgstr "ID účastníka"
 
 #: src/mod_configure.erl:1075 src/mod_configure.erl:1130
 #: src/mod_configure.erl:1762 src/mod_muc_log.erl:855
-#: src/ejabberd_oauth.erl:556 src/mod_register.erl:278
+#: src/ejabberd_oauth.erl:556 src/mod_register.erl:297
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2227
 #: priv/mod_invites/index.html:66 priv/mod_invites/register.html:46
 #: priv/mod_invites/register_success.html:70
@@ -1784,7 +1783,7 @@ msgstr "Heslo"
 msgid "Password Verification"
 msgstr "Ověření hesla"
 
-#: src/mod_register_web.erl:289 src/mod_register_web.erl:410
+#: src/mod_register_web.erl:289 src/mod_register_web.erl:429
 msgid "Password Verification:"
 msgstr "Ověření hesla:"
 
@@ -1793,7 +1792,7 @@ msgstr "Ověření hesla:"
 msgid "Password invalid"
 msgstr "Heslo ~b"
 
-#: src/mod_register_web.erl:266 src/mod_register_web.erl:514
+#: src/mod_register_web.erl:266 src/mod_register_web.erl:533
 msgid "Password:"
 msgstr "Heslo:"
 
@@ -1842,7 +1841,7 @@ msgstr ""
 "Mnesia. Pokud používáte ODBC modul, musíte zálohovat svoji SQL databázi "
 "samostatně."
 
-#: src/mod_muc_room.erl:1346
+#: src/mod_muc_room.erl:1347
 msgid "Please, wait for a while before sending new voice request"
 msgstr "Prosím, počkejte chvíli před posláním nové žádosti o voice práva"
 
@@ -1884,7 +1883,7 @@ msgstr "Předchozí sezení uživatele nebylo nalezeno"
 msgid "Previous session timed out"
 msgstr "Časový limit předchozího sezení vypršel"
 
-#: src/mod_pubsub.erl:1416
+#: src/mod_pubsub.erl:1490
 msgid "PubSub subscriber request"
 msgstr "Žádost odběratele PubSub"
 
@@ -1897,7 +1896,7 @@ msgstr "Veřejný"
 msgid "Publish model"
 msgstr "Specifikovat model pro publikování"
 
-#: src/mod_pubsub.erl:4633
+#: src/mod_pubsub.erl:4708
 msgid "Publish-Subscribe"
 msgstr "Publish-Subscribe"
 
@@ -1911,14 +1910,14 @@ msgstr "Smazat všechny položky, pokud se příslušný poskytovatel odpojí"
 msgid "Push record not found"
 msgstr "Záznam push nenalezen"
 
-#: src/mod_muc_room.erl:757
+#: src/mod_muc_room.erl:758
 msgid "Queries to the conference members are not allowed in this room"
 msgstr ""
 "Požadavky (queries) na členy místnosti nejsou v této místnosti povolené"
 
-#: src/mod_disco.erl:269 src/mod_disco.erl:326 src/mod_offline.erl:323
-#: src/mod_privacy.erl:125 src/mod_private.erl:210 src/mod_sic.erl:70
-#: src/mod_blocking.erl:86 src/mod_mix_pam.erl:369 src/mod_roster.erl:137
+#: src/mod_disco.erl:269 src/mod_disco.erl:326 src/mod_privacy.erl:125
+#: src/mod_sic.erl:70 src/mod_offline.erl:323 src/mod_mix_pam.erl:369
+#: src/mod_roster.erl:137 src/mod_blocking.erl:86 src/mod_private.erl:210
 msgid "Query to another users is forbidden"
 msgstr "Dotaz na jiné uživatele je zakázán"
 
@@ -1959,7 +1958,7 @@ msgstr "Přijímat oznámení pouze o nových položkách"
 msgid "Receive notification of new nodes only"
 msgstr "Přijímat oznámení pouze o nových uzlech"
 
-#: src/mod_muc_room.erl:666 src/mod_muc_room.erl:723
+#: src/mod_muc_room.erl:667 src/mod_muc_room.erl:724
 msgid "Recipient is not in the conference room"
 msgstr "Příjemce se nenachází v místnosti"
 
@@ -1981,8 +1980,8 @@ msgstr "Vzdálená kopie"
 msgid "Remove User"
 msgstr "Odstranit uživatele"
 
-#: src/mod_muc_room.erl:5006 src/mod_muc_room.erl:5147
-#: src/mod_muc_room.erl:5595
+#: src/mod_muc_room.erl:5020 src/mod_muc_room.erl:5161
+#: src/mod_muc_room.erl:5609
 #, fuzzy
 msgid "Remove a hat from a user"
 msgstr "Odstranit hat uživatele"
@@ -1991,12 +1990,12 @@ msgstr "Odstranit hat uživatele"
 msgid "Replaced by new connection"
 msgstr "Nahrazeno novým spojením"
 
-#: src/mod_mix_pam.erl:350 src/mod_muc_room.erl:284 src/mod_muc_room.erl:293
-#: src/mod_muc_room.erl:1038
+#: src/mod_mix_pam.erl:350 src/mod_muc_room.erl:285 src/mod_muc_room.erl:294
+#: src/mod_muc_room.erl:1039
 msgid "Request has timed out"
 msgstr "Časový limit požadavku vypršel"
 
-#: src/mod_muc_room.erl:907 src/mod_muc_room.erl:922
+#: src/mod_muc_room.erl:908 src/mod_muc_room.erl:923
 #, fuzzy
 msgid "Request is ignored"
 msgstr "Požadavek je ignorován"
@@ -2076,7 +2075,7 @@ msgstr "Pravidla služby nepovolují vytvořit místnost"
 msgid "Room description"
 msgstr "Popis místnosti"
 
-#: src/mod_muc_room.erl:1073
+#: src/mod_muc_room.erl:1074
 #, fuzzy
 msgid "Room terminates"
 msgstr "Místnost se ukončuje"
@@ -2133,8 +2132,8 @@ msgstr "Hledat uživatele v "
 msgid "Send announcement to all online users"
 msgstr "Odeslat oznámení všem online uživatelům"
 
-#: src/mod_configure.erl:1017 src/mod_configure.erl:1057
-#: src/mod_announce.erl:660
+#: src/mod_announce.erl:660 src/mod_configure.erl:1017
+#: src/mod_configure.erl:1057
 msgid "Send announcement to all online users on all hosts"
 msgstr "Odeslat oznámení všem online uživatelům na všech hostitelích"
 
@@ -2150,8 +2149,8 @@ msgstr "Odeslat oznámení všem uživatelům na všech hostitelích"
 msgid "September"
 msgstr ". září"
 
-#: src/mod_register_web.erl:263 src/mod_register_web.erl:399
-#: src/mod_register_web.erl:511
+#: src/mod_register_web.erl:263 src/mod_register_web.erl:418
+#: src/mod_register_web.erl:530
 msgid "Server:"
 msgstr "Server:"
 
@@ -2229,7 +2228,7 @@ msgstr "Specifikovat model pro publikování"
 msgid "Stanza ID"
 msgstr "Stanza ID"
 
-#: src/mod_muc_room.erl:5918
+#: src/mod_muc_room.erl:5932
 #, fuzzy
 msgid "Stanza id is not valid"
 msgstr "Stanza ID je neplatné"
@@ -2261,12 +2260,12 @@ msgstr "Stream management je již povolen"
 msgid "Stream management is not enabled"
 msgstr "Stream management není povolen"
 
-#: src/mod_configure.erl:1021 src/mod_configure.erl:1061
-#: src/mod_announce.erl:569
+#: src/mod_announce.erl:569 src/mod_configure.erl:1021
+#: src/mod_configure.erl:1061
 msgid "Subject"
 msgstr "Předmět"
 
-#: src/ejabberd_web_admin.erl:1034 src/ext_mod.erl:1139
+#: src/ext_mod.erl:1139 src/ejabberd_web_admin.erl:1034
 msgid "Submitted"
 msgstr "Odeslané"
 
@@ -2292,7 +2291,7 @@ msgstr ""
 "Požadavky na odběr musí být schváleny a pouze odběratelé mohou dostávat "
 "položky"
 
-#: src/mod_muc_room.erl:5229
+#: src/mod_muc_room.erl:5243
 msgid "Subscriptions are not allowed"
 msgstr "Předplatné není povoleno"
 
@@ -2320,13 +2319,13 @@ msgstr "Text spojený s videem"
 msgid "Text associated with speech"
 msgstr "Text spojený s hlasem"
 
-#: src/mod_muc_room.erl:1499 src/mod_muc_room.erl:2565
-#: src/mod_muc_room.erl:5255
+#: src/mod_muc_room.erl:1500 src/mod_muc_room.erl:2579
+#: src/mod_muc_room.erl:5269
 msgid "That nickname is already in use by another occupant"
 msgstr "Přezdívka je již používána jiným členem"
 
-#: src/mod_muc.erl:1201 src/mod_muc_room.erl:1511 src/mod_muc_room.erl:2579
-#: src/mod_muc_room.erl:5269
+#: src/mod_muc.erl:1201 src/mod_muc_room.erl:1512 src/mod_muc_room.erl:2593
+#: src/mod_muc_room.erl:5283
 msgid "That nickname is registered by another person"
 msgstr "Přezdívka je zaregistrována jinou osobou"
 
@@ -2335,8 +2334,8 @@ msgid "The CAPTCHA is valid."
 msgstr "CAPTCHA souhlasí."
 
 #: src/mod_block_strangers.erl:157 src/ejabberd_captcha.erl:307
-#: src/mod_invites_register.erl:311 src/mod_muc_room.erl:1017
-#: src/mod_muc_room.erl:5191 src/mod_register.erl:239
+#: src/mod_invites_register.erl:309 src/mod_muc_room.erl:1018
+#: src/mod_muc_room.erl:5205 src/mod_register.erl:258
 msgid "The CAPTCHA verification has failed"
 msgstr "Ověření CAPTCHA se nezdařilo"
 
@@ -2386,11 +2385,11 @@ msgid ""
 "using a generic Data Forms rendering engine"
 msgstr ""
 
-#: src/mod_register_web.erl:598
+#: src/mod_register_web.erl:617
 msgid "The account already exists"
 msgstr "Účet již existuje"
 
-#: src/mod_register_web.erl:606
+#: src/mod_register_web.erl:625
 msgid "The account was not unregistered"
 msgstr "Účet nebyl smazán"
 
@@ -2399,7 +2398,7 @@ msgstr "Účet nebyl smazán"
 msgid "The body text of the last received message"
 msgstr "Text poslední přijaté zprávy"
 
-#: src/mod_register_web.erl:596
+#: src/mod_register_web.erl:615
 #, fuzzy
 msgid "The captcha you entered is wrong"
 msgstr "Captcha, kterou jste zadali, je nesprávná"
@@ -2424,7 +2423,7 @@ msgstr "Datum a čas vytvoření uzlu"
 msgid "The default language of the node"
 msgstr "Výchozí jazyk uzlu"
 
-#: src/mod_muc_room.erl:567 src/mod_muc_room.erl:572
+#: src/mod_muc_room.erl:568 src/mod_muc_room.erl:573
 msgid "The feature requested is not supported by the conference"
 msgstr "Požadovaná vlastnost není podporována touto místností"
 
@@ -2499,11 +2498,11 @@ msgstr "Počet odběratelů uzlu"
 msgid "The number of unread or undelivered messages"
 msgstr "Počet nepřečtených nebo nedoručených zpráv"
 
-#: src/mod_register.erl:454
+#: src/mod_register.erl:473
 msgid "The password contains unacceptable characters"
 msgstr "Heslo obsahuje nepovolené znaky"
 
-#: src/mod_register.erl:452
+#: src/mod_register.erl:471
 msgid "The password is too weak"
 msgstr "Heslo je příliš slabé"
 
@@ -2512,12 +2511,12 @@ msgstr "Heslo je příliš slabé"
 msgid "The password of your XMPP account was successfully changed."
 msgstr "Heslo vašeho účtu XMPP bylo úspěšně změněno."
 
-#: src/mod_register_web.erl:608
+#: src/mod_register_web.erl:627
 #, fuzzy
 msgid "The password was not changed"
 msgstr "Heslo nebylo změněno"
 
-#: src/mod_register_web.erl:610
+#: src/mod_register_web.erl:629
 msgid "The passwords are different"
 msgstr "Hesla nejsou stejná"
 
@@ -2526,7 +2525,7 @@ msgstr "Hesla nejsou stejná"
 msgid "The presence states for which an entity wants to receive notifications"
 msgstr "Stavy, pro které chce entita dostávat upozornění"
 
-#: src/mod_vcard.erl:241 src/mod_register.erl:204
+#: src/mod_vcard.erl:241 src/mod_register.erl:223
 msgid "The query is only allowed from local users"
 msgstr "Dotaz je povolen pouze pro místní uživatele"
 
@@ -2534,8 +2533,8 @@ msgstr "Dotaz je povolen pouze pro místní uživatele"
 msgid "The query must not contain <item/> elements"
 msgstr "Dotaz nesmí obsahovat elementy <item/>"
 
-#: src/mod_muc_room.erl:5567 src/mod_muc_room.erl:5585
-#: src/mod_muc_room.erl:5603
+#: src/mod_muc_room.erl:5581 src/mod_muc_room.erl:5599
+#: src/mod_muc_room.erl:5617
 msgid "The role"
 msgstr "Role"
 
@@ -2568,7 +2567,7 @@ msgstr ""
 msgid "The subscription identifier associated with the subscription request"
 msgstr "Identifikátor odběru připojený k žádosti o odběr"
 
-#: src/mod_invites_register.erl:213
+#: src/mod_invites_register.erl:211
 #, fuzzy
 msgid "The token provided is either invalid or expired."
 msgstr "Zadaný token je buď neplatný, nebo jeho platnost vypršela."
@@ -2602,7 +2601,7 @@ msgstr ""
 "(Jabber IDentifikátor) bude mít tvar: uživatelskéjméno@server. Přečtěte si "
 "prosím pozorně instrukce pro vyplnění údajů."
 
-#: src/mod_register_web.erl:501
+#: src/mod_register_web.erl:520
 #, fuzzy
 msgid "This page allows to unregister an XMPP account in this XMPP server."
 msgstr "Zde můžete zrušit registraci účtu na tomto serveru XMPP."
@@ -2629,7 +2628,7 @@ msgstr "Časový posun"
 msgid "Timed out waiting for stream resumption"
 msgstr "Časový limit pro čekání na obnovení streamu vypršel"
 
-#: src/mod_register.erl:265
+#: src/mod_register.erl:284
 msgid "To register, visit ~s"
 msgstr "Pokud se chcete zaregistrovat, navštivte ~s"
 
@@ -2650,7 +2649,7 @@ msgstr ""
 "Příliš mnoho (~p) chybných pokusů o přihlášení z této IP adresy (~s). Adresa "
 "bude zablokována do ~s UTC"
 
-#: src/mod_muc_room.erl:3428 src/mod_muc_room.erl:4176
+#: src/mod_muc_room.erl:3442 src/mod_muc_room.erl:4190
 msgid "Too many <item/> elements"
 msgstr "Příliš mnoho elementů <item/>"
 
@@ -2658,8 +2657,8 @@ msgstr "Příliš mnoho elementů <item/>"
 msgid "Too many <list/> elements"
 msgstr "Přilíš mnoho elementů <list/>"
 
-#: src/mod_block_strangers.erl:134 src/mod_muc_room.erl:2652
-#: src/mod_register.erl:295
+#: src/mod_block_strangers.erl:134 src/mod_muc_room.erl:2666
+#: src/mod_register.erl:314
 msgid "Too many CAPTCHA requests"
 msgstr "Přiliš mnoho CAPTCHA žádostí"
 
@@ -2667,7 +2666,7 @@ msgstr "Přiliš mnoho CAPTCHA žádostí"
 msgid "Too many active bytestreams"
 msgstr "Příliš mnoho aktivních bytestreamů"
 
-#: src/gen_iq_handler.erl:91 src/mod_muc_room.erl:1404
+#: src/gen_iq_handler.erl:91 src/mod_muc_room.erl:1405
 #, fuzzy
 msgid "Too many child elements"
 msgstr "Příliš mnoho elementů <item/>"
@@ -2681,11 +2680,11 @@ msgstr "Bylo zadáno příliš mnoho polí příjemce"
 msgid "Too many unacked stanzas"
 msgstr "Příliš mnoho nepotvrzených stanz"
 
-#: src/mod_muc_room.erl:2524
+#: src/mod_muc_room.erl:2538
 msgid "Too many users in this conference"
 msgstr "Přiliš mnoho uživatelů v této místnosti"
 
-#: src/mod_muc_room.erl:422
+#: src/mod_muc_room.erl:423
 msgid "Traffic rate limit is exceeded"
 msgstr "Byl překročen limit"
 
@@ -2697,8 +2696,8 @@ msgstr "Úterý"
 msgid "URL for Archived Discussion Logs"
 msgstr ""
 
-#: src/mod_block_strangers.erl:138 src/mod_muc_room.erl:2661
-#: src/mod_register.erl:299
+#: src/mod_block_strangers.erl:138 src/mod_muc_room.erl:2675
+#: src/mod_register.erl:318
 msgid "Unable to generate a CAPTCHA"
 msgstr "Nebylo možné vygenerovat CAPTCHA"
 
@@ -2710,12 +2709,12 @@ msgstr "Není možné zaregistrovat routu na existující místní doménu"
 msgid "Unauthorized"
 msgstr "Nemáte oprávnění"
 
-#: src/mod_configure.erl:852 src/mod_configure.erl:1737
-#: src/mod_adhoc_api.erl:349 src/mod_announce.erl:538
+#: src/mod_adhoc_api.erl:349 src/mod_announce.erl:538 src/mod_configure.erl:852
+#: src/mod_configure.erl:1737
 msgid "Unexpected action"
 msgstr "Neočekávaná akce"
 
-#: src/mod_register.erl:462
+#: src/mod_register.erl:481
 #, fuzzy
 msgid "Unexpected error condition: ~p"
 msgstr "Neočekávaný chybový stav: ~p"
@@ -2725,17 +2724,17 @@ msgstr "Neočekávaný chybový stav: ~p"
 msgid "Uninstall"
 msgstr "Odinstalovat"
 
-#: src/mod_register_web.erl:519
+#: src/mod_register_web.erl:538
 msgid "Unregister"
 msgstr "Zrušit registraci"
 
-#: src/mod_register_web.erl:208 src/mod_register_web.erl:491
-#: src/mod_register_web.erl:499
+#: src/mod_register_web.erl:208 src/mod_register_web.erl:510
+#: src/mod_register_web.erl:518
 #, fuzzy
 msgid "Unregister an XMPP account"
 msgstr "Zrušte registraci účtu XMPP"
 
-#: src/mod_mam.erl:1020
+#: src/mod_mam.erl:1040
 msgid "Unsupported <index/> element"
 msgstr "Nepodporovaný <index/> element"
 
@@ -2771,8 +2770,8 @@ msgstr "Aktualizace vCard není podporována backendem pro ukládání vCard"
 msgid "Upgrade"
 msgstr "Povýšit"
 
-#: src/mod_vcard_mnesia.erl:99 src/mod_vcard_sql.erl:227
-#: src/mod_vcard_ldap.erl:332 src/mod_register.erl:274
+#: src/mod_vcard_sql.erl:227 src/mod_vcard_ldap.erl:332
+#: src/mod_vcard_mnesia.erl:99 src/mod_register.erl:293
 msgid "User"
 msgstr "Uživatel"
 
@@ -2789,7 +2788,7 @@ msgstr "Jabber ID uživatele"
 msgid "User Management"
 msgstr "Správa uživatelů"
 
-#: src/mod_invites.erl:1353 src/mod_register.erl:458
+#: src/mod_invites.erl:1355 src/mod_register.erl:477
 msgid "User already exists"
 msgstr "Uživatel již existuje"
 
@@ -2834,18 +2833,18 @@ msgstr "Heslo obsahuje nepovolené znaky"
 msgid "Username exists already"
 msgstr "Uživatelské jméno je rezervováno"
 
-#: src/mod_invites.erl:1343
+#: src/mod_invites.erl:1345
 #, fuzzy
 msgid "Username invalid"
 msgstr "Neplatné uživatelské jméno"
 
-#: src/mod_invites.erl:1351 src/mod_invites_http.erl:684
+#: src/mod_invites_http.erl:684 src/mod_invites.erl:1353
 #, fuzzy
 msgid "Username is reserved"
 msgstr "Uživatelské jméno je rezervováno"
 
-#: src/mod_register_web.erl:251 src/mod_register_web.erl:395
-#: src/mod_register_web.erl:507
+#: src/mod_register_web.erl:251 src/mod_register_web.erl:414
+#: src/mod_register_web.erl:526
 msgid "Username:"
 msgstr "Uživatelské jméno:"
 
@@ -2858,28 +2857,27 @@ msgstr "Uživatelé"
 msgid "Users Last Activity"
 msgstr "Poslední aktivita uživatele"
 
-#: src/mod_register.erl:450
+#: src/mod_register.erl:469
 msgid "Users are not allowed to register accounts so quickly"
 msgstr "Je zakázáno registrovat účty v tak rychlém sledu"
 
-#: src/mod_carboncopy.erl:100 src/ejabberd_captcha.erl:311
-#: src/mod_pubsub.erl:928 src/mod_push.erl:286 src/mod_muc_room.erl:5181
-#: src/mod_muc_room.erl:5360
+#: src/mod_carboncopy.erl:100 src/mod_push.erl:286 src/ejabberd_captcha.erl:311
+#: src/mod_muc_room.erl:5195 src/mod_muc_room.erl:5374 src/mod_pubsub.erl:1002
 msgid "Value 'get' of 'type' attribute is not allowed"
 msgstr "Hodnota 'get' atrubutu 'type' není povolena"
 
 #: src/mod_disco.erl:101 src/mod_disco.erl:117 src/mod_disco.erl:223
-#: src/mod_disco.erl:275 src/mod_jidprep.erl:114 src/mod_last.erl:91
-#: src/mod_last.erl:109 src/mod_matrix_gw.erl:938 src/mod_matrix_gw.erl:957
-#: src/mod_sic.erl:61 src/mod_sic.erl:73 src/mod_stats.erl:54
-#: src/mod_time.erl:53 src/mod_vcard.erl:215 src/mod_vcard.erl:258
-#: src/mod_version.erl:53 src/mod_muc.erl:702 src/mod_muc.erl:740
-#: src/mod_muc.erl:782 src/mod_muc.erl:802 src/mod_muc.erl:812
-#: src/mod_proxy65_service.erl:148 src/mod_proxy65_service.erl:165
-#: src/mod_proxy65_service.erl:172 src/mod_pubsub.erl:852
-#: src/mod_pubsub.erl:871 src/mod_pubsub.erl:910 src/mod_stun_disco.erl:479
-#: src/mod_muc_room.erl:4965 src/mod_muc_room.erl:5101 src/mod_mix.erl:157
-#: src/mod_mix.erl:205
+#: src/mod_disco.erl:275 src/mod_jidprep.erl:114 src/mod_sic.erl:61
+#: src/mod_sic.erl:73 src/mod_stats.erl:54 src/mod_time.erl:53
+#: src/mod_version.erl:53 src/mod_last.erl:91 src/mod_last.erl:109
+#: src/mod_matrix_gw.erl:938 src/mod_matrix_gw.erl:957 src/mod_mix.erl:157
+#: src/mod_mix.erl:205 src/mod_proxy65_service.erl:148
+#: src/mod_proxy65_service.erl:165 src/mod_proxy65_service.erl:172
+#: src/mod_stun_disco.erl:479 src/mod_vcard.erl:215 src/mod_vcard.erl:258
+#: src/mod_muc.erl:702 src/mod_muc.erl:740 src/mod_muc.erl:782
+#: src/mod_muc.erl:802 src/mod_muc.erl:812 src/mod_muc_room.erl:4979
+#: src/mod_muc_room.erl:5115 src/mod_pubsub.erl:926 src/mod_pubsub.erl:945
+#: src/mod_pubsub.erl:984
 msgid "Value 'set' of 'type' attribute is not allowed"
 msgstr "Hodnota 'set' atrubutu 'type' není povolena"
 
@@ -2909,20 +2907,20 @@ msgstr "Virtuální hostitelé"
 msgid "Visitor"
 msgstr "Návštěvník"
 
-#: src/mod_muc_room.erl:1492
+#: src/mod_muc_room.erl:1493
 msgid "Visitors are not allowed to change their nicknames in this room"
 msgstr "Návštěvníkům této místnosti je zakázáno měnit přezdívku"
 
-#: src/mod_muc_room.erl:1169
+#: src/mod_muc_room.erl:1170
 msgid "Visitors are not allowed to send messages to all occupants"
 msgstr ""
 "Návštevníci nemají povoleno zasílat zprávy všem účastníkům v této místnosti"
 
-#: src/mod_muc_room.erl:5927
+#: src/mod_muc_room.erl:5941
 msgid "Voice request"
 msgstr "Žádost o voice práva"
 
-#: src/mod_muc_room.erl:1353
+#: src/mod_muc_room.erl:1354
 msgid "Voice requests are disabled in this conference"
 msgstr "Voice žádosti jsou v této místnosti zakázány"
 
@@ -3014,7 +3012,7 @@ msgstr "Uživatelé, kteří mohou odesílat soukromé zprávy"
 msgid "Who may associate leaf nodes with a collection"
 msgstr ""
 
-#: src/mod_register_web.erl:612
+#: src/mod_register_web.erl:631
 #, fuzzy
 msgid "Wrong parameters in the web formulary"
 msgstr "Nesprávné parametry ve webovém formuláři"
@@ -3054,7 +3052,7 @@ msgstr ""
 msgid "XMPP URI of Associated Publish-Subscribe Node"
 msgstr "ejabberd Publish-Subscribe modul"
 
-#: src/mod_muc_room.erl:1069
+#: src/mod_muc_room.erl:1070
 msgid "You are being removed from the room because of a system shutdown"
 msgstr "Budete vyloučeni z místnosti kvůli vypnutí systému"
 
@@ -3063,7 +3061,7 @@ msgstr "Budete vyloučeni z místnosti kvůli vypnutí systému"
 msgid "You are not allowed to do this operation"
 msgstr "Nemáte povoleno posílat soukromé zprávy"
 
-#: src/mod_muc_room.erl:696 src/mod_muc_room.erl:707
+#: src/mod_muc_room.erl:697 src/mod_muc_room.erl:708
 msgid "You are not allowed to send private messages"
 msgstr "Nemáte povoleno posílat soukromé zprávy"
 
@@ -3078,11 +3076,11 @@ msgid "You can later change your password using an XMPP client."
 msgstr "Později můžete své heslo změnit pomocí klienta XMPP."
 
 #: src/mod_antispam_rtbl_muc.erl:78 src/mod_muc_rtbl.erl:194
-#: src/mod_muc_room.erl:2552
+#: src/mod_muc_room.erl:2566
 msgid "You have been banned from this room"
 msgstr "Byl jste vyloučen z této místnosti"
 
-#: src/mod_muc_room.erl:2533
+#: src/mod_muc_room.erl:2547
 msgid "You have joined too many conferences"
 msgstr "Vstoupili jste do příliš velkého množství místností"
 
@@ -3090,7 +3088,7 @@ msgstr "Vstoupili jste do příliš velkého množství místností"
 msgid "You must fill in field \"Nickname\" in the form"
 msgstr "Musíte vyplnit políčko \"Přezdívka\" ve formuláři"
 
-#: src/mod_register.erl:271
+#: src/mod_register.erl:290
 msgid "You need a client that supports x:data and CAPTCHA to register"
 msgstr "Pro registraci potřebujete klienta s podporou x:data a CAPTCHA"
 
@@ -3102,7 +3100,7 @@ msgstr "Pro registraci přezdívky potřebujete klienta s podporou x:data"
 msgid "You need an x:data capable client to search"
 msgstr "K vyhledávání potřebujete klienta podporujícího x:data"
 
-#: src/mod_pubsub.erl:1592
+#: src/mod_pubsub.erl:1666
 msgid "You're not allowed to create nodes"
 msgstr "Nemáte povoleno vytvářet uzly"
 
@@ -3155,7 +3153,7 @@ msgstr "ejabberd MUC modul"
 msgid "ejabberd Multicast service"
 msgstr "Služba ejabberd Multicast"
 
-#: src/mod_pubsub.erl:1136
+#: src/mod_pubsub.erl:1210
 msgid "ejabberd Publish-Subscribe module"
 msgstr "ejabberd Publish-Subscribe modul"
 
@@ -3203,11 +3201,11 @@ msgstr "vstoupil(a) do místnosti"
 msgid "leaves the room"
 msgstr "opustil(a) místnost"
 
-#: src/mod_muc_room.erl:5415
+#: src/mod_muc_room.erl:5429
 msgid "private, "
 msgstr "soukromá, "
 
-#: src/mod_muc_room.erl:6003
+#: src/mod_muc_room.erl:6017
 msgid "the password is"
 msgstr "heslo je"
 
@@ -3215,12 +3213,12 @@ msgstr "heslo je"
 msgid "vCard User Search"
 msgstr "Hledání uživatelů ve vizitkách"
 
-#: src/mod_muc_room.erl:5996
+#: src/mod_muc_room.erl:6010
 #, fuzzy
 msgid "~s invites you to the room ~s"
 msgstr "~s vás zve do místnosti ~s"
 
-#: src/mod_mam.erl:1925
+#: src/mod_mam.erl:1945
 #, fuzzy
 msgid "~ts's MAM Archive"
 msgstr "~ts's archiv MAM"

@@ -48,7 +48,7 @@ msgstr "Опис вузла"
 msgid "A friendly name for the node"
 msgstr "Псевдонім для вузла"
 
-#: src/mod_muc_room.erl:2621
+#: src/mod_muc_room.erl:2635
 msgid "A password is required to enter this room"
 msgstr "Щоб зайти в цю конференцію, необхідно ввести пароль"
 
@@ -63,15 +63,15 @@ msgstr "Прийняти"
 #: src/ejabberd_s2s.erl:345 src/mod_legacy_auth.erl:146
 #: src/mod_s2s_dialback.erl:331 src/ejabberd_c2s.erl:554
 #: src/ejabberd_c2s.erl:843 src/ejabberd_service.erl:242
-#: src/mod_configure.erl:188 src/mod_configure.erl:329
-#: src/mod_configure.erl:456 src/mod_configure.erl:791
-#: src/mod_configure.erl:1719 src/mod_http_upload.erl:858 src/mod_muc.erl:242
-#: src/mod_muc.erl:733 src/mod_multicast.erl:304
+#: src/mod_announce.erl:282 src/mod_announce.erl:297 src/mod_announce.erl:350
+#: src/mod_announce.erl:467 src/mod_announce.erl:890 src/mod_configure.erl:188
+#: src/mod_configure.erl:329 src/mod_configure.erl:456
+#: src/mod_configure.erl:791 src/mod_configure.erl:1719
+#: src/mod_http_upload.erl:858 src/mod_multicast.erl:304
 #: src/mod_proxy65_service.erl:197 src/mod_proxy65_service.erl:246
-#: src/mod_stun_disco.erl:506 src/mod_announce.erl:282 src/mod_announce.erl:297
-#: src/mod_announce.erl:350 src/mod_announce.erl:467 src/mod_announce.erl:890
-#: src/mod_invites.erl:892 src/mod_roster.erl:168 src/mod_register.erl:162
-#: src/mod_register.erl:337 src/mod_register.erl:448
+#: src/mod_roster.erl:168 src/mod_stun_disco.erl:506 src/mod_muc.erl:242
+#: src/mod_muc.erl:733 src/mod_invites.erl:888 src/mod_register.erl:181
+#: src/mod_register.erl:356 src/mod_register.erl:467
 msgid "Access denied by service policy"
 msgstr "Доступ заборонений політикою служби"
 
@@ -79,11 +79,11 @@ msgstr "Доступ заборонений політикою служби"
 msgid "Access model"
 msgstr "Права доступу"
 
-#: src/mod_register_web.erl:604
+#: src/mod_register_web.erl:623
 msgid "Account doesn't exist"
 msgstr "Обліковий запис не існує"
 
-#: src/mod_register.erl:322
+#: src/mod_register.erl:341
 msgid "Account must be authenticated with current password"
 msgstr ""
 
@@ -112,7 +112,7 @@ msgstr "Адміністрування"
 msgid "Administration of "
 msgstr "Адміністрування "
 
-#: src/mod_muc_room.erl:3451
+#: src/mod_muc_room.erl:3465
 msgid "Administrator privileges required"
 msgstr "Необхідні права адміністратора"
 
@@ -261,8 +261,8 @@ msgstr "Квітень"
 msgid "Arguments"
 msgstr "Аргументи"
 
-#: src/mod_muc_room.erl:5005 src/mod_muc_room.erl:5143
-#: src/mod_muc_room.erl:5577
+#: src/mod_muc_room.erl:5019 src/mod_muc_room.erl:5157
+#: src/mod_muc_room.erl:5591
 #, fuzzy
 msgid "Assign a hat to a user"
 msgstr "Додати капелюх користувачу"
@@ -275,11 +275,11 @@ msgstr "Атрибут \"канал\" є обов'язковим для цьог
 msgid "Attribute 'id' is mandatory for MIX messages"
 msgstr "Атрибут 'id' обов'язковий для MIX повідомлень"
 
-#: src/mod_pubsub.erl:1202
+#: src/mod_pubsub.erl:1276
 msgid "Attribute 'jid' is not allowed here"
 msgstr "Атрибут 'jid' заборонений"
 
-#: src/mod_pubsub.erl:1205
+#: src/mod_pubsub.erl:1279
 msgid "Attribute 'node' is not allowed here"
 msgstr "Атрибут \"вузол\" заборонений"
 
@@ -291,7 +291,7 @@ msgstr "Атрибут \"до\" рядка, який спровокував ви
 msgid "August"
 msgstr "Серпень"
 
-#: src/mod_pubsub.erl:1947
+#: src/mod_pubsub.erl:2021
 msgid "Automatic node creation is not enabled"
 msgstr "Автоматичне створення вузлів не ввімкнено"
 
@@ -319,9 +319,9 @@ msgstr "Резервне копіювання в файл на "
 msgid "Bad format"
 msgstr "Невірний формат"
 
-#: src/mod_vcard_mnesia.erl:105 src/mod_vcard_mnesia.erl:119
 #: src/mod_vcard_sql.erl:233 src/mod_vcard_sql.erl:247
 #: src/mod_vcard_ldap.erl:338 src/mod_vcard_ldap.erl:351
+#: src/mod_vcard_mnesia.erl:105 src/mod_vcard_mnesia.erl:119
 msgid "Birthday"
 msgstr "День народження"
 
@@ -349,8 +349,8 @@ msgstr "Неможливо видалити список за замовчува
 msgid "Challenge ID"
 msgstr "ID виклику"
 
-#: src/mod_register_web.erl:205 src/mod_register_web.erl:382
-#: src/mod_register_web.erl:390 src/mod_register_web.erl:415
+#: src/mod_register_web.erl:205 src/mod_register_web.erl:401
+#: src/mod_register_web.erl:409 src/mod_register_web.erl:434
 msgid "Change Password"
 msgstr "Змінити пароль"
 
@@ -359,11 +359,11 @@ msgstr "Змінити пароль"
 msgid "Change User Password"
 msgstr "Змінити пароль користувача"
 
-#: src/mod_register.erl:363
+#: src/mod_register.erl:382
 msgid "Changing password is not allowed"
 msgstr "Зміна пароля заборонена"
 
-#: src/mod_muc_room.erl:3803
+#: src/mod_muc_room.erl:3817
 msgid "Changing role/affiliation is not allowed"
 msgstr "Зміна ролі/рангу заборонена"
 
@@ -411,7 +411,7 @@ msgstr "Кімнату зупинено"
 msgid "Chatrooms"
 msgstr "Кімнати"
 
-#: src/mod_register.erl:260
+#: src/mod_register.erl:279
 msgid "Choose a username and password to register with this server"
 msgstr "Виберіть логін і пароль для реєстрації на цьому сервері"
 
@@ -419,13 +419,13 @@ msgstr "Виберіть логін і пароль для реєстрації 
 msgid "Choose storage type of tables"
 msgstr "Оберіть тип збереження таблиць"
 
-#: src/mod_pubsub.erl:1419
+#: src/mod_pubsub.erl:1493
 msgid "Choose whether to approve this entity's subscription."
 msgstr "Виберіть, чи підтверджувати підписку."
 
-#: src/mod_vcard_mnesia.erl:107 src/mod_vcard_mnesia.erl:121
 #: src/mod_vcard_sql.erl:235 src/mod_vcard_sql.erl:249
 #: src/mod_vcard_ldap.erl:340 src/mod_vcard_ldap.erl:353
+#: src/mod_vcard_mnesia.erl:107 src/mod_vcard_mnesia.erl:121
 msgid "City"
 msgstr "Місто"
 
@@ -438,12 +438,12 @@ msgid "Clustering"
 msgstr "Кластеризація"
 
 #: src/mod_adhoc.erl:78 src/mod_adhoc.erl:105 src/mod_adhoc.erl:121
-#: src/mod_adhoc.erl:137 src/mod_muc_room.erl:4986
+#: src/mod_adhoc.erl:137 src/mod_muc_room.erl:5000
 msgid "Commands"
 msgstr "Команди"
 
-#: src/mod_muc.erl:651 src/mod_muc.erl:675 src/mod_muc_room.erl:286
-#: src/mod_muc_room.erl:297
+#: src/mod_muc.erl:651 src/mod_muc.erl:675 src/mod_muc_room.erl:287
+#: src/mod_muc_room.erl:298
 msgid "Conference room does not exist"
 msgstr "Кімната для переговорів відсутня"
 
@@ -452,7 +452,7 @@ msgstr "Кімната для переговорів відсутня"
 msgid "Configuration"
 msgstr "Конфігурація"
 
-#: src/mod_muc_room.erl:4274
+#: src/mod_muc_room.erl:4288
 msgid "Configuration of room ~s"
 msgstr "Конфігурація кімнати ~s"
 
@@ -464,19 +464,19 @@ msgstr "Контактні адреси (зазвичай, власника аб
 msgid "Contacts"
 msgstr ""
 
-#: src/mod_vcard_mnesia.erl:106 src/mod_vcard_mnesia.erl:120
 #: src/mod_vcard_sql.erl:234 src/mod_vcard_sql.erl:248
 #: src/mod_vcard_ldap.erl:339 src/mod_vcard_ldap.erl:352
+#: src/mod_vcard_mnesia.erl:106 src/mod_vcard_mnesia.erl:120
 msgid "Country"
 msgstr "Країна"
 
-#: src/mod_invites.erl:660 src/mod_invites.erl:867
+#: src/mod_invites.erl:660 src/mod_invites.erl:863
 #: priv/mod_invites/client.html:2 priv/mod_invites/invite.html:2
 msgid "Create Account"
 msgstr ""
 
-#: src/mod_muc_room.erl:5002 src/mod_muc_room.erl:5131
-#: src/mod_muc_room.erl:5542
+#: src/mod_muc_room.erl:5016 src/mod_muc_room.erl:5145
+#: src/mod_muc_room.erl:5556
 msgid "Create a Hat"
 msgstr ""
 
@@ -492,20 +492,19 @@ msgstr "База даних"
 msgid "Database Tables Configuration at "
 msgstr "Конфігурація таблиць бази даних на "
 
+#: src/mod_privacy.erl:165 src/mod_privacy.erl:183 src/mod_privacy.erl:277
+#: src/mod_privacy.erl:293 src/mod_privacy.erl:326 src/mod_privacy.erl:343
 #: src/mod_carboncopy.erl:93 src/mod_last.erl:185 src/mod_offline.erl:344
-#: src/mod_offline.erl:735 src/mod_privacy.erl:165 src/mod_privacy.erl:183
-#: src/mod_privacy.erl:277 src/mod_privacy.erl:293 src/mod_privacy.erl:326
-#: src/mod_privacy.erl:343 src/mod_private.erl:195 src/mod_private.erl:202
-#: src/mod_vcard.erl:248 src/node_flat_sql.erl:809
-#: src/nodetree_tree_sql.erl:100 src/nodetree_tree_sql.erl:130
-#: src/nodetree_tree_sql.erl:144 src/nodetree_tree_sql.erl:321
-#: src/gen_iq_handler.erl:119 src/mod_mix_pam.erl:379 src/mod_muc.erl:824
-#: src/mod_muc.erl:1204 src/mod_proxy65_service.erl:242 src/mod_pubsub.erl:3844
-#: src/mod_pubsub.erl:3888 src/mod_pubsub.erl:3910 src/mod_pubsub.erl:3996
-#: src/mod_pubsub.erl:4215 src/mod_push.erl:301 src/mod_push.erl:319
-#: src/mod_mam.erl:977 src/mod_mam.erl:995 src/mod_mam.erl:1008
-#: src/mod_mam.erl:1406 src/mod_roster.erl:453 src/mod_mix.erl:660
-#: src/mod_register.erl:460
+#: src/mod_offline.erl:735 src/gen_iq_handler.erl:119 src/mod_mix.erl:660
+#: src/mod_mix_pam.erl:379 src/mod_proxy65_service.erl:242 src/mod_push.erl:301
+#: src/mod_push.erl:319 src/mod_roster.erl:453 src/mod_vcard.erl:248
+#: src/node_flat_sql.erl:809 src/nodetree_tree_sql.erl:100
+#: src/nodetree_tree_sql.erl:130 src/nodetree_tree_sql.erl:144
+#: src/nodetree_tree_sql.erl:321 src/mod_muc.erl:824 src/mod_muc.erl:1204
+#: src/mod_mam.erl:997 src/mod_mam.erl:1015 src/mod_mam.erl:1028
+#: src/mod_mam.erl:1426 src/mod_private.erl:195 src/mod_private.erl:202
+#: src/mod_pubsub.erl:3918 src/mod_pubsub.erl:3962 src/mod_pubsub.erl:3984
+#: src/mod_pubsub.erl:4070 src/mod_pubsub.erl:4289 src/mod_register.erl:479
 msgid "Database failure"
 msgstr "Збій бази даних"
 
@@ -541,8 +540,8 @@ msgstr "Доставляти сповіщення про події"
 msgid "Deliver payloads with event notifications"
 msgstr "Доставляти разом з повідомленнями про публікації самі публікації"
 
-#: src/mod_muc_room.erl:5003 src/mod_muc_room.erl:5135
-#: src/mod_muc_room.erl:5563
+#: src/mod_muc_room.erl:5017 src/mod_muc_room.erl:5149
+#: src/mod_muc_room.erl:5577
 msgid "Destroy a Hat"
 msgstr ""
 
@@ -583,13 +582,13 @@ msgstr "Динамічно вказуйте відповідь видавця е
 msgid "Edit Properties"
 msgstr "Змінити параметри"
 
-#: src/mod_muc_room.erl:5929
+#: src/mod_muc_room.erl:5943
 msgid "Either approve or decline the voice request."
 msgstr "Підтвердіть або відхиліть голосовий запит."
 
-#: src/mod_vcard_mnesia.erl:108 src/mod_vcard_mnesia.erl:122
 #: src/mod_vcard_sql.erl:236 src/mod_vcard_sql.erl:250
 #: src/mod_vcard_ldap.erl:341 src/mod_vcard_ldap.erl:354
+#: src/mod_vcard_mnesia.erl:108 src/mod_vcard_mnesia.erl:122
 msgid "Email"
 msgstr "Електронна пошта"
 
@@ -680,7 +679,7 @@ msgstr "Запис в ЧаПи"
 msgid "Failed to activate bytestream"
 msgstr "Не вдалося активувати потік байтів"
 
-#: src/mod_muc_room.erl:1378
+#: src/mod_muc_room.erl:1379
 msgid "Failed to extract JID from your voice request approval"
 msgstr "Помилка витягнення JID з вашого схвалення голосового запиту"
 
@@ -692,13 +691,13 @@ msgstr "Не вдалося зіставити делегований прост
 msgid "Failed to parse HTTP response"
 msgstr "Не вдалося розібрати HTTP-відповідь"
 
-#: src/mod_muc_room.erl:4422
+#: src/mod_muc_room.erl:4436
 msgid "Failed to process option '~s'"
 msgstr "Не вдалося обробити параметр \"~s\""
 
-#: src/mod_vcard_mnesia.erl:103 src/mod_vcard_mnesia.erl:117
 #: src/mod_vcard_sql.erl:231 src/mod_vcard_sql.erl:245
 #: src/mod_vcard_ldap.erl:336 src/mod_vcard_ldap.erl:349
+#: src/mod_vcard_mnesia.erl:103 src/mod_vcard_mnesia.erl:117
 #: _build/translations/lib/xmpp/src/muc_register.erl:522
 msgid "Family Name"
 msgstr "Прізвище"
@@ -731,9 +730,9 @@ msgstr "Повний перелік адміністраторів кімнат�
 msgid "Full List of Room Owners"
 msgstr "Повний перелік власників кімнати"
 
-#: src/mod_vcard_mnesia.erl:100 src/mod_vcard_mnesia.erl:114
 #: src/mod_vcard_sql.erl:228 src/mod_vcard_sql.erl:242
 #: src/mod_vcard_ldap.erl:333 src/mod_vcard_ldap.erl:346
+#: src/mod_vcard_mnesia.erl:100 src/mod_vcard_mnesia.erl:114
 msgid "Full Name"
 msgstr "Повне ім'я"
 
@@ -783,7 +782,7 @@ msgstr "Отримати Кількість Підключених Корист�
 msgid "Get Number of Registered Users"
 msgstr "Отримати Кількість Зареєстрованих Користувачів"
 
-#: src/mod_pubsub.erl:1065
+#: src/mod_pubsub.erl:1139
 msgid "Get Pending"
 msgstr "Очікування"
 
@@ -824,33 +823,33 @@ msgstr ""
 msgid "Hash of the vCard-temp avatar of this room"
 msgstr "Хеш тимчасового аватара vCard цієї кімнати"
 
-#: src/mod_muc_room.erl:5532 src/mod_muc_room.erl:5546
-#: src/mod_muc_room.erl:5631
+#: src/mod_muc_room.erl:5546 src/mod_muc_room.erl:5560
+#: src/mod_muc_room.erl:5645
 msgid "Hat URI"
 msgstr "Назва URI"
 
-#: src/mod_muc_room.erl:5536 src/mod_muc_room.erl:5554
-#: src/mod_muc_room.erl:5635
+#: src/mod_muc_room.erl:5550 src/mod_muc_room.erl:5568
+#: src/mod_muc_room.erl:5649
 #, fuzzy
 msgid "Hat hue"
 msgstr "Назва кімнати"
 
-#: src/mod_muc_room.erl:5534 src/mod_muc_room.erl:5550
-#: src/mod_muc_room.erl:5633
+#: src/mod_muc_room.erl:5548 src/mod_muc_room.erl:5564
+#: src/mod_muc_room.erl:5647
 #, fuzzy
 msgid "Hat title"
 msgstr "Назва кімнати"
 
-#: src/mod_muc_room.erl:5691
+#: src/mod_muc_room.erl:5705
 msgid "Hats limit exceeded"
 msgstr "Перевищено швидкість передачі інформації"
 
-#: src/mod_s2s_dialback.erl:333 src/mod_register_web.erl:602
-#: src/mod_invites.erl:1345
+#: src/mod_s2s_dialback.erl:333 src/mod_invites.erl:1347
+#: src/mod_register_web.erl:621
 msgid "Host unknown"
 msgstr "Невідоме ім'я сервера"
 
-#: src/mod_invites.erl:1347
+#: src/mod_invites.erl:1349
 msgid "Hostname invalid"
 msgstr ""
 
@@ -858,7 +857,7 @@ msgstr ""
 msgid "IP addresses"
 msgstr "IP адреси"
 
-#: src/ejabberd_s2s_out.erl:272
+#: src/ejabberd_s2s_out.erl:273
 msgid "Idle connection"
 msgstr "Неактивне підключення"
 
@@ -902,27 +901,26 @@ msgstr "Імпорт користувачів з діректорії спула
 msgid "Improper domain part of 'from' attribute"
 msgstr "Неправильна доменна частина атрибута \"from\""
 
-#: src/mod_muc_room.erl:509
+#: src/mod_muc_room.erl:510
 msgid "Improper message type"
 msgstr "Неправильний тип повідомлення"
 
-#: src/ejabberd_captcha.erl:304 src/mod_invites_register.erl:308
-#: src/mod_muc_room.erl:5188 src/mod_register.erl:236
+#: src/ejabberd_captcha.erl:304 src/mod_invites_register.erl:306
+#: src/mod_muc_room.erl:5202 src/mod_register.erl:255
 msgid "Incorrect CAPTCHA submit"
 msgstr "Неправильний ввід CAPTCHA"
 
-#: src/mod_vcard.erl:277 src/mod_muc.erl:1227 src/mod_pubsub.erl:1276
-#: src/mod_invites_register.erl:304 src/mod_muc_room.erl:4147
-#: src/mod_register.erl:232
+#: src/mod_vcard.erl:277 src/mod_muc.erl:1227 src/mod_invites_register.erl:302
+#: src/mod_muc_room.erl:4161 src/mod_pubsub.erl:1350 src/mod_register.erl:251
 msgid "Incorrect data form"
 msgstr "Неправильна форма даних"
 
-#: src/mod_register_web.erl:600 src/mod_muc_room.erl:2671
-#: src/mod_register.erl:187
+#: src/mod_muc_room.erl:2685 src/mod_register.erl:206
+#: src/mod_register_web.erl:619
 msgid "Incorrect password"
 msgstr "Неправильний пароль"
 
-#: src/mod_adhoc.erl:233 src/mod_muc_room.erl:5510
+#: src/mod_adhoc.erl:233 src/mod_muc_room.erl:5524
 msgid "Incorrect value of 'action' attribute"
 msgstr "Неправильне значення атрибута \"action\""
 
@@ -960,15 +958,15 @@ msgstr "Неприйнятний атрибут \"from\" у пересланом
 msgid "Invalid 'previd' value"
 msgstr "Неприйнятне значення \"previd\""
 
-#: src/mod_muc_room.erl:5038
+#: src/mod_muc_room.erl:5052
 msgid "Invalid node name"
 msgstr "Неприйнятне ім'я вузла"
 
-#: src/mod_muc_room.erl:5974
+#: src/mod_muc_room.erl:5988
 msgid "Invitations are not allowed in this conference"
 msgstr "Запрошення на цю конференцію не допускаються"
 
-#: src/mod_invites.erl:656 src/mod_invites.erl:869
+#: src/mod_invites.erl:656 src/mod_invites.erl:865
 #, fuzzy
 msgid "Invite User"
 msgstr "Підключені користувачі"
@@ -979,7 +977,7 @@ msgstr "Підключені користувачі"
 msgid "Invites"
 msgstr "Підключені користувачі"
 
-#: src/mod_muc_room.erl:482 src/mod_muc_room.erl:645 src/mod_muc_room.erl:1555
+#: src/mod_muc_room.erl:483 src/mod_muc_room.erl:646 src/mod_muc_room.erl:1556
 msgid ""
 "It is not allowed to send error messages to the room. The participant (~s) "
 "has sent an error message (~s) and got kicked from the room"
@@ -987,15 +985,15 @@ msgstr ""
 "Не дозволяється відправляти помилкові повідомлення в кімнату. Учасник (~s) "
 "відправив помилкове повідомлення (~s), та був виганий з кімнати"
 
-#: src/mod_muc_room.erl:659
+#: src/mod_muc_room.erl:660
 msgid "It is not allowed to send private messages of type \"groupchat\""
 msgstr "Не дозволяється надсилати приватні повідомлення типу \"groupchat\""
 
-#: src/mod_muc_room.erl:493
+#: src/mod_muc_room.erl:494
 msgid "It is not allowed to send private messages to the conference"
 msgstr "Не дозволяється надсилати приватні повідомлення в конференцію"
 
-#: src/mod_mam.erl:1402
+#: src/mod_mam.erl:1422
 #, fuzzy
 msgid "Item Not Found"
 msgstr "Не знайдено"
@@ -1008,15 +1006,15 @@ msgstr "Створювати конференцію заборонено пол�
 msgid "JID normalization failed"
 msgstr "Помилка нормалізації JID"
 
-#: src/mod_vcard_mnesia.erl:113 src/mod_vcard_sql.erl:241
-#: src/mod_configure.erl:1071 src/mod_configure.erl:1088
-#: src/mod_configure.erl:1097 src/mod_configure.erl:1106
-#: src/mod_configure.erl:1116 src/mod_configure.erl:1126
-#: src/mod_configure.erl:1140 src/mod_configure.erl:1150
-#: src/mod_configure.erl:1159 src/mod_configure.erl:1575
-#: src/mod_configure.erl:1607 src/mod_configure.erl:1632
-#: src/mod_muc_admin.erl:1170 src/mod_muc_room.erl:5581
-#: src/mod_muc_room.erl:5599 src/mod_muc_room.erl:5629
+#: src/mod_vcard_sql.erl:241 src/mod_configure.erl:1071
+#: src/mod_configure.erl:1088 src/mod_configure.erl:1097
+#: src/mod_configure.erl:1106 src/mod_configure.erl:1116
+#: src/mod_configure.erl:1126 src/mod_configure.erl:1140
+#: src/mod_configure.erl:1150 src/mod_configure.erl:1159
+#: src/mod_configure.erl:1575 src/mod_configure.erl:1607
+#: src/mod_configure.erl:1632 src/mod_vcard_mnesia.erl:113
+#: src/mod_muc_admin.erl:1170 src/mod_muc_room.erl:5595
+#: src/mod_muc_room.erl:5613 src/mod_muc_room.erl:5643
 msgid "Jabber ID"
 msgstr "Jabber ID"
 
@@ -1071,8 +1069,8 @@ msgstr ""
 "Найменш значущі біти хеш-функції SHA-256 від тексту мають відповідати "
 "шістнадцятковій мітці."
 
-#: src/mod_muc_room.erl:5004 src/mod_muc_room.erl:5139
-#: src/mod_muc_room.erl:5529
+#: src/mod_muc_room.erl:5018 src/mod_muc_room.erl:5153
+#: src/mod_muc_room.erl:5543
 #, fuzzy
 msgid "List of Hats"
 msgstr "Відкриті порти"
@@ -1081,8 +1079,8 @@ msgstr "Відкриті порти"
 msgid "List of stanza ids to retrieve"
 msgstr ""
 
-#: src/mod_muc_room.erl:5007 src/mod_muc_room.erl:5151
-#: src/mod_muc_room.erl:5626
+#: src/mod_muc_room.erl:5021 src/mod_muc_room.erl:5165
+#: src/mod_muc_room.erl:5640
 msgid "List users with hats"
 msgstr "Список користувачів із капелюхами"
 
@@ -1094,7 +1092,7 @@ msgstr "Вийшов із системи"
 msgid "Logging"
 msgstr "Журналювання"
 
-#: src/mod_mam.erl:981
+#: src/mod_mam.erl:1001
 msgid "MAM preference modification denied by service policy"
 msgstr "Зміна налаштувань MAM відхилена через політики сервісу"
 
@@ -1133,7 +1131,7 @@ msgstr "Зробити кімнату постійною"
 msgid "Make room public searchable"
 msgstr "Зробити кімнату видимою всім"
 
-#: src/mod_register.erl:446
+#: src/mod_register.erl:465
 msgid "Malformed username"
 msgstr "Неправильне ім’я користувача"
 
@@ -1169,7 +1167,7 @@ msgstr "Максимальна кількість учасників"
 msgid "Maximum file size"
 msgstr "Макс. розмір файлу"
 
-#: src/mod_invites.erl:1349 src/mod_invites_http.erl:678
+#: src/mod_invites_http.erl:678 src/mod_invites.erl:1351
 #, fuzzy
 msgid "Maximum number of invites reached"
 msgstr "Максимальна кількість елементів для збереження"
@@ -1187,7 +1185,7 @@ msgstr "травня"
 msgid "Members are allowed to invite others"
 msgstr "Учасникам дозволено запрошувати інших"
 
-#: src/mod_muc_room.erl:2555
+#: src/mod_muc_room.erl:2569
 msgid "Membership is required to enter this room"
 msgstr "В цю конференцію можуть входити тільки її члени"
 
@@ -1204,8 +1202,8 @@ msgstr ""
 msgid "Mere Availability in XMPP (No Show Value)"
 msgstr "Проста доступність у XMPP (без показу статусу)"
 
-#: src/mod_configure.erl:1024 src/mod_configure.erl:1064
-#: src/mod_announce.erl:573
+#: src/mod_announce.erl:573 src/mod_configure.erl:1024
+#: src/mod_configure.erl:1064
 msgid "Message body"
 msgstr "Тіло повідомлення"
 
@@ -1227,9 +1225,9 @@ msgstr "Повідомлення типу \"заголовок\""
 msgid "Messages of type normal"
 msgstr "Повідомлення типу \"звичайні\""
 
-#: src/mod_vcard_mnesia.erl:102 src/mod_vcard_mnesia.erl:116
 #: src/mod_vcard_sql.erl:230 src/mod_vcard_sql.erl:244
 #: src/mod_vcard_ldap.erl:335 src/mod_vcard_ldap.erl:348
+#: src/mod_vcard_mnesia.erl:102 src/mod_vcard_mnesia.erl:116
 msgid "Middle Name"
 msgstr "По-батькові"
 
@@ -1241,8 +1239,8 @@ msgstr "Мінімальний інтервал між голосовими за
 msgid "Moderator"
 msgstr "Модератор"
 
-#: src/mod_muc_room.erl:3459 src/mod_muc_room.erl:5242
-#: src/mod_muc_room.erl:5298 src/mod_muc_room.erl:5356
+#: src/mod_muc_room.erl:3473 src/mod_muc_room.erl:5256
+#: src/mod_muc_room.erl:5312 src/mod_muc_room.erl:5370
 msgid "Moderator privileges required"
 msgstr "Необхідні права модератора"
 
@@ -1274,8 +1272,8 @@ msgstr "Кілька елементів <item/> не дозволені RFC6121"
 msgid "NOT FOUND"
 msgstr ""
 
-#: src/mod_vcard_mnesia.erl:101 src/mod_vcard_mnesia.erl:115
 #: src/mod_vcard_sql.erl:229 src/mod_vcard_sql.erl:243
+#: src/mod_vcard_mnesia.erl:101 src/mod_vcard_mnesia.erl:115
 msgid "Name"
 msgstr "Назва"
 
@@ -1288,11 +1286,11 @@ msgstr "Розмовна мова для обговорень у кімнаті"
 msgid "Natural-Language Room Name"
 msgstr "Назва кімнати розмовною мовою"
 
-#: src/mod_muc_room.erl:3729
+#: src/mod_muc_room.erl:3743
 msgid "Neither 'jid' nor 'nick' attribute found"
 msgstr "Не знайдено ні атрибута \"jid\", ні \"nick\""
 
-#: src/mod_muc_room.erl:3441 src/mod_muc_room.erl:3734
+#: src/mod_muc_room.erl:3455 src/mod_muc_room.erl:3748
 msgid "Neither 'role' nor 'affiliation' attribute found"
 msgstr "Не знайдено ні атрибута \"role\", ні \"affiliation\""
 
@@ -1302,13 +1300,13 @@ msgstr "Не знайдено ні атрибута \"role\", ні \"affiliation
 msgid "Never"
 msgstr "Ніколи"
 
-#: src/mod_register_web.erl:406
+#: src/mod_register_web.erl:425
 msgid "New Password:"
 msgstr "Новий Пароль:"
 
-#: src/mod_vcard_mnesia.erl:104 src/mod_vcard_mnesia.erl:118
 #: src/mod_vcard_sql.erl:232 src/mod_vcard_sql.erl:246
 #: src/mod_vcard_ldap.erl:337 src/mod_vcard_ldap.erl:350
+#: src/mod_vcard_mnesia.erl:104 src/mod_vcard_mnesia.erl:118
 #: _build/translations/lib/xmpp/src/muc_register.erl:536
 #: _build/translations/lib/xmpp/src/muc_request.erl:405
 msgid "Nickname"
@@ -1318,20 +1316,20 @@ msgstr "Псевдонім"
 msgid "Nickname Registration at "
 msgstr "Реєстрація псевдоніма на "
 
-#: src/mod_muc_room.erl:1508 src/mod_muc_room.erl:2576
-#: src/mod_muc_room.erl:5265
+#: src/mod_muc_room.erl:1509 src/mod_muc_room.erl:2590
+#: src/mod_muc_room.erl:5279
 msgid "Nickname can't be empty"
 msgstr "Псевдонім не може бути порожнім"
 
-#: src/mod_muc_room.erl:3746
+#: src/mod_muc_room.erl:3760
 msgid "Nickname ~s does not exist in the room"
 msgstr "Псевдонім ~s в кімнаті відсутній"
 
-#: src/mod_muc_room.erl:4170
+#: src/mod_muc_room.erl:4184
 msgid "No 'affiliation' attribute found"
 msgstr "Не знайдено атрибут \"affiliation\""
 
-#: src/mod_muc_room.erl:3423
+#: src/mod_muc_room.erl:3437
 msgid "No 'item' element found"
 msgstr "Елемент \"item\" не знайдено"
 
@@ -1339,7 +1337,7 @@ msgstr "Елемент \"item\" не знайдено"
 msgid "No 'password' found in data form"
 msgstr "Не знайдено \"пароль\" у формі даних"
 
-#: src/mod_register.erl:192
+#: src/mod_register.erl:211
 msgid "No 'password' found in this query"
 msgstr "Не знайдено \"пароль\" у цьому запиті"
 
@@ -1349,7 +1347,7 @@ msgstr "Не знайдено \"пароль\" у цьому запиті"
 msgid "No 'path' found in data form"
 msgstr "Не знайдено \"path\" у формі даних"
 
-#: src/mod_muc_room.erl:5970
+#: src/mod_muc_room.erl:5984
 msgid "No 'to' attribute found in the invitation"
 msgstr "У запрошенні не знайдено атрибут \"до\""
 
@@ -1377,15 +1375,15 @@ msgstr "Не знайдено доступного ресурсу"
 msgid "No body provided for announce message"
 msgstr "Тіло оголошення має бути непустим"
 
-#: src/gen_iq_handler.erl:90 src/mod_muc_room.erl:1402
+#: src/gen_iq_handler.erl:90 src/mod_muc_room.erl:1403
 msgid "No child elements found"
 msgstr "Не знайдено дочірніх елементів"
 
-#: src/mod_pubsub.erl:1265
+#: src/mod_pubsub.erl:1339
 msgid "No data form found"
 msgstr "Не знайдено форми даних"
 
-#: src/mod_disco.erl:168 src/mod_vcard.erl:303 src/mod_mam.erl:718
+#: src/mod_disco.erl:168 src/mod_vcard.erl:303 src/mod_mam.erl:738
 msgid "No features available"
 msgstr "Немає доступних функцій"
 
@@ -1401,26 +1399,27 @@ msgstr "Не знайдено інформації про останню дія�
 msgid "No items found in this query"
 msgstr "У цьому запиті не знайдено жодного елемента"
 
-#: src/mod_muc_room.erl:4292
+#: src/mod_muc_room.erl:4306
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:1997
 msgid "No limit"
 msgstr "Без обмежень"
 
-#: src/mod_jidprep.erl:141 src/mod_matrix_gw.erl:952 src/mod_matrix_gw.erl:966
-#: src/mod_offline.erl:356 src/mod_privacy.erl:147 src/mod_privacy.erl:264
-#: src/ejabberd_captcha.erl:314 src/gen_iq_handler.erl:83
-#: src/mod_blocking.erl:93 src/mod_blocking.erl:111 src/mod_http_upload.erl:828
-#: src/mod_mix_pam.erl:374 src/mod_muc.erl:272 src/mod_muc.erl:705
+#: src/mod_jidprep.erl:141 src/mod_privacy.erl:147 src/mod_privacy.erl:264
+#: src/mod_offline.erl:356 src/gen_iq_handler.erl:83
+#: src/mod_http_upload.erl:828 src/mod_matrix_gw.erl:952
+#: src/mod_matrix_gw.erl:966 src/mod_mix.erl:680 src/mod_mix_pam.erl:374
+#: src/mod_roster.erl:188 src/mod_stun_disco.erl:482 src/mod_blocking.erl:93
+#: src/mod_blocking.erl:111 src/mod_muc.erl:272 src/mod_muc.erl:705
 #: src/mod_muc.erl:777 src/mod_muc.erl:797 src/mod_muc.erl:828
-#: src/mod_stun_disco.erl:482 src/mod_roster.erl:188 src/mod_mix.erl:680
+#: src/ejabberd_captcha.erl:314
 msgid "No module is handling this query"
 msgstr "Жоден модуль не може обробити цей запит"
 
-#: src/mod_pubsub.erl:1631
+#: src/mod_pubsub.erl:1705
 msgid "No node specified"
 msgstr "Вузол не вказано"
 
-#: src/mod_pubsub.erl:1508
+#: src/mod_pubsub.erl:1582
 msgid "No pending subscriptions found"
 msgstr "Не знайдено очікуваних рішення підписок"
 
@@ -1470,12 +1469,12 @@ msgstr "Вузол уже існує"
 msgid "Node index not found"
 msgstr "Індекс вузла не знайдено"
 
-#: src/mod_matrix_gw.erl:950 src/mod_matrix_gw.erl:964 src/nodetree_tree.erl:77
-#: src/nodetree_tree.erl:83 src/nodetree_tree_sql.erl:132
-#: src/nodetree_tree_sql.erl:146 src/mod_muc.erl:775 src/mod_muc.erl:1083
-#: src/ejabberd_web_admin.erl:644 src/mod_muc_room.erl:4988
-#: src/mod_muc_room.erl:5022 src/mod_muc_room.erl:5153
-#: src/mod_muc_room.erl:5171 src/mod_muc_room.erl:5175
+#: src/nodetree_tree.erl:77 src/nodetree_tree.erl:83 src/mod_matrix_gw.erl:950
+#: src/mod_matrix_gw.erl:964 src/nodetree_tree_sql.erl:132
+#: src/nodetree_tree_sql.erl:146 src/ejabberd_web_admin.erl:644
+#: src/mod_muc.erl:775 src/mod_muc.erl:1083 src/mod_muc_room.erl:5002
+#: src/mod_muc_room.erl:5036 src/mod_muc_room.erl:5167
+#: src/mod_muc_room.erl:5185 src/mod_muc_room.erl:5189
 msgid "Node not found"
 msgstr "Вузол не знайдено"
 
@@ -1499,7 +1498,7 @@ msgstr "Немає"
 msgid "Not Found"
 msgstr "Не знайдено"
 
-#: src/mod_register.erl:456
+#: src/mod_register.erl:475
 msgid "Not allowed"
 msgstr "Не дозволяється"
 
@@ -1586,7 +1585,7 @@ msgstr "Учасникам дозволено ставити запитання 
 msgid "October"
 msgstr "грудня"
 
-#: src/mod_register_web.erl:402
+#: src/mod_register_web.erl:421
 msgid "Old Password:"
 msgstr "Старий пароль:"
 
@@ -1607,7 +1606,7 @@ msgstr "Дозволені лише теги <enable/> або <disable/>"
 msgid "Only <list/> element is allowed in this query"
 msgstr "У цьому запиті дозволено лише елемент <list/>"
 
-#: src/mod_muc_room.erl:3569 src/mod_muc_room.erl:3815
+#: src/mod_muc_room.erl:3583 src/mod_muc_room.erl:3829
 msgid "Only a user, a component or a local service can be a room owner"
 msgstr ""
 
@@ -1623,33 +1622,33 @@ msgstr ""
 msgid "Only deliver notifications to available users"
 msgstr "Доставляти повідомленнями тільки доступним користувачам"
 
-#: src/mod_mam.erl:666
+#: src/mod_mam.erl:686
 msgid "Only members may query archives of this room"
 msgstr "Тільки модератори можуть запитувати архіви цієї кімнати"
 
-#: src/mod_muc_room.erl:1157
+#: src/mod_muc_room.erl:1158
 msgid ""
 "Only moderators and participants are allowed to change the subject in this "
 "room"
 msgstr "Тільки модератори та учасники можуть змінювати тему в цій кімнаті"
 
-#: src/mod_muc_room.erl:1162
+#: src/mod_muc_room.erl:1163
 msgid "Only moderators are allowed to change the subject in this room"
 msgstr "Тільки модератори можуть змінювати тему в цій кімнаті"
 
-#: src/mod_muc_room.erl:5885
+#: src/mod_muc_room.erl:5899
 msgid "Only moderators are allowed to retract messages"
 msgstr "Тільки модераторам дозволено відкликати повідомлення"
 
-#: src/mod_muc_room.erl:1385
+#: src/mod_muc_room.erl:1386
 msgid "Only moderators can approve voice requests"
 msgstr "Тільки модератори можуть схвалювати голосові запити"
 
-#: src/mod_muc_room.erl:702 src/mod_muc_room.erl:1176 src/mod_muc_room.erl:6048
+#: src/mod_muc_room.erl:703 src/mod_muc_room.erl:1177 src/mod_muc_room.erl:6062
 msgid "Only occupants are allowed to send messages to the conference"
 msgstr "Тільки присутнім дозволяється надсилати повідомленняя в конференцію"
 
-#: src/mod_muc_room.erl:752
+#: src/mod_muc_room.erl:753
 msgid "Only occupants are allowed to send queries to the conference"
 msgstr "Тільки присутнім дозволяється відправляти запити в конференцію"
 
@@ -1685,15 +1684,15 @@ msgid "Only those on a whitelist may subscribe and retrieve items"
 msgstr ""
 "Тільки ті, хто є в білому списку, можуть підписуватися та отримувати елементи"
 
-#: src/mod_vcard_mnesia.erl:109 src/mod_vcard_mnesia.erl:123
 #: src/mod_vcard_sql.erl:237 src/mod_vcard_sql.erl:251
 #: src/mod_vcard_ldap.erl:342 src/mod_vcard_ldap.erl:355
+#: src/mod_vcard_mnesia.erl:109 src/mod_vcard_mnesia.erl:123
 msgid "Organization Name"
 msgstr "Назва організації"
 
-#: src/mod_vcard_mnesia.erl:110 src/mod_vcard_mnesia.erl:124
 #: src/mod_vcard_sql.erl:238 src/mod_vcard_sql.erl:252
 #: src/mod_vcard_ldap.erl:343 src/mod_vcard_ldap.erl:356
+#: src/mod_vcard_mnesia.erl:110 src/mod_vcard_mnesia.erl:124
 msgid "Organization Unit"
 msgstr "Відділ організації"
 
@@ -1705,11 +1704,11 @@ msgstr "Інші доступні модулі:"
 msgid "Outgoing s2s Connections"
 msgstr "Вихідні s2s-з'єднання"
 
-#: src/mod_pubsub.erl:1384 src/mod_pubsub.erl:1479 src/mod_pubsub.erl:1653
-#: src/mod_pubsub.erl:2262 src/mod_pubsub.erl:2340 src/mod_pubsub.erl:2550
-#: src/mod_pubsub.erl:2644 src/mod_pubsub.erl:3363 src/mod_pubsub.erl:3530
-#: src/mod_muc_room.erl:4117 src/mod_muc_room.erl:4162
-#: src/mod_muc_room.erl:5218 src/mod_mix.erl:685
+#: src/mod_mix.erl:685 src/mod_muc_room.erl:4131 src/mod_muc_room.erl:4176
+#: src/mod_muc_room.erl:5232 src/mod_pubsub.erl:1458 src/mod_pubsub.erl:1553
+#: src/mod_pubsub.erl:1727 src/mod_pubsub.erl:2336 src/mod_pubsub.erl:2414
+#: src/mod_pubsub.erl:2624 src/mod_pubsub.erl:2718 src/mod_pubsub.erl:3437
+#: src/mod_pubsub.erl:3604
 msgid "Owner privileges required"
 msgstr "Необхідні права власника"
 
@@ -1728,7 +1727,7 @@ msgstr "ID учасника"
 
 #: src/mod_configure.erl:1075 src/mod_configure.erl:1130
 #: src/mod_configure.erl:1762 src/mod_muc_log.erl:855
-#: src/ejabberd_oauth.erl:556 src/mod_register.erl:278
+#: src/ejabberd_oauth.erl:556 src/mod_register.erl:297
 #: _build/translations/lib/xmpp/src/muc_roomconfig.erl:2227
 #: priv/mod_invites/index.html:66 priv/mod_invites/register.html:46
 #: priv/mod_invites/register_success.html:70
@@ -1742,7 +1741,7 @@ msgstr "Пароль"
 msgid "Password Verification"
 msgstr "Перевірка Пароля"
 
-#: src/mod_register_web.erl:289 src/mod_register_web.erl:410
+#: src/mod_register_web.erl:289 src/mod_register_web.erl:429
 msgid "Password Verification:"
 msgstr "Перевірка Пароля:"
 
@@ -1751,7 +1750,7 @@ msgstr "Перевірка Пароля:"
 msgid "Password invalid"
 msgstr "Пароль ~b"
 
-#: src/mod_register_web.erl:266 src/mod_register_web.erl:514
+#: src/mod_register_web.erl:266 src/mod_register_web.erl:533
 msgid "Password:"
 msgstr "Пароль:"
 
@@ -1799,7 +1798,7 @@ msgstr ""
 "бази даних Mnesia. Якщо ви використовуєте модуль ODBC, вам також потрібно "
 "окремо створити резервну копію вашої SQL-бази даних."
 
-#: src/mod_muc_room.erl:1346
+#: src/mod_muc_room.erl:1347
 msgid "Please, wait for a while before sending new voice request"
 msgstr ""
 "Будь ласка, зачекайте трохи перед тим, як відправляти новий голосовий запит"
@@ -1836,7 +1835,7 @@ msgstr "Попередню сесію не знайдено"
 msgid "Previous session timed out"
 msgstr "Час попередньої сесії вичерпано"
 
-#: src/mod_pubsub.erl:1416
+#: src/mod_pubsub.erl:1490
 msgid "PubSub subscriber request"
 msgstr "Запит підписника PubSub"
 
@@ -1848,7 +1847,7 @@ msgstr "Публічний"
 msgid "Publish model"
 msgstr "Модель публікації"
 
-#: src/mod_pubsub.erl:4633
+#: src/mod_pubsub.erl:4708
 msgid "Publish-Subscribe"
 msgstr "Публікація-Підписка"
 
@@ -1861,13 +1860,13 @@ msgstr "Видалити всі елементи, коли автор публі
 msgid "Push record not found"
 msgstr "Push-запис не знайдено"
 
-#: src/mod_muc_room.erl:757
+#: src/mod_muc_room.erl:758
 msgid "Queries to the conference members are not allowed in this room"
 msgstr "Запити до учасників конференції не дозволені в цій кімнаті"
 
-#: src/mod_disco.erl:269 src/mod_disco.erl:326 src/mod_offline.erl:323
-#: src/mod_privacy.erl:125 src/mod_private.erl:210 src/mod_sic.erl:70
-#: src/mod_blocking.erl:86 src/mod_mix_pam.erl:369 src/mod_roster.erl:137
+#: src/mod_disco.erl:269 src/mod_disco.erl:326 src/mod_privacy.erl:125
+#: src/mod_sic.erl:70 src/mod_offline.erl:323 src/mod_mix_pam.erl:369
+#: src/mod_roster.erl:137 src/mod_blocking.erl:86 src/mod_private.erl:210
 msgid "Query to another users is forbidden"
 msgstr "Запит до інших користувачів заборонено"
 
@@ -1905,7 +1904,7 @@ msgstr "Отримувати сповіщення лише про нові то�
 msgid "Receive notification of new nodes only"
 msgstr "Отримувати сповіщення лише про нові вузли"
 
-#: src/mod_muc_room.erl:666 src/mod_muc_room.erl:723
+#: src/mod_muc_room.erl:667 src/mod_muc_room.erl:724
 msgid "Recipient is not in the conference room"
 msgstr "Адресата немає в конференції"
 
@@ -1926,8 +1925,8 @@ msgstr "Віддалене копіювання"
 msgid "Remove User"
 msgstr "Видалити користувача"
 
-#: src/mod_muc_room.erl:5006 src/mod_muc_room.erl:5147
-#: src/mod_muc_room.erl:5595
+#: src/mod_muc_room.erl:5020 src/mod_muc_room.erl:5161
+#: src/mod_muc_room.erl:5609
 msgid "Remove a hat from a user"
 msgstr "Зняти шапку з користувача"
 
@@ -1935,12 +1934,12 @@ msgstr "Зняти шапку з користувача"
 msgid "Replaced by new connection"
 msgstr "Замінено новим з'єднанням"
 
-#: src/mod_mix_pam.erl:350 src/mod_muc_room.erl:284 src/mod_muc_room.erl:293
-#: src/mod_muc_room.erl:1038
+#: src/mod_mix_pam.erl:350 src/mod_muc_room.erl:285 src/mod_muc_room.erl:294
+#: src/mod_muc_room.erl:1039
 msgid "Request has timed out"
 msgstr "Час очікування запиту минув"
 
-#: src/mod_muc_room.erl:907 src/mod_muc_room.erl:922
+#: src/mod_muc_room.erl:908 src/mod_muc_room.erl:923
 msgid "Request is ignored"
 msgstr "Запит ігнорується"
 
@@ -2016,7 +2015,7 @@ msgstr "Створювати конференцію заборонено пол�
 msgid "Room description"
 msgstr "Опис кімнати"
 
-#: src/mod_muc_room.erl:1073
+#: src/mod_muc_room.erl:1074
 msgid "Room terminates"
 msgstr "Кімната припиняється"
 
@@ -2071,8 +2070,8 @@ msgstr "Пошук користувачів в "
 msgid "Send announcement to all online users"
 msgstr "Надіслати сповіщення всім підключеним користувачам"
 
-#: src/mod_configure.erl:1017 src/mod_configure.erl:1057
-#: src/mod_announce.erl:660
+#: src/mod_announce.erl:660 src/mod_configure.erl:1017
+#: src/mod_configure.erl:1057
 msgid "Send announcement to all online users on all hosts"
 msgstr ""
 "Надіслати сповіщення всім підключеним користувачам на всіх віртуальних "
@@ -2090,8 +2089,8 @@ msgstr "Надіслати сповіщення до усіх користува
 msgid "September"
 msgstr "Вересня"
 
-#: src/mod_register_web.erl:263 src/mod_register_web.erl:399
-#: src/mod_register_web.erl:511
+#: src/mod_register_web.erl:263 src/mod_register_web.erl:418
+#: src/mod_register_web.erl:530
 msgid "Server:"
 msgstr "Сервер:"
 
@@ -2166,7 +2165,7 @@ msgstr "Умови публікації"
 msgid "Stanza ID"
 msgstr "ID кімнати"
 
-#: src/mod_muc_room.erl:5918
+#: src/mod_muc_room.erl:5932
 msgid "Stanza id is not valid"
 msgstr "Ідентифікатор строфи недійсний"
 
@@ -2195,12 +2194,12 @@ msgstr "Керування потоком уже ввімкнено"
 msgid "Stream management is not enabled"
 msgstr "Керування потоком не ввімкнено"
 
-#: src/mod_configure.erl:1021 src/mod_configure.erl:1061
-#: src/mod_announce.erl:569
+#: src/mod_announce.erl:569 src/mod_configure.erl:1021
+#: src/mod_configure.erl:1061
 msgid "Subject"
 msgstr "Тема"
 
-#: src/ejabberd_web_admin.erl:1034 src/ext_mod.erl:1139
+#: src/ext_mod.erl:1139 src/ejabberd_web_admin.erl:1034
 msgid "Submitted"
 msgstr "Відправлено"
 
@@ -2224,7 +2223,7 @@ msgstr ""
 "Запити на підписку мають бути схвалені, і лише передплатники можуть "
 "отримувати елементи"
 
-#: src/mod_muc_room.erl:5229
+#: src/mod_muc_room.erl:5243
 msgid "Subscriptions are not allowed"
 msgstr "Підписка заборонена"
 
@@ -2248,13 +2247,13 @@ msgstr "Текст, пов’язаний із відео"
 msgid "Text associated with speech"
 msgstr "Текст, пов'язаний з мовленням"
 
-#: src/mod_muc_room.erl:1499 src/mod_muc_room.erl:2565
-#: src/mod_muc_room.erl:5255
+#: src/mod_muc_room.erl:1500 src/mod_muc_room.erl:2579
+#: src/mod_muc_room.erl:5269
 msgid "That nickname is already in use by another occupant"
 msgstr "Псевдонім зайнято кимось з присутніх"
 
-#: src/mod_muc.erl:1201 src/mod_muc_room.erl:1511 src/mod_muc_room.erl:2579
-#: src/mod_muc_room.erl:5269
+#: src/mod_muc.erl:1201 src/mod_muc_room.erl:1512 src/mod_muc_room.erl:2593
+#: src/mod_muc_room.erl:5283
 msgid "That nickname is registered by another person"
 msgstr "Псевдонім зареєстровано кимось іншим"
 
@@ -2263,8 +2262,8 @@ msgid "The CAPTCHA is valid."
 msgstr "Перевірку CAPTCHA успішно завершено."
 
 #: src/mod_block_strangers.erl:157 src/ejabberd_captcha.erl:307
-#: src/mod_invites_register.erl:311 src/mod_muc_room.erl:1017
-#: src/mod_muc_room.erl:5191 src/mod_register.erl:239
+#: src/mod_invites_register.erl:309 src/mod_muc_room.erl:1018
+#: src/mod_muc_room.erl:5205 src/mod_register.erl:258
 msgid "The CAPTCHA verification has failed"
 msgstr "Перевірку капчею не пройдено"
 
@@ -2314,11 +2313,11 @@ msgstr ""
 "навантаження, щоб створити дійсний результат форм даних, який клієнт міг би "
 "відобразити за допомогою загального механізму візуалізації форм даних"
 
-#: src/mod_register_web.erl:598
+#: src/mod_register_web.erl:617
 msgid "The account already exists"
 msgstr "Обліковий запис уже існує"
 
-#: src/mod_register_web.erl:606
+#: src/mod_register_web.erl:625
 msgid "The account was not unregistered"
 msgstr "Обліковий запис не було видалено"
 
@@ -2326,7 +2325,7 @@ msgstr "Обліковий запис не було видалено"
 msgid "The body text of the last received message"
 msgstr "Основний текст останнього отриманого повідомлення"
 
-#: src/mod_register_web.erl:596
+#: src/mod_register_web.erl:615
 msgid "The captcha you entered is wrong"
 msgstr "Captcha, яку ви ввели, неправильна"
 
@@ -2350,7 +2349,7 @@ msgstr "Дата і час створення вузла"
 msgid "The default language of the node"
 msgstr "Мова вузла за замовчуванням"
 
-#: src/mod_muc_room.erl:567 src/mod_muc_room.erl:572
+#: src/mod_muc_room.erl:568 src/mod_muc_room.erl:573
 msgid "The feature requested is not supported by the conference"
 msgstr "Запитана функція не підтримується конференцією"
 
@@ -2427,11 +2426,11 @@ msgstr "Кількість передплатників вузла"
 msgid "The number of unread or undelivered messages"
 msgstr "Кількість непрочитаних або недоставлених повідомлень"
 
-#: src/mod_register.erl:454
+#: src/mod_register.erl:473
 msgid "The password contains unacceptable characters"
 msgstr "Пароль містить неприйнятні символи"
 
-#: src/mod_register.erl:452
+#: src/mod_register.erl:471
 msgid "The password is too weak"
 msgstr "Пароль надто простий"
 
@@ -2439,11 +2438,11 @@ msgstr "Пароль надто простий"
 msgid "The password of your XMPP account was successfully changed."
 msgstr "Пароль вашого облікового запису XMPP успішно змінено."
 
-#: src/mod_register_web.erl:608
+#: src/mod_register_web.erl:627
 msgid "The password was not changed"
 msgstr "Пароль не змінено"
 
-#: src/mod_register_web.erl:610
+#: src/mod_register_web.erl:629
 msgid "The passwords are different"
 msgstr "Паролі різні"
 
@@ -2451,7 +2450,7 @@ msgstr "Паролі різні"
 msgid "The presence states for which an entity wants to receive notifications"
 msgstr "Стан присутності, для якого сутність хоче отримувати сповіщення"
 
-#: src/mod_vcard.erl:241 src/mod_register.erl:204
+#: src/mod_vcard.erl:241 src/mod_register.erl:223
 msgid "The query is only allowed from local users"
 msgstr "Запит дозволено лише від локальних користувачів"
 
@@ -2459,8 +2458,8 @@ msgstr "Запит дозволено лише від локальних кор�
 msgid "The query must not contain <item/> elements"
 msgstr "Запит не повинен містити елементів <item/>"
 
-#: src/mod_muc_room.erl:5567 src/mod_muc_room.erl:5585
-#: src/mod_muc_room.erl:5603
+#: src/mod_muc_room.erl:5581 src/mod_muc_room.erl:5599
+#: src/mod_muc_room.erl:5617
 msgid "The role"
 msgstr ""
 
@@ -2493,7 +2492,7 @@ msgstr ""
 msgid "The subscription identifier associated with the subscription request"
 msgstr "Ідентифікатор підписки, пов’язаний із запитом на підписку"
 
-#: src/mod_invites_register.erl:213
+#: src/mod_invites_register.erl:211
 msgid "The token provided is either invalid or expired."
 msgstr ""
 
@@ -2523,7 +2522,7 @@ msgstr ""
 "XMPP. Ваш JID (Jabber ID) матиме такий вигляд: ім’я користувача@сервер. "
 "Уважно прочитайте інструкції, щоб правильно заповнити поля."
 
-#: src/mod_register_web.erl:501
+#: src/mod_register_web.erl:520
 msgid "This page allows to unregister an XMPP account in this XMPP server."
 msgstr "Ця сторінка дозволяє видалити свій обліковий запис з XMPP-сервера."
 
@@ -2547,7 +2546,7 @@ msgstr "Час затримки"
 msgid "Timed out waiting for stream resumption"
 msgstr "Час очікування на відновлення потоку закінчився"
 
-#: src/mod_register.erl:265
+#: src/mod_register.erl:284
 msgid "To register, visit ~s"
 msgstr "Щоб зареєструватися, відвідайте ~s"
 
@@ -2567,7 +2566,7 @@ msgstr ""
 "Забагато (~p) помилок авторизації з цієї IP адреси (~s). Адресу буде "
 "розблоковано о ~s UTC"
 
-#: src/mod_muc_room.erl:3428 src/mod_muc_room.erl:4176
+#: src/mod_muc_room.erl:3442 src/mod_muc_room.erl:4190
 msgid "Too many <item/> elements"
 msgstr "Надто багато елементів <item/>"
 
@@ -2575,8 +2574,8 @@ msgstr "Надто багато елементів <item/>"
 msgid "Too many <list/> elements"
 msgstr "Надто багато елементів <list/>"
 
-#: src/mod_block_strangers.erl:134 src/mod_muc_room.erl:2652
-#: src/mod_register.erl:295
+#: src/mod_block_strangers.erl:134 src/mod_muc_room.erl:2666
+#: src/mod_register.erl:314
 msgid "Too many CAPTCHA requests"
 msgstr "Надто багато CAPTCHA-запитів"
 
@@ -2584,7 +2583,7 @@ msgstr "Надто багато CAPTCHA-запитів"
 msgid "Too many active bytestreams"
 msgstr "Надто багато активних потоків байтів"
 
-#: src/gen_iq_handler.erl:91 src/mod_muc_room.erl:1404
+#: src/gen_iq_handler.erl:91 src/mod_muc_room.erl:1405
 msgid "Too many child elements"
 msgstr "Надто багато дочірніх елементів"
 
@@ -2596,11 +2595,11 @@ msgstr "Вказано забагато одержувачів"
 msgid "Too many unacked stanzas"
 msgstr "Занадто багато пакетів без відповідей"
 
-#: src/mod_muc_room.erl:2524
+#: src/mod_muc_room.erl:2538
 msgid "Too many users in this conference"
 msgstr "Надто багато користувачів у цій конференції"
 
-#: src/mod_muc_room.erl:422
+#: src/mod_muc_room.erl:423
 msgid "Traffic rate limit is exceeded"
 msgstr "Швидкість передачі інформації було перевищено"
 
@@ -2612,8 +2611,8 @@ msgstr "Вівторок"
 msgid "URL for Archived Discussion Logs"
 msgstr "URL-адреса для журналів архівних обговорень"
 
-#: src/mod_block_strangers.erl:138 src/mod_muc_room.erl:2661
-#: src/mod_register.erl:299
+#: src/mod_block_strangers.erl:138 src/mod_muc_room.erl:2675
+#: src/mod_register.erl:318
 msgid "Unable to generate a CAPTCHA"
 msgstr "Нема можливості згенерувати капчу"
 
@@ -2625,12 +2624,12 @@ msgstr "Неможливо зареєструвати маршрут на ная
 msgid "Unauthorized"
 msgstr "Не авторизовано"
 
-#: src/mod_configure.erl:852 src/mod_configure.erl:1737
-#: src/mod_adhoc_api.erl:349 src/mod_announce.erl:538
+#: src/mod_adhoc_api.erl:349 src/mod_announce.erl:538 src/mod_configure.erl:852
+#: src/mod_configure.erl:1737
 msgid "Unexpected action"
 msgstr "Несподівана дія"
 
-#: src/mod_register.erl:462
+#: src/mod_register.erl:481
 msgid "Unexpected error condition: ~p"
 msgstr "Умова несподіваної помилки: ~p"
 
@@ -2638,16 +2637,16 @@ msgstr "Умова несподіваної помилки: ~p"
 msgid "Uninstall"
 msgstr "Видалити"
 
-#: src/mod_register_web.erl:519
+#: src/mod_register_web.erl:538
 msgid "Unregister"
 msgstr "Скасувати реєстрацію"
 
-#: src/mod_register_web.erl:208 src/mod_register_web.erl:491
-#: src/mod_register_web.erl:499
+#: src/mod_register_web.erl:208 src/mod_register_web.erl:510
+#: src/mod_register_web.erl:518
 msgid "Unregister an XMPP account"
 msgstr "Видалити обліковий запис XMPP"
 
-#: src/mod_mam.erl:1020
+#: src/mod_mam.erl:1040
 msgid "Unsupported <index/> element"
 msgstr "Непідтримуваний елемент <index/>"
 
@@ -2681,8 +2680,8 @@ msgstr "Оновлення vCard не підтримується системо�
 msgid "Upgrade"
 msgstr "Оновлення"
 
-#: src/mod_vcard_mnesia.erl:99 src/mod_vcard_sql.erl:227
-#: src/mod_vcard_ldap.erl:332 src/mod_register.erl:274
+#: src/mod_vcard_sql.erl:227 src/mod_vcard_ldap.erl:332
+#: src/mod_vcard_mnesia.erl:99 src/mod_register.erl:293
 msgid "User"
 msgstr "Користувач"
 
@@ -2699,7 +2698,7 @@ msgstr "JID Користувача"
 msgid "User Management"
 msgstr "Управління Користувачами"
 
-#: src/mod_invites.erl:1353 src/mod_register.erl:458
+#: src/mod_invites.erl:1355 src/mod_register.erl:477
 msgid "User already exists"
 msgstr "Користувач уже існує"
 
@@ -2744,18 +2743,18 @@ msgstr "Пароль містить неприйнятні символи"
 msgid "Username exists already"
 msgstr "Користувача видалено"
 
-#: src/mod_invites.erl:1343
+#: src/mod_invites.erl:1345
 #, fuzzy
 msgid "Username invalid"
 msgstr "Ім'я користувача:"
 
-#: src/mod_invites.erl:1351 src/mod_invites_http.erl:684
+#: src/mod_invites_http.erl:684 src/mod_invites.erl:1353
 #, fuzzy
 msgid "Username is reserved"
 msgstr "Користувача видалено"
 
-#: src/mod_register_web.erl:251 src/mod_register_web.erl:395
-#: src/mod_register_web.erl:507
+#: src/mod_register_web.erl:251 src/mod_register_web.erl:414
+#: src/mod_register_web.erl:526
 msgid "Username:"
 msgstr "Ім'я користувача:"
 
@@ -2768,28 +2767,27 @@ msgstr "Користувачі"
 msgid "Users Last Activity"
 msgstr "Статистика останнього підключення користувачів"
 
-#: src/mod_register.erl:450
+#: src/mod_register.erl:469
 msgid "Users are not allowed to register accounts so quickly"
 msgstr "Користувачам не дозволено так часто реєструвати облікові записи"
 
-#: src/mod_carboncopy.erl:100 src/ejabberd_captcha.erl:311
-#: src/mod_pubsub.erl:928 src/mod_push.erl:286 src/mod_muc_room.erl:5181
-#: src/mod_muc_room.erl:5360
+#: src/mod_carboncopy.erl:100 src/mod_push.erl:286 src/ejabberd_captcha.erl:311
+#: src/mod_muc_room.erl:5195 src/mod_muc_room.erl:5374 src/mod_pubsub.erl:1002
 msgid "Value 'get' of 'type' attribute is not allowed"
 msgstr "Значення 'get' атрибута 'type' не дозволене"
 
 #: src/mod_disco.erl:101 src/mod_disco.erl:117 src/mod_disco.erl:223
-#: src/mod_disco.erl:275 src/mod_jidprep.erl:114 src/mod_last.erl:91
-#: src/mod_last.erl:109 src/mod_matrix_gw.erl:938 src/mod_matrix_gw.erl:957
-#: src/mod_sic.erl:61 src/mod_sic.erl:73 src/mod_stats.erl:54
-#: src/mod_time.erl:53 src/mod_vcard.erl:215 src/mod_vcard.erl:258
-#: src/mod_version.erl:53 src/mod_muc.erl:702 src/mod_muc.erl:740
-#: src/mod_muc.erl:782 src/mod_muc.erl:802 src/mod_muc.erl:812
-#: src/mod_proxy65_service.erl:148 src/mod_proxy65_service.erl:165
-#: src/mod_proxy65_service.erl:172 src/mod_pubsub.erl:852
-#: src/mod_pubsub.erl:871 src/mod_pubsub.erl:910 src/mod_stun_disco.erl:479
-#: src/mod_muc_room.erl:4965 src/mod_muc_room.erl:5101 src/mod_mix.erl:157
-#: src/mod_mix.erl:205
+#: src/mod_disco.erl:275 src/mod_jidprep.erl:114 src/mod_sic.erl:61
+#: src/mod_sic.erl:73 src/mod_stats.erl:54 src/mod_time.erl:53
+#: src/mod_version.erl:53 src/mod_last.erl:91 src/mod_last.erl:109
+#: src/mod_matrix_gw.erl:938 src/mod_matrix_gw.erl:957 src/mod_mix.erl:157
+#: src/mod_mix.erl:205 src/mod_proxy65_service.erl:148
+#: src/mod_proxy65_service.erl:165 src/mod_proxy65_service.erl:172
+#: src/mod_stun_disco.erl:479 src/mod_vcard.erl:215 src/mod_vcard.erl:258
+#: src/mod_muc.erl:702 src/mod_muc.erl:740 src/mod_muc.erl:782
+#: src/mod_muc.erl:802 src/mod_muc.erl:812 src/mod_muc_room.erl:4979
+#: src/mod_muc_room.erl:5115 src/mod_pubsub.erl:926 src/mod_pubsub.erl:945
+#: src/mod_pubsub.erl:984
 msgid "Value 'set' of 'type' attribute is not allowed"
 msgstr "Значення 'set' атрибута 'type' не допускається"
 
@@ -2818,19 +2816,19 @@ msgstr "Віртуальні хости"
 msgid "Visitor"
 msgstr "Відвідувач"
 
-#: src/mod_muc_room.erl:1492
+#: src/mod_muc_room.erl:1493
 msgid "Visitors are not allowed to change their nicknames in this room"
 msgstr "Відвідувачам не дозволяється змінювати псевдонім в цій кімнаті"
 
-#: src/mod_muc_room.erl:1169
+#: src/mod_muc_room.erl:1170
 msgid "Visitors are not allowed to send messages to all occupants"
 msgstr "Відвідувачам не дозволяється надсилати повідомлення всім присутнім"
 
-#: src/mod_muc_room.erl:5927
+#: src/mod_muc_room.erl:5941
 msgid "Voice request"
 msgstr "Голосовий запит"
 
-#: src/mod_muc_room.erl:1353
+#: src/mod_muc_room.erl:1354
 msgid "Voice requests are disabled in this conference"
 msgstr "Голосові запити відключені в цій конференції"
 
@@ -2914,7 +2912,7 @@ msgstr "Хто може надсилати приватні повідомлен
 msgid "Who may associate leaf nodes with a collection"
 msgstr "Хто може пов’язувати листові вузли з колекцією"
 
-#: src/mod_register_web.erl:612
+#: src/mod_register_web.erl:631
 msgid "Wrong parameters in the web formulary"
 msgstr "Неправильні параметри у веб-формі"
 
@@ -2951,7 +2949,7 @@ msgstr "XMPP Показати значення XA (розширено)"
 msgid "XMPP URI of Associated Publish-Subscribe Node"
 msgstr "XMPP URI-адреса асоційованого вузла публікацій-підписок"
 
-#: src/mod_muc_room.erl:1069
+#: src/mod_muc_room.erl:1070
 msgid "You are being removed from the room because of a system shutdown"
 msgstr "Ви будете видалені з кімнати через завершення роботи системи"
 
@@ -2960,7 +2958,7 @@ msgstr "Ви будете видалені з кімнати через заве
 msgid "You are not allowed to do this operation"
 msgstr "Ви не можете надсилати приватні повідомлення"
 
-#: src/mod_muc_room.erl:696 src/mod_muc_room.erl:707
+#: src/mod_muc_room.erl:697 src/mod_muc_room.erl:708
 msgid "You are not allowed to send private messages"
 msgstr "Ви не можете надсилати приватні повідомлення"
 
@@ -2973,11 +2971,11 @@ msgid "You can later change your password using an XMPP client."
 msgstr "Пізніше ви можете змінити пароль за допомогою XMPP-клієнта."
 
 #: src/mod_antispam_rtbl_muc.erl:78 src/mod_muc_rtbl.erl:194
-#: src/mod_muc_room.erl:2552
+#: src/mod_muc_room.erl:2566
 msgid "You have been banned from this room"
 msgstr "Вам заборонено входити в цю конференцію"
 
-#: src/mod_muc_room.erl:2533
+#: src/mod_muc_room.erl:2547
 msgid "You have joined too many conferences"
 msgstr "Ви приєднані до надто великої кількості конференцій"
 
@@ -2985,7 +2983,7 @@ msgstr "Ви приєднані до надто великої кількост�
 msgid "You must fill in field \"Nickname\" in the form"
 msgstr "Вам необхідно заповнити поле \"Псевдонім\" у формі"
 
-#: src/mod_register.erl:271
+#: src/mod_register.erl:290
 msgid "You need a client that supports x:data and CAPTCHA to register"
 msgstr ""
 "Для реєстрації псевдоніму необхідно використовувати клієнт з підтримкою "
@@ -3001,7 +2999,7 @@ msgstr ""
 msgid "You need an x:data capable client to search"
 msgstr "Для пошуку необхідний клієнт із підтримкою x:data"
 
-#: src/mod_pubsub.erl:1592
+#: src/mod_pubsub.erl:1666
 msgid "You're not allowed to create nodes"
 msgstr "Вам заборонено створювати вузли"
 
@@ -3053,7 +3051,7 @@ msgstr "ejabberd MUC модуль"
 msgid "ejabberd Multicast service"
 msgstr "Мультікаст ejabberd сервіс"
 
-#: src/mod_pubsub.erl:1136
+#: src/mod_pubsub.erl:1210
 msgid "ejabberd Publish-Subscribe module"
 msgstr "Модуль ejabberd Публікації-Підписки"
 
@@ -3101,11 +3099,11 @@ msgstr "увійшов(ла) в кімнату"
 msgid "leaves the room"
 msgstr "вийшов(ла) з кімнати"
 
-#: src/mod_muc_room.erl:5415
+#: src/mod_muc_room.erl:5429
 msgid "private, "
 msgstr "приватна, "
 
-#: src/mod_muc_room.erl:6003
+#: src/mod_muc_room.erl:6017
 msgid "the password is"
 msgstr "паролем є"
 
@@ -3113,11 +3111,11 @@ msgstr "паролем є"
 msgid "vCard User Search"
 msgstr "Пошук користувачів по vCard"
 
-#: src/mod_muc_room.erl:5996
+#: src/mod_muc_room.erl:6010
 msgid "~s invites you to the room ~s"
 msgstr "~s запрошує вас до кімнати ~s"
 
-#: src/mod_mam.erl:1925
+#: src/mod_mam.erl:1945
 msgid "~ts's MAM Archive"
 msgstr "Архів МАМ ~ts"
 
