@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: 2.1.0-alpha\n"
 "Report-Msgid-Bugs-To: badlop@process-one.net\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-08-02 00:01+0000\n"
+"PO-Revision-Date: 2026-12-04 21:51+0000\n"
 "Last-Translator: Sketch6580 <sketch6580@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Chinese (Simplified Han script) <https://hosted.weblate.org/"
 "projects/ejabberd/ejabberd-po/zh_Hans/>\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Weblate 2026.8.dev0\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 "X-Language: Chinese (中文)\n"
 "X-Additional-Translator: Mike Wang\n"
 "X-Poedit-Basepath: ../../src\n"
@@ -82,7 +82,7 @@ msgstr "账号不存在"
 
 #: src/mod_register.erl:322
 msgid "Account must be authenticated with current password"
-msgstr ""
+msgstr "账号必须使用当前密码进行身份验证"
 
 #: src/mod_configure.erl:1753
 msgid "Action on user"
@@ -220,7 +220,7 @@ msgstr "指定名册组中的任何人都可以订阅和检索项目"
 #: _build/translations/lib/xmpp/src/pubsub_node_config.erl:1591
 #: _build/translations/lib/xmpp/src/pubsub_publish_options.erl:1593
 msgid "Anyone may associate leaf nodes with the collection"
-msgstr "任何人都可以将叶节点与集合关联"
+msgstr "任何人都可以将叶节点与该集合关联"
 
 #: _build/translations/lib/xmpp/src/pubsub_meta_data.erl:944
 #: _build/translations/lib/xmpp/src/pubsub_node_config.erl:2066
@@ -977,9 +977,8 @@ msgid "It is not allowed to send private messages to the conference"
 msgstr "不允许向会议发送私信"
 
 #: src/mod_mam.erl:1402
-#, fuzzy
 msgid "Item Not Found"
-msgstr "未找到"
+msgstr "未找到项目"
 
 #: src/mod_jidprep.erl:137
 msgid "JID normalization denied by service policy"
@@ -1057,7 +1056,7 @@ msgstr "头衔列表"
 
 #: _build/translations/lib/xmpp/src/mam_query.erl:540
 msgid "List of stanza ids to retrieve"
-msgstr ""
+msgstr "待检索的节 ID 列表"
 
 #: src/mod_muc_room.erl:5007 src/mod_muc_room.erl:5151
 #: src/mod_muc_room.erl:5626
@@ -1066,7 +1065,7 @@ msgstr "列出有头衔的用户"
 
 #: src/ejabberd_web_admin.erl:166
 msgid "Logged Out"
-msgstr "已登出"
+msgstr "已退出登录"
 
 #: src/mod_muc_admin.erl:1175
 msgid "Logging"
@@ -1580,13 +1579,13 @@ msgstr "此查询中只允许 <list/> 元素"
 
 #: src/mod_muc_room.erl:3569 src/mod_muc_room.erl:3815
 msgid "Only a user, a component or a local service can be a room owner"
-msgstr ""
+msgstr "只有用户、组件或本地服务才能成为房间所有者"
 
 #: _build/translations/lib/xmpp/src/pubsub_node_config.erl:1596
 #: _build/translations/lib/xmpp/src/pubsub_publish_options.erl:1598
 msgid ""
 "Only collection node owners may associate leaf nodes with the collection"
-msgstr "只有集合节点所有者可以将叶节点与集合关联"
+msgstr "只有集合节点所有者才能将叶节点与该集合关联"
 
 #: _build/translations/lib/xmpp/src/pubsub_node_config.erl:2043
 #: _build/translations/lib/xmpp/src/pubsub_publish_options.erl:2045
@@ -1613,7 +1612,7 @@ msgstr "只允许主持人撤回消息"
 
 #: src/mod_muc_room.erl:1385
 msgid "Only moderators can approve voice requests"
-msgstr "只有主持人可以批准发言权请求"
+msgstr "只有主持人才能批准发言权请求"
 
 #: src/mod_muc_room.erl:702 src/mod_muc_room.erl:1176 src/mod_muc_room.erl:6048
 msgid "Only occupants are allowed to send messages to the conference"
@@ -1631,11 +1630,11 @@ msgstr "只有发布者才能发布"
 
 #: _build/translations/lib/xmpp/src/mam_query.erl:505
 msgid "Only results after given id"
-msgstr ""
+msgstr "仅显示给定 ID 之后的结果"
 
 #: _build/translations/lib/xmpp/src/mam_query.erl:520
 msgid "Only results before given id"
-msgstr ""
+msgstr "仅显示给定 ID 之前的结果"
 
 #: src/mod_muc.erl:262
 msgid "Only service administrators are allowed to send service messages"
@@ -1644,13 +1643,13 @@ msgstr "只允许服务管理员发送服务消息"
 #: _build/translations/lib/xmpp/src/pubsub_node_config.erl:1601
 #: _build/translations/lib/xmpp/src/pubsub_publish_options.erl:1603
 msgid "Only those on a whitelist may associate leaf nodes with the collection"
-msgstr "只有白名单上的那些可以将叶节点与集合关联"
+msgstr "只有白名单上的那些才能将叶节点与该集合关联"
 
 #: _build/translations/lib/xmpp/src/pubsub_meta_data.erl:911
 #: _build/translations/lib/xmpp/src/pubsub_node_config.erl:1542
 #: _build/translations/lib/xmpp/src/pubsub_publish_options.erl:1544
 msgid "Only those on a whitelist may subscribe and retrieve items"
-msgstr "只有白名单上的那些才可以订阅和检索项目"
+msgstr "只有白名单上的那些才能订阅和检索项目"
 
 #: src/mod_vcard_mnesia.erl:109 src/mod_vcard_mnesia.erl:123
 #: src/mod_vcard_sql.erl:237 src/mod_vcard_sql.erl:251
@@ -2176,7 +2175,7 @@ msgstr "订阅者可以发布"
 msgid ""
 "Subscription requests must be approved and only subscribers may retrieve "
 "items"
-msgstr "订阅请求必须得到批准，只有订阅者才能检索项目"
+msgstr "订阅请求必须获得批准，并且只有订阅者才能检索项目"
 
 #: src/mod_muc_room.erl:5229
 msgid "Subscriptions are not allowed"
@@ -2654,9 +2653,8 @@ msgid "User removed"
 msgstr "用户已移除"
 
 #: src/mod_push.erl:307
-#, fuzzy
 msgid "User session is not owned by this connection"
-msgstr "未找到用户会话"
+msgstr "用户会话不属于此连接"
 
 #: src/mod_sic.erl:86 src/ejabberd_sm.erl:233 src/mod_push.erl:304
 msgid "User session not found"
@@ -2883,9 +2881,8 @@ msgid "You are being removed from the room because of a system shutdown"
 msgstr "您因系统关闭正在被移出房间"
 
 #: src/mod_mix.erl:690
-#, fuzzy
 msgid "You are not allowed to do this operation"
-msgstr "不允许您发送私信"
+msgstr "不允许您执行此操作"
 
 #: src/mod_muc_room.erl:696 src/mod_muc_room.erl:707
 msgid "You are not allowed to send private messages"
@@ -2946,12 +2943,12 @@ msgid ""
 msgstr "您的联系人离线消息队列已满。消息已被丢弃。"
 
 #: src/ejabberd_captcha.erl:115
-#, fuzzy
 msgid ""
 "Your subscription request and/or messages to ~s have been blocked. To "
 "unblock your subscription request, solve the proof of work in this message"
 msgstr ""
-"您发送给 ~s 的订阅请求和/或消息已被屏蔽。如需解除屏蔽您的订阅请求，请访问 ~s"
+"您发送给 ~s 的订阅请求和/或消息已被屏蔽。如需解除屏蔽您的订阅请求，请解决此消"
+"息中的工作量证明"
 
 #: src/ejabberd_captcha.erl:120
 msgid ""

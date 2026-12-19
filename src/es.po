@@ -5,8 +5,8 @@ msgstr ""
 "Project-Id-Version: es\n"
 "Report-Msgid-Bugs-To: badlop@process-one.net\n"
 "POT-Creation-Date: \n"
-"PO-Revision-Date: 2026-09-10 21:51+0000\n"
-"Last-Translator: badlop <badlop@gmx.com>\n"
+"PO-Revision-Date: 2026-12-04 21:51+0000\n"
+"Last-Translator: badlop <badlop@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Spanish <https://hosted.weblate.org/projects/ejabberd/"
 "ejabberd-po/es/>\n"
 "Language: es\n"
@@ -14,7 +14,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 2026.9.1\n"
+"X-Generator: Weblate 2026.12.2.dev0\n"
 "X-Language: Spanish (castellano)\n"
 "X-Poedit-Basepath: ../../src\n"
 "X-Poedit-SearchPath-0: .\n"
@@ -83,7 +83,7 @@ msgstr "La cuenta no existe"
 
 #: src/mod_register.erl:322
 msgid "Account must be authenticated with current password"
-msgstr ""
+msgstr "La cuenta debe estar autenticada con la contraseña actual"
 
 #: src/mod_configure.erl:1753
 msgid "Action on user"
@@ -996,9 +996,8 @@ msgid "It is not allowed to send private messages to the conference"
 msgstr "Impedir el envio de mensajes privados a la sala"
 
 #: src/mod_mam.erl:1402
-#, fuzzy
 msgid "Item Not Found"
-msgstr "No encontrado"
+msgstr "Elemento No Encontrado"
 
 #: src/mod_jidprep.erl:137
 msgid "JID normalization denied by service policy"
@@ -1078,7 +1077,7 @@ msgstr "Lista de sombreros"
 
 #: _build/translations/lib/xmpp/src/mam_query.erl:540
 msgid "List of stanza ids to retrieve"
-msgstr ""
+msgstr "Lista de ids de paquetes a recuperar"
 
 #: src/mod_muc_room.erl:5007 src/mod_muc_room.erl:5151
 #: src/mod_muc_room.erl:5626
@@ -1604,6 +1603,8 @@ msgstr "Solo se permite el elemento <list/> en esta petición"
 #: src/mod_muc_room.erl:3569 src/mod_muc_room.erl:3815
 msgid "Only a user, a component or a local service can be a room owner"
 msgstr ""
+"Solamente un usuario, un componente o un servicio local puede ser dueño de "
+"una sala"
 
 #: _build/translations/lib/xmpp/src/pubsub_node_config.erl:1596
 #: _build/translations/lib/xmpp/src/pubsub_publish_options.erl:1598
@@ -1657,11 +1658,11 @@ msgstr "Solo los publicadores pueden publicar"
 
 #: _build/translations/lib/xmpp/src/mam_query.erl:505
 msgid "Only results after given id"
-msgstr ""
+msgstr "Solamente resultados posteriores al ID proporcionado"
 
 #: _build/translations/lib/xmpp/src/mam_query.erl:520
 msgid "Only results before given id"
-msgstr ""
+msgstr "Solamente resultados anteriores al ID proporcionado"
 
 #: src/mod_muc.erl:262
 msgid "Only service administrators are allowed to send service messages"
@@ -2156,11 +2157,11 @@ msgstr "Especificar el modelo del publicante"
 
 #: _build/translations/lib/xmpp/src/captcha_form.erl:912
 msgid "Stanza ID"
-msgstr "ID del paquete"
+msgstr "ID de paquete"
 
 #: src/mod_muc_room.erl:5918
 msgid "Stanza id is not valid"
-msgstr "El identificador de la estrofa no es válido"
+msgstr "El identificador de paquete no es válido"
 
 #: _build/translations/lib/xmpp/src/pubsub_node_config.erl:1805
 #: _build/translations/lib/xmpp/src/pubsub_publish_options.erl:1807
@@ -2590,7 +2591,7 @@ msgstr "Se han especificado demasiados campos de destinatario"
 
 #: src/mod_stream_mgmt.erl:238
 msgid "Too many unacked stanzas"
-msgstr "Demasiados mensajes sin haber reconocido recibirlos"
+msgstr "Demasiados paquetes sin haber reconocido recibirlos"
 
 #: src/mod_muc_room.erl:2524
 msgid "Too many users in this conference"
@@ -2716,9 +2717,8 @@ msgid "User removed"
 msgstr "Usuario eliminado"
 
 #: src/mod_push.erl:307
-#, fuzzy
 msgid "User session is not owned by this connection"
-msgstr "Sesión de usuario no encontrada"
+msgstr "La sesión del usuario no pertenece a esta conexión"
 
 #: src/mod_sic.erl:86 src/ejabberd_sm.erl:233 src/mod_push.erl:304
 msgid "User session not found"
@@ -2952,9 +2952,8 @@ msgid "You are being removed from the room because of a system shutdown"
 msgstr "Estás siendo expulsado de la sala porque el sistema se va a detener"
 
 #: src/mod_mix.erl:690
-#, fuzzy
 msgid "You are not allowed to do this operation"
-msgstr "No tienes permitido enviar mensajes privados"
+msgstr "No tienes permitido realizar esta operación"
 
 #: src/mod_muc_room.erl:696 src/mod_muc_room.erl:707
 msgid "You are not allowed to send private messages"
@@ -3018,13 +3017,13 @@ msgstr ""
 "descartado."
 
 #: src/ejabberd_captcha.erl:115
-#, fuzzy
 msgid ""
 "Your subscription request and/or messages to ~s have been blocked. To "
 "unblock your subscription request, solve the proof of work in this message"
 msgstr ""
-"Tu petición de suscripción y/o mensajes a ~s ha sido bloqueado. Para "
-"desbloquear tu petición de suscripción visita ~s"
+"Tu petición de suscripción y/o mensajes a ~s han sido bloqueados. Para "
+"desbloquear tu petición de suscripción, resuelve la prueba de trabajo de "
+"este mensaje"
 
 #: src/ejabberd_captcha.erl:120
 msgid ""
